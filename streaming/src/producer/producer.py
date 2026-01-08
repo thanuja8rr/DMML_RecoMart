@@ -1,15 +1,13 @@
 import json
-import time
 import pandas as pd
 from kafka import KafkaProducer
 
-from config.settings import (
+from streaming.config.settings import (
     KAFKA_BOOTSTRAP_SERVERS,
-    KAFKA_TOPIC,
-    PRODUCER_SLEEP_SECONDS
+    KAFKA_TOPIC
 )
-from src.utils.logger import get_logger
-from src.utils.shutdown import register_shutdown
+from streaming.src.utils.logger import get_logger
+from streaming.src.utils.shutdown import register_shutdown
 
 logger = get_logger("KafkaProducer")
 
@@ -17,7 +15,7 @@ producer = KafkaProducer(
     bootstrap_servers=KAFKA_BOOTSTRAP_SERVERS,
     acks="all",
     retries=5,
-    linger_ms=10,
+    linger_ms=20,
     value_serializer=lambda v: json.dumps(v).encode("utf-8")
 )
 
@@ -28,22 +26,24 @@ def cleanup():
 
 register_shutdown(cleanup)
 
-# Load historical transaction dataset
-df = pd.read_csv("data/Ecommerce_Customer_Data_Custom_Ratios_Synced.csv")
+CSV_PATH = "streaming/data/Ecommerce_Customer_Data_Custom_Ratios_Synced.csv"
+CHUNK_SIZE = 5000   # ✅ assignment-friendly micro-batch size
 
-logger.info("Starting Kafka replay of customer transactions")
+logger.info("Starting batch ingestion to Kafka")
 
-for _, row in df.iterrows():
-    event = row.to_dict()
+# Read CSV in chunks
+for chunk_df in pd.read_csv(CSV_PATH, chunksize=CHUNK_SIZE):
+    records = chunk_df.to_dict(orient="records")
+    logger.info(f"Columns detected: {list(chunk_df.columns)}")
 
-    # Use business timestamp as event_time
-    event["event_time"] = event.get("Purchase Date") or event.get("purchase_date")
 
-    try:
-        producer.send(KAFKA_TOPIC, event)
-        logger.info("Transaction event sent to Kafka")
-    except Exception:
-        logger.exception("Failed to send event to Kafka")
+    for record in records:
+        # Optional metadata (good for assignments)
+        record["source_file"] = "Ecommerce_Customer_Data_Custom_Ratios_Synced.csv"
 
-    # Simulate streaming
-    time.sleep(PRODUCER_SLEEP_SECONDS)
+        producer.send(KAFKA_TOPIC, record)
+
+    producer.flush()
+    logger.info(f"Sent batch of {len(records)} records to Kafka")
+
+logger.info("CSV ingestion completed successfully")

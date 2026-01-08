@@ -9,7 +9,7 @@ import pyarrow as pa
 import pyarrow.parquet as pq
 from kafka import KafkaConsumer
 
-from config.settings import (
+from streaming.config.settings import (
     KAFKA_BOOTSTRAP_SERVERS,
     KAFKA_TOPIC,
     KAFKA_CONSUMER_GROUP,
@@ -19,8 +19,8 @@ from config.settings import (
     S3_RAW_PREFIX,
     PARQUET_COMPRESSION
 )
-from src.utils.logger import get_logger
-from src.utils.shutdown import register_shutdown
+from streaming.src.utils.logger import get_logger
+from streaming.src.utils.shutdown import register_shutdown
 
 logger = get_logger("KafkaParquetConsumer")
 
@@ -30,8 +30,8 @@ consumer = KafkaConsumer(
     KAFKA_TOPIC,
     bootstrap_servers=KAFKA_BOOTSTRAP_SERVERS,
     group_id=KAFKA_CONSUMER_GROUP,
-    enable_auto_commit=False,
-    auto_offset_reset="earliest",
+    enable_auto_commit=False,        # manual control
+    auto_offset_reset="earliest",    # OK for first assignment run
     max_poll_records=BATCH_SIZE,
     value_deserializer=lambda m: json.loads(m.decode("utf-8"))
 )
@@ -46,7 +46,6 @@ def write_parquet_to_s3(records):
     if not records:
         return
 
-    # Add system ingestion timestamp
     ingest_time = datetime.utcnow().isoformat()
     for record in records:
         record["ingest_time"] = ingest_time
@@ -101,7 +100,7 @@ while True:
 
         try:
             write_parquet_to_s3(records)
-            consumer.commit()
+            consumer.commit()   #  commit AFTER successful write
             logger.info("Offsets committed")
         except Exception:
             logger.exception(

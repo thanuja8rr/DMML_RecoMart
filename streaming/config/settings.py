@@ -12,7 +12,7 @@ POLL_TIMEOUT_MS = 1000
 
 # S3
 S3_BUCKET = "recomart-data-lake"
-S3_RAW_PREFIX = "raw/recomart_streaming"
+S3_RAW_PREFIX = "raw/recomart_streaming/transactions"
 
 # Parquet
 PARQUET_COMPRESSION = "snappy"
