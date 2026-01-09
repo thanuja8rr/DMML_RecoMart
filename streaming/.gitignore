@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# IntelliJ
+.idea/
+
+# AWS credentials
+.aws/
+.env

@@ -1,0 +1,46 @@
+dataset: customer_details
+
+source:
+  bucket: recomart-data-lake
+  prefix: raw/recomart_batch/customer_details/
+
+target:
+  bucket: recomart-data-lake
+  prefix: transformed/customer_details/
+
+rename_columns:
+  "Customer_ID": customer_id
+  "Gender": gender
+  "Age": age
+  "City": city
+  "Membership Type": membership_type
+  "Total Spend": total_spend
+  "Items Purchased": items_purchased
+  "Average Rating": average_rating
+  "Discount Applied": discount_applied
+  "Days Since Last Purchase": days_since_last_purchase
+  "Satisfaction Level": satisfaction_level
+
+schema:
+  customer_id: string
+  gender: string
+  age: int
+  city: string
+  membership_type: string
+  total_spend: float
+  items_purchased: int
+  average_rating: float
+  discount_applied: boolean
+  days_since_last_purchase: int
+  satisfaction_level: string
+
+null_handling:
+  drop_if_null:
+    - customer_id
+
+  fill_if_null:
+    total_spend: 0.0
+    items_purchased: 0
+    average_rating: 0.0
+    discount_applied: false
+    days_since_last_purchase: 0
