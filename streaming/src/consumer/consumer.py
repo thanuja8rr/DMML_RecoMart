@@ -12,7 +12,6 @@ from kafka import KafkaConsumer
 from streaming.config.settings import (
     KAFKA_BOOTSTRAP_SERVERS,
     KAFKA_TOPIC,
-    KAFKA_CONSUMER_GROUP,
     BATCH_SIZE,
     POLL_TIMEOUT_MS,
     S3_BUCKET,
@@ -26,13 +25,16 @@ logger = get_logger("KafkaParquetConsumer")
 
 s3 = boto3.client("s3")
 
+# 🔴 IMPORTANT: new group id for full replay
+CONSUMER_GROUP_ID = "recomart-consumer-full-replay-new"
+
 consumer = KafkaConsumer(
     KAFKA_TOPIC,
     bootstrap_servers=KAFKA_BOOTSTRAP_SERVERS,
-    group_id=KAFKA_CONSUMER_GROUP,
-    enable_auto_commit=False,        # manual control
-    auto_offset_reset="earliest",    # OK for first assignment run
-    max_poll_records=BATCH_SIZE,
+    group_id=CONSUMER_GROUP_ID,
+    enable_auto_commit=False,
+    auto_offset_reset="earliest",
+    max_poll_records=BATCH_SIZE,        # ✅ 5000 is fine
     value_deserializer=lambda m: json.loads(m.decode("utf-8"))
 )
 
@@ -41,6 +43,7 @@ def cleanup():
     consumer.close()
 
 register_shutdown(cleanup)
+
 
 def write_parquet_to_s3(records):
     if not records:
@@ -53,7 +56,7 @@ def write_parquet_to_s3(records):
     df = pd.DataFrame(records)
 
     if df.empty:
-        logger.warning("Empty batch received, skipping write")
+        logger.warning("Empty dataframe, skipping write")
         return
 
     with tempfile.NamedTemporaryFile(suffix=".parquet", delete=False) as tmp:
@@ -68,29 +71,47 @@ def write_parquet_to_s3(records):
             compression=PARQUET_COMPRESSION
         )
 
-        date_partition = datetime.utcnow().strftime("%Y-%m-%d")
-        file_ts = int(datetime.utcnow().timestamp())
+        now = datetime.utcnow()
+        yyyy, mm, dd = now.strftime("%Y"), now.strftime("%m"), now.strftime("%d")
+        ts = int(now.timestamp())
 
         s3_key = (
             f"{S3_RAW_PREFIX}/"
-            f"date={date_partition}/"
-            f"transactions_{file_ts}.parquet"
+            f"{yyyy}/{mm}/{dd}/"
+            f"transactions_{ts}.parquet"
         )
 
         s3.upload_file(tmp_path, S3_BUCKET, s3_key)
 
         logger.info(
-            f"Wrote {len(df)} records to s3://{S3_BUCKET}/{s3_key}"
+            f"Wrote {len(df)} records → s3://{S3_BUCKET}/{s3_key}"
         )
 
     finally:
         if os.path.exists(tmp_path):
             os.remove(tmp_path)
 
+
 logger.info("Kafka → Parquet → S3 consumer started")
+
+total_consumed = 0
+empty_polls = 0
+MAX_EMPTY_POLLS = 5   # 🔴 drain logic
 
 while True:
     messages = consumer.poll(timeout_ms=POLL_TIMEOUT_MS)
+
+    if not messages:
+        empty_polls += 1
+        logger.info(f"No messages (empty poll {empty_polls})")
+
+        if empty_polls >= MAX_EMPTY_POLLS:
+            logger.info("No more data in topic. Exiting consumer.")
+            break
+
+        continue
+
+    empty_polls = 0
 
     for _, batch in messages.items():
         records = [msg.value for msg in batch]
@@ -100,9 +121,15 @@ while True:
 
         try:
             write_parquet_to_s3(records)
-            consumer.commit()   #  commit AFTER successful write
-            logger.info("Offsets committed")
-        except Exception:
-            logger.exception(
-                "Parquet write failed. Offsets NOT committed."
+            consumer.commit()
+
+            total_consumed += len(records)
+            logger.info(
+                f"Committed {len(records)} records | "
+                f"Total consumed so far: {total_consumed}"
             )
+
+        except Exception:
+            logger.exception("Write failed. Offsets NOT committed.")
+
+logger.info(f"FINAL CONSUMED COUNT = {total_consumed}")

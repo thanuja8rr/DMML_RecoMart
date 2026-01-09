@@ -1,13 +1,13 @@
 # Kafka
-KAFKA_BOOTSTRAP_SERVERS = "localhost:9092"
-KAFKA_TOPIC = "ecommerce_stream"
-KAFKA_CONSUMER_GROUP = "recomart-streaming-group"
+KAFKA_BOOTSTRAP_SERVERS = ["localhost:9092"]
+KAFKA_TOPIC = "transactions"
+KAFKA_CONSUMER_GROUP = "recomart-transactions-consumer-group-new"
 
 # Producer
 PRODUCER_SLEEP_SECONDS = 0.5
 
 # Consumer
-BATCH_SIZE = 50
+BATCH_SIZE = 5000
 POLL_TIMEOUT_MS = 1000
 
 # S3

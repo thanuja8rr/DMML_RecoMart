@@ -26,24 +26,28 @@ def cleanup():
 
 register_shutdown(cleanup)
 
-CSV_PATH = "streaming/data/Ecommerce_Customer_Data_Custom_Ratios_Synced.csv"
-CHUNK_SIZE = 5000   # ✅ assignment-friendly micro-batch size
-
-logger.info("Starting batch ingestion to Kafka")
-
-# Read CSV in chunks
-for chunk_df in pd.read_csv(CSV_PATH, chunksize=CHUNK_SIZE):
-    records = chunk_df.to_dict(orient="records")
-    logger.info(f"Columns detected: {list(chunk_df.columns)}")
+CHUNK_SIZE = 5000
 
 
-    for record in records:
-        # Optional metadata (good for assignments)
-        record["source_file"] = "Ecommerce_Customer_Data_Custom_Ratios_Synced.csv"
+def run_producer(csv_path):
+    """
+    Reads CSV in chunks and publishes records to Kafka
+    """
+    logger.info(f"Starting Kafka ingestion for {csv_path.name}")
 
-        producer.send(KAFKA_TOPIC, record)
+    total_sent = 0
 
-    producer.flush()
-    logger.info(f"Sent batch of {len(records)} records to Kafka")
+    for chunk_df in pd.read_csv(csv_path, chunksize=CHUNK_SIZE):
+        records = chunk_df.to_dict(orient="records")
 
-logger.info("CSV ingestion completed successfully")
+        for record in records:
+            record["source_file"] = csv_path.name
+            producer.send(KAFKA_TOPIC, record)
+            total_sent += len(records)
+
+        producer.flush()
+        logger.info(f"Sent batch of {len(records)} records")
+
+    print("TOTAL SENT:", total_sent)
+
+    logger.info(f"Kafka ingestion completed for {csv_path.name}")
