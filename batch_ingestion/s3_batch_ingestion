@@ -1,0 +1,147 @@
+import boto3
+import os
+import datetime
+import time
+import logging
+import watchtower
+import pandas as pd
+from watchdog.observers import Observer
+from watchdog.events import FileSystemEventHandler
+
+# ---------------- CONFIG ----------------
+BUCKET_NAME = "recomart-data-lake"
+
+WATCH_ROOT = r"D:\recomart\incoming"
+ARCHIVE_ROOT = r"D:\recomart\archive"
+
+LOG_GROUP = "recomart-s3-ingestion"
+LOG_STREAM = "local-windows"
+
+TABLES = ["user_interactions", "customer_details"]
+# --------------------------------------
+
+# ---------- AWS CLIENT ----------
+s3 = boto3.client("s3")
+
+# ---------- LOGGER SETUP ----------
+logger = logging.getLogger("recomart_ingestion")
+logger.setLevel(logging.INFO)
+
+cw_handler = watchtower.CloudWatchLogHandler(
+    log_group=LOG_GROUP,
+    stream_name=LOG_STREAM
+)
+
+formatter = logging.Formatter(
+    "%(asctime)s | %(levelname)s | %(message)s"
+)
+cw_handler.setFormatter(formatter)
+
+logger.addHandler(cw_handler)
+
+logger.info("🚀 Recomart S3 ingestion service started")
+
+# ---------- CORE FUNCTIONS ----------
+def wait_for_file(file_path, timeout=30):
+    """Wait until the file is fully written and accessible."""
+    start = time.time()
+    while True:
+        try:
+            with open(file_path, "rb"):
+                return True
+        except (PermissionError, IOError):
+            if time.time() - start > timeout:
+                return False
+            time.sleep(0.5)
+
+def upload_file(file_path):
+    filename = os.path.basename(file_path)
+    table_name = os.path.basename(os.path.dirname(file_path))
+    name, ext = os.path.splitext(filename)
+
+    if table_name not in TABLES:
+        logger.warning(f"Unknown table folder: {file_path}")
+        return
+
+    now = datetime.datetime.now()
+    timestamp = now.strftime("%H-%M-%S")
+
+    # ---------- Convert CSV to Parquet ----------
+    try:
+        df = pd.read_csv(file_path)
+        parquet_file = f"{name}_{timestamp}.parquet"
+        parquet_path = os.path.join(os.path.dirname(file_path), parquet_file)
+        df.to_parquet(parquet_path, engine='pyarrow', index=False)
+        logger.info(f"✅ Converted CSV to Parquet: {parquet_path}")
+    except Exception as e:
+        logger.error(f"❌ Failed to convert CSV to Parquet: {file_path}, error={e}")
+        return
+
+    # ---------- S3 Key ----------
+    s3_key = (
+        f"raw/recomart_batch/"
+        f"{table_name}/"
+        f"{now.year}/"
+        f"{now.month:02d}/"
+        f"{now.day:02d}/"
+        f"{name}_{timestamp}.parquet"
+    )
+
+    # ---------- Local Archive Paths ----------
+    archive_dir = os.path.join(ARCHIVE_ROOT, table_name)
+    os.makedirs(archive_dir, exist_ok=True)
+
+    archive_parquet_path = os.path.join(archive_dir, f"{name}_{timestamp}.parquet")
+    archive_csv_path = os.path.join(archive_dir, filename)
+
+    # ---------- Upload to S3 and Archive ----------
+    try:
+        logger.info(f"⬆ Uploading Parquet to S3: {parquet_path}")
+        s3.upload_file(parquet_path, BUCKET_NAME, s3_key)
+        logger.info(f"🌐 Uploaded to S3: s3://{BUCKET_NAME}/{s3_key}")
+
+        # Move original CSV to archive, overwrite if exists
+        if os.path.exists(archive_csv_path):
+            os.remove(archive_csv_path)
+        os.rename(file_path, archive_csv_path)
+        logger.info(f"📁 Archived CSV locally: {archive_csv_path}")
+
+        # Move Parquet to archive, overwrite if exists
+        if os.path.exists(archive_parquet_path):
+            os.remove(archive_parquet_path)
+        os.rename(parquet_path, archive_parquet_path)
+        logger.info(f"📁 Archived Parquet locally: {archive_parquet_path}")
+
+    except Exception as e:
+        logger.error(f"❌ FAILED file={filename} error={str(e)}")
+
+
+# ---------- FILE WATCHER ----------
+class CSVHandler(FileSystemEventHandler):
+    def on_created(self, event):
+        if not event.is_directory and event.src_path.endswith(".csv"):
+            if wait_for_file(event.src_path):
+                upload_file(event.src_path)
+            else:
+                logger.error(f"❌ File not ready: {event.src_path}")
+
+
+# ---------- OBSERVER ----------
+observer = Observer()
+observer.schedule(CSVHandler(), WATCH_ROOT, recursive=True)
+observer.start()
+
+print("📂 Watching folders for new CSV files...")
+print("➡ Drop files into:")
+for t in TABLES:
+    print(f"   {WATCH_ROOT}\\{t}")
+print("⏹ Stop with Ctrl+C")
+
+try:
+    while True:
+        time.sleep(1)
+except KeyboardInterrupt:
+    observer.stop()
+    logger.info("🛑 Recomart ingestion service stopped")
+
+observer.join()
