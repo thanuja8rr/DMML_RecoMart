@@ -1,5 +1,6 @@
 import boto3
 from datetime import datetime
+from zoneinfo import ZoneInfo
 import time
 
 # IAM role attached to your Redshift Serverless workgroup
@@ -16,8 +17,8 @@ def lambda_handler(event, context):
     client = boto3.client("redshift-data", region_name="ap-south-1")
     results = []
 
-    # Today's date for partition
-    today = datetime.utcnow()
+    # ✅ IST date instead of UTC
+    today = datetime.now(ZoneInfo("Asia/Kolkata"))
     yyyy = today.year
     mm = f"{today.month:02d}"
     dd = f"{today.day:02d}"
@@ -26,7 +27,6 @@ def lambda_handler(event, context):
         # Append date partition to S3 path
         s3_path = f"{base_path}{yyyy}/{mm}/{dd}/"
 
-        # Build COPY SQL
         sql = f"""
         COPY {table}
         FROM '{s3_path}'
@@ -50,7 +50,6 @@ def lambda_handler(event, context):
                     break
                 time.sleep(2)
 
-            # Capture result
             if status == "FINISHED":
                 results.append({
                     "table": table,
@@ -75,5 +74,6 @@ def lambda_handler(event, context):
 
     return {
         "date": f"{yyyy}-{mm}-{dd}",
+        "timezone": "Asia/Kolkata",
         "results": results
     }
