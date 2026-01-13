@@ -1,5 +1,6 @@
 import boto3
 from datetime import datetime
+from zoneinfo import ZoneInfo
 import time
 
 # IAM role attached to your Redshift Serverless workgroup
@@ -7,17 +8,17 @@ REDSHIFT_IAM_ROLE_ARN = "arn:aws:iam::674624359132:role/service-role/AmazonRedsh
 
 # Base paths for tables (without date)
 TABLE_S3_MAPPING = {
-    "staging.customer_transactions": "s3://recomart-data-lake/raw/transactions/",
-    "staging.customer_details": "s3://recomart-data-lake/raw/customer_details/",
-    "staging.user_interactions": "s3://recomart-data-lake/raw/user_interactions/"
+    "staging.customer_transactions": "s3://recomart-data-lake/raw/recomart_streaming/transactions/",
+    "staging.customer_details": "s3://recomart-data-lake/raw/recomart_batch/customer_details/",
+    "staging.user_interactions": "s3://recomart-data-lake/raw/recomart_batch/user_interactions/"
 }
 
 def lambda_handler(event, context):
     client = boto3.client("redshift-data", region_name="ap-south-1")
     results = []
 
-    # Today's date for partition
-    today = datetime.utcnow()
+    # ✅ IST date instead of UTC
+    today = datetime.now(ZoneInfo("Asia/Kolkata"))
     yyyy = today.year
     mm = f"{today.month:02d}"
     dd = f"{today.day:02d}"
@@ -50,7 +51,6 @@ def lambda_handler(event, context):
                     break
                 time.sleep(2)
 
-            # Capture result
             if status == "FINISHED":
                 results.append({
                     "table": table,
@@ -75,5 +75,6 @@ def lambda_handler(event, context):
 
     return {
         "date": f"{yyyy}-{mm}-{dd}",
+        "timezone": "Asia/Kolkata",
         "results": results
     }
