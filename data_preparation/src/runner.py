@@ -1,7 +1,7 @@
 import yaml
 import os
-from reader import read_parquet_from_s3
-from transformer import (
+from data_preparation.src.reader import read_parquet_from_s3
+from data_preparation.src.transformer import (
     apply_renaming,
     drop_columns,
     trim_strings,
@@ -27,6 +27,9 @@ def build_source_prefix(layer, dataset, year, month, day):
 
 def build_target_prefix(dataset, year, month, day):
     return f"transformed/{dataset}/{year}/{month}/{day}"
+
+def build_merged_target_prefix(dataset, year, month, day):
+    return f"merged/{dataset}/{year}/{month}/{day}"
 
 
 def run_job(bucket, layer, dataset, year, month, day):
