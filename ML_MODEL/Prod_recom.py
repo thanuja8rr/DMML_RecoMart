@@ -39,19 +39,15 @@ if __name__ == "__main__":
     print("---------------Sample Data---------------")
     print(data_customer_details.head())
 
-    # ==========================================================
     # STEP 1: Select required columns
-    # CHANGE product_id COLUMN NAME IF REQUIRED
-    # ==========================================================
     df = data_customer_details[[
         'customer_id',
-        'product_id',        # <-- change if column name differs
+        'product_id',        
         'total_spend_x'
     ]].dropna()
 
-    # ==========================================================
     # STEP 2: Create Customer–Product Interaction Matrix
-    # ==========================================================
+ 
     interaction_matrix = df.pivot_table(
         index='customer_id',
         columns='product_id',
@@ -59,12 +55,10 @@ if __name__ == "__main__":
         aggfunc='sum',
         fill_value=0
     )
-
     print("Interaction matrix shape:", interaction_matrix.shape)
 
-    # ==========================================================
     # STEP 3: Compute Customer Similarity
-    # ==========================================================
+    
     customer_similarity = cosine_similarity(interaction_matrix)
     customer_similarity_df = pd.DataFrame(
         customer_similarity,
@@ -72,9 +66,8 @@ if __name__ == "__main__":
         columns=interaction_matrix.index
     )
 
-    # ==========================================================
     # STEP 4: Recommendation Function
-    # ==========================================================
+    
     def recommend_products(customer_id, top_n=5):
         """
         Recommend top N products for a given customer
@@ -102,18 +95,17 @@ if __name__ == "__main__":
 
         return product_scores.sort_values(ascending=False).head(top_n)
 
-    # ==========================================================
-    # STEP 5: Example Recommendation
-    # ==========================================================
+    # STEP 5: Recommendation
+    
     sample_customer = interaction_matrix.index[0]
     recommendations = recommend_products(sample_customer, top_n=5)
 
     print(f"\nTop product recommendations for Customer {sample_customer}:")
     print(recommendations)
 
-    # ==========================================================
     # STEP 6: Save Recommendation Artifacts
-    # ==========================================================
+
+    
     model_path = os.path.join(_repo_root, 'models', f"{year}_{month}_{day}")
     os.makedirs(model_path, exist_ok=True)
 
@@ -121,4 +113,3 @@ if __name__ == "__main__":
     joblib.dump(customer_similarity_df, os.path.join(model_path, 'customer_similarity.joblib'))
 
     print(f"\nRecommendation model saved to: {model_path}")
-
