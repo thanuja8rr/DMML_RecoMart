@@ -32,7 +32,7 @@ if __name__ == "__main__":
         dataset="customer_details",
         year=year,
         month=month,
-        day=day,
+        day='08',
         prefix="target"
     )
     
@@ -42,7 +42,7 @@ if __name__ == "__main__":
         dataset="transactions",
         year=year,
         month=month,
-        day=day,
+        day='09',
         prefix="target"
     )
     
@@ -52,7 +52,7 @@ if __name__ == "__main__":
         dataset="user_interactions",
         year=year,
         month=month,
-        day=day,
+        day='08',
         prefix="target"
     )
     
@@ -64,6 +64,8 @@ if __name__ == "__main__":
     print(data_user_interaction.info())
 
     # groupby data_transaction on customer_id to get total purchase amount per customer
+    # Add product_category aggregation by merging unique categories as a list
+    
     customer_txn_agg = (data_transaction
     .groupby("customer_id", as_index=False)
     .agg(
@@ -74,7 +76,8 @@ if __name__ == "__main__":
         avg_product_price=("product_price", "mean"),
         total_returns=("returns", "sum"),
         churn_flag=("churn", "max"),
-        last_purchase_date=("purchase_date", "max")
+        last_purchase_date=("purchase_date", "max"),
+        product_categories=("product_category", lambda x: list(x.unique()))
     ))
     
     print("\nAggregated Customer Transaction Data Sample:")
@@ -101,18 +104,37 @@ if __name__ == "__main__":
     
     # Check for duplicates
     print("\n--- Check for duplicates in Merged Data ---")
+    df_merged['product_categories'] = df_merged['product_categories'].apply(lambda x: tuple(sorted(x)) if isinstance(x, list) else x)
     print(df_merged.duplicated().sum(), "| Shape:", df_merged.shape)
     
     #Fill missing numerical values with median
     numerical_cols = df_merged.select_dtypes(include=["number"]).columns.tolist()
     for col in numerical_cols:
         median_value = df_merged[col].median()
-        df_merged[col].fillna(median_value, inplace=True)
+        # avoid chained-assignment inplace calls (future pandas warning) — assign back
+        df_merged[col] = df_merged[col].fillna(median_value)
     #Fill missing categorical values with mode
+    df_merged['product_categories'] = df_merged['product_categories'].apply(lambda x: tuple(sorted(x)) if isinstance(x, list) else x)
     categorical_cols = df_merged.select_dtypes(include=["object"]).columns.tolist()
     for col in categorical_cols:
-        mode_value = df_merged[col].mode()[0]
-        df_merged[col].fillna(mode_value, inplace=True)
+        # .mode() can return complex objects (e.g. tuples for product_categories)
+        # pandas.fillna requires a scalar value; tuples/lists may be rejected.
+        # Handle compound-mode values explicitly.
+        modes = df_merged[col].mode()
+        if len(modes) == 0:
+            mode_value = None
+        else:
+            mode_value = modes.iloc[0]
+
+        if mode_value is None:
+            # nothing to fill
+            continue
+
+        # If mode is a non-scalar (tuple/list/dict), use apply to replace nulls
+        if isinstance(mode_value, (tuple, list, dict, set)):
+            df_merged[col] = df_merged[col].apply(lambda x: mode_value if pd.isnull(x) else x)
+        else:
+            df_merged[col].fillna(mode_value, inplace=True)
         
     print("\n--- Post-Imputation Missing Values in Merged Data ---")
     print(df_merged.isnull().sum())

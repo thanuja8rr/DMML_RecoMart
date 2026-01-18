@@ -42,7 +42,7 @@ if __name__ == "__main__":
     # STEP 1: Select required columns
     df = data_customer_details[[
         'customer_id',
-        'product_id',        
+        'product_categories',        
         'total_spend_x'
     ]].dropna()
 
@@ -50,7 +50,7 @@ if __name__ == "__main__":
  
     interaction_matrix = df.pivot_table(
         index='customer_id',
-        columns='product_id',
+        columns='product_categories',
         values='total_spend_x',
         aggfunc='sum',
         fill_value=0
@@ -66,6 +66,8 @@ if __name__ == "__main__":
         columns=interaction_matrix.index
     )
 
+    print("df['product_categories'] sample:")
+    print(df['product_categories'].sample(5))
     # STEP 4: Recommendation Function
     
     def recommend_products(customer_id, top_n=5):
@@ -106,10 +108,10 @@ if __name__ == "__main__":
     # STEP 6: Save Recommendation Artifacts
 
     
-    model_path = os.path.join(_repo_root, 'models', f"{year}_{month}_{day}")
-    os.makedirs(model_path, exist_ok=True)
+    #model_path = os.path.join(_repo_root, 'models', f"{year}_{month}_{day}")
+    #os.makedirs(model_path, exist_ok=True)
 
-    joblib.dump(interaction_matrix, os.path.join(model_path, 'interaction_matrix.joblib'))
-    joblib.dump(customer_similarity_df, os.path.join(model_path, 'customer_similarity.joblib'))
+    #joblib.dump(interaction_matrix, os.path.join(model_path, 'interaction_matrix.joblib'))
+   # joblib.dump(customer_similarity_df, os.path.join(model_path, 'customer_similarity.joblib'))
 
-    print(f"\nRecommendation model saved to: {model_path}")
+    #print(f"\nRecommendation model saved to: {model_path}")
