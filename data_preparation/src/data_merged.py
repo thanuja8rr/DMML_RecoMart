@@ -64,7 +64,6 @@ if __name__ == "__main__":
     print(data_user_interaction.info())
 
     # groupby data_transaction on customer_id to get total purchase amount per customer
-    # Add product_category aggregation by merging unique categories as a list
     
     customer_txn_agg = (data_transaction
     .groupby("customer_id", as_index=False)
@@ -77,7 +76,7 @@ if __name__ == "__main__":
         total_returns=("returns", "sum"),
         churn_flag=("churn", "max"),
         last_purchase_date=("purchase_date", "max"),
-        product_categories=("product_category", lambda x: list(x.unique()))
+        product_categories=("product_category", lambda x: list(set(x)))
     ))
     
     print("\nAggregated Customer Transaction Data Sample:")
