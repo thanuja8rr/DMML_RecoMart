@@ -32,7 +32,7 @@ if __name__ == "__main__":
         dataset="customer_details",
         year=year,
         month=month,
-        day='08',
+        day=day,
         prefix="target"
     )
     
@@ -42,7 +42,7 @@ if __name__ == "__main__":
         dataset="transactions",
         year=year,
         month=month,
-        day='09',
+        day=day,
         prefix="target"
     )
     
@@ -52,7 +52,7 @@ if __name__ == "__main__":
         dataset="user_interactions",
         year=year,
         month=month,
-        day='08',
+        day=day,
         prefix="target"
     )
     
