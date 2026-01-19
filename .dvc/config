@@ -1,7 +1,0 @@
-[core]
-    remote = s3remote
-['remote "myremote"']
-    url = s3://recomart-data-lake/raw
-['remote "s3remote"']
-    url = s3://recomart-data-lake/dvc-cache
-    region = us-east-1
