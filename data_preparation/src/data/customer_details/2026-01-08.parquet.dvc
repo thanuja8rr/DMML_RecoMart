@@ -1,4 +1,4 @@
-md5: 0f2285417f6556f23378053306b62aea
+md5: 3b9ded1ca847a27fcbd064beafd80af3
 frozen: true
 deps:
 - etag: 37a1858f6f8a356107287baea1d4b32a
@@ -10,4 +10,4 @@ outs:
 - md5: 37a1858f6f8a356107287baea1d4b32a
   size: 39755
   hash: md5
-  path: 2026-01-18.parquet
+  path: 2026-01-08.parquet
