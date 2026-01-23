@@ -1,0 +1,132 @@
+datasets:
+
+  customer_details:
+    source:
+      bucket: recomart-data-lake
+      prefix: raw/recomart_batch/customer_details/
+
+    target:
+      bucket: recomart-data-lake
+      prefix: transformed/customer_details/
+
+    rename_columns:
+      Customer_ID: customer_id
+      Gender: gender
+      Age: age
+      City: city
+      Membership Type: membership_type
+      Total Spend: total_spend
+      Items Purchased: items_purchased
+      Average Rating: average_rating
+      Discount Applied: discount_applied
+      Days Since Last Purchase: days_since_last_purchase
+      Satisfaction Level: satisfaction_level
+
+    schema:
+      customer_id: string
+      gender: string
+      age: int
+      city: string
+      membership_type: string
+      total_spend: float
+      items_purchased: int
+      average_rating: float
+      discount_applied: boolean
+      days_since_last_purchase: int
+      satisfaction_level: string
+
+    null_handling:
+      drop_if_null:
+        - customer_id
+
+
+  transactions:
+    source:
+      bucket: recomart-data-lake
+      prefix: raw/recomart_streaming/transactions/
+
+    target:
+      bucket: recomart-data-lake
+      prefix: transformed/transactions/
+
+    rename_columns:
+      Customer ID: customer_id
+      Customer Name: customer_name
+      Purchase Date: purchase_date
+      Product Category: product_category
+      Product Price: product_price
+      Quantity: quantity
+      Total Purchase Amount: total_purchase_amount
+      Payment Method: payment_method
+      Age: age
+      Gender: gender
+      Churn: churn
+      City: city
+      Returns: returns
+
+    schema:
+      customer_id: string
+      customer_name: string
+      purchase_date: timestamp
+      product_category: string
+      product_price: float
+      quantity: int
+      total_purchase_amount: float
+      payment_method: string
+      age: int
+      gender: string
+      churn: int
+      city: string
+      returns: int
+
+    null_handling:
+      drop_if_null:
+        - customer_id
+        - purchase_date
+        - product_category
+
+
+  user_interactions:
+    source:
+      bucket: recomart-data-lake
+      prefix: raw/recomart_batch/user_interactions/
+
+    target:
+      bucket: recomart-data-lake
+      prefix: transformed/user_interactions/
+
+    rename_columns:
+      Customer_ID: customer_id
+      Recency: recency
+      Frequency: frequency
+      Monetary: monetary
+      Avg_Order_Value: avg_order_value
+      Session_Count: session_count
+      Avg_Session_Duration: avg_session_duration
+      Pages_Viewed: pages_viewed
+      Clicks: clicks
+      Campaign_Response: campaign_response
+      Wishlist_Adds: wishlist_adds
+      Cart_Abandon_Rate: cart_abandon_rate
+      Returns: returns
+      Segment_Label: segment_label
+
+    schema:
+      customer_id: string
+      recency: int
+      frequency: int
+      monetary: float
+      avg_order_value: float
+      session_count: int
+      avg_session_duration: float
+      pages_viewed: int
+      clicks: int
+      campaign_response: int
+      wishlist_adds: int
+      cart_abandon_rate: float
+      returns: int
+      segment_label: string
+
+    null_handling:
+      drop_if_null:
+        - customer_id
