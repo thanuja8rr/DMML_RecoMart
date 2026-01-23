@@ -18,6 +18,7 @@ from runner import (
     build_source_prefix,
     build_target_prefix,
 )
+from feature_store.publish_features import publish_user_features
 
 if __name__ == "__main__":
     
@@ -151,3 +152,8 @@ if __name__ == "__main__":
     print(f"Saving merged data to {CSV_PATH}")
     os.makedirs(CSV_PATH, exist_ok=True)
     df_merged.to_csv(os.path.join(CSV_PATH, "merged_customer_data.csv"), index=False)
+
+    #Feature Store publish
+    feature_version = publish_user_features(df_merged)
+    print(f"Features published to Feature Store version: {feature_version}")
+
