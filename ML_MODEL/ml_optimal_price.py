@@ -2,7 +2,7 @@ import sys
 from sklearn.compose import ColumnTransformer
 from sklearn.discriminant_analysis import StandardScaler
 from sklearn.preprocessing import OneHotEncoder
-import yaml
+import mlflow
 import os
 from datetime import datetime
 import numpy as np
@@ -162,6 +162,47 @@ if __name__ == "__main__":
     print(f"Test MAE: {mae:.4f}")
     print(f"Test R^2: {r2:.4f}")
     print(f"Baseline RMSE: {baseline_rmse:.4f}")
+    
+    # Save evaluation matrix
+    evaluation_df = pd.DataFrame({
+    "y_true": y_test,
+    "y_pred": y_pred
+    })
+    
+    evaluation_df["error"] = evaluation_df["y_true"] - evaluation_df["y_pred"]
+    evaluation_df["abs_error"] = np.abs(evaluation_df["error"])
+
+    os.makedirs(os.path.join(_repo_root, 'evaluation_matrix', 'optimal_price', f"{year}_{month}_{day}"), exist_ok=True)
+    evaluation_df.to_csv(os.path.join(_repo_root, 'evaluation_matrix', 'optimal_price', f"{year}_{month}_{day}", 'model_evaluation.csv'), index=False)
+    print(f'Saved evaluation matrix to evaluation_matrix/optimal_price/{year}_{month}_{day}/model_evaluation.csv')
+
+    #Log model metadata + evaluation to MLflow
+    mlflow.set_experiment("Optimal_Price_Prediction")
+    if mlflow.active_run():
+        mlflow.end_run()
+    
+    with mlflow.start_run(run_name="Price_Regression_Model"):
+        mlflow.log_param("model_type", "RandomForestRegressor")
+        for param, value in search.best_params_.items():
+            mlflow.log_param(param, value)
+
+        mlflow.log_metric("test_rmse", rmse)
+        mlflow.log_metric("test_mae", mae)
+        mlflow.log_metric("test_r2", r2)
+
+        mlflow.sklearn.log_model(best, "optimal_price_model")
+
+        mlflow.log_text(
+            f"""Model Performance Report
+            --------------------------
+            Model Type: RandomForestRegressor
+            Test RMSE: {rmse:.4f}
+            Test MAE:  {mae:.4f}
+            Test R^2:  {r2:.4f}
+            Baseline RMSE: {baseline_rmse:.4f}
+            """,
+            artifact_file="optimal_price_performance_report.txt"
+        )
 
     # Diagnostic plots
     os.makedirs(os.path.join(_repo_root, 'ML_MODEL', 'plots'), exist_ok=True)
@@ -188,4 +229,9 @@ if __name__ == "__main__":
     os.makedirs(os.path.join(_repo_root, 'models', f"{year}_{month}_{day}"), exist_ok=True)
     joblib.dump(best, os.path.join(_repo_root, 'models', f"{year}_{month}_{day}", 'best_price_model.joblib'))
     print(f'Saved best model to models/{year}_{month}_{day}/best_price_model.joblib')
+    
+    #predict the price for a sample input
+    sample_input = X_test.iloc[0:1]
+    predicted_price = best.predict(sample_input)
+    print(f"Predicted optimal price for sample input:\n{predicted_price}")
 

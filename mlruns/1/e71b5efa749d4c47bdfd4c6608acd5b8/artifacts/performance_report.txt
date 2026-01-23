@@ -1,0 +1,6 @@
+Model Performance Report
+            --------------------------
+            Model Type: Matrix Factorization (SVD)
+            Precision@5: 0.3985
+            Recall@5: 0.8162
+            
