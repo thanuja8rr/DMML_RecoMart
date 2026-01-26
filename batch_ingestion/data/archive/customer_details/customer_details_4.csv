@@ -1,0 +1,2401 @@
+Customer_ID,Gender,Age,City,Membership Type,Total Spend,Items Purchased,Average Rating,Discount Applied,Days Since Last Purchase,Satisfaction Level
+CUST05100,Female,38,Los Angeles,Bronze,1214.12,19,3.3,FALSE,31,Neutral
+CUST05101,Female,38,San Francisco,Gold,1048.68,21,3,TRUE,13,Satisfied
+CUST05102,Female,32,San Francisco,Silver,531.92,14,3.3,TRUE,15,Unsatisfied
+CUST05103,Male,35,Miami,Gold,608.47,13,4.9,FALSE,11,Unsatisfied
+CUST05104,Female,27,New York,Gold,456.62,9,3.4,FALSE,63,Unsatisfied
+CUST05105,Female,29,Houston,Gold,1308.49,18,4.8,TRUE,21,Neutral
+CUST05106,Female,31,San Francisco,Silver,1022.81,11,3.4,TRUE,62,Unsatisfied
+CUST05107,Female,43,Los Angeles,Bronze,762.17,21,4.8,FALSE,20,Satisfied
+CUST05108,Male,31,Los Angeles,Silver,550.95,19,4.2,FALSE,14,Unsatisfied
+CUST05109,Female,42,Miami,Bronze,947.75,15,3.2,FALSE,42,Neutral
+CUST05110,Female,39,San Francisco,Silver,993.47,10,4.1,TRUE,23,Neutral
+CUST05111,Male,36,Los Angeles,Gold,1189.47,9,3.6,TRUE,55,Unsatisfied
+CUST05112,Female,27,Houston,Silver,1486.75,13,3.7,TRUE,26,Unsatisfied
+CUST05113,Male,28,Los Angeles,Bronze,893.29,14,3.8,TRUE,63,Neutral
+CUST05114,Female,36,Miami,Gold,861.21,11,3.8,FALSE,57,Satisfied
+CUST05115,Male,31,San Francisco,Bronze,821.16,19,4.3,TRUE,11,Satisfied
+CUST05116,Male,39,Miami,Gold,1328.11,14,4.5,FALSE,30,Unsatisfied
+CUST05117,Male,41,San Francisco,Gold,584.2,11,3.6,FALSE,43,Unsatisfied
+CUST05118,Male,32,Los Angeles,Silver,792.19,15,4.8,FALSE,36,Unsatisfied
+CUST05119,Female,33,Houston,Bronze,1215.01,13,4.8,FALSE,49,Neutral
+CUST05120,Female,41,New York,Silver,428.21,11,3.1,FALSE,50,Neutral
+CUST05121,Male,32,Los Angeles,Bronze,731.81,19,3,TRUE,20,Unsatisfied
+CUST05122,Male,34,New York,Silver,1122.36,15,3.8,TRUE,63,Neutral
+CUST05123,Male,38,San Francisco,Gold,617.08,11,4.1,FALSE,9,Neutral
+CUST05124,Female,26,San Francisco,Bronze,746.6,14,3.5,FALSE,44,Satisfied
+CUST05125,Male,33,Chicago,Bronze,949.97,18,3.5,TRUE,38,Neutral
+CUST05126,Female,29,San Francisco,Silver,878.95,10,4.3,TRUE,61,Unsatisfied
+CUST05127,Female,28,San Francisco,Bronze,528.42,15,4.1,FALSE,63,Satisfied
+CUST05128,Male,28,Chicago,Silver,1451.58,18,3.3,TRUE,31,Neutral
+CUST05129,Male,38,New York,Silver,459.93,12,4.7,FALSE,45,Satisfied
+CUST05130,Female,33,San Francisco,Bronze,1242.49,12,4.3,FALSE,36,Neutral
+CUST05131,Male,32,Miami,Silver,490.03,20,3.7,TRUE,57,Neutral
+CUST05132,Male,26,San Francisco,Bronze,929.17,9,4.3,FALSE,61,Satisfied
+CUST05133,Female,41,San Francisco,Gold,605.38,19,3.2,TRUE,13,Neutral
+CUST05134,Male,31,Los Angeles,Silver,567.32,9,3.9,TRUE,44,Unsatisfied
+CUST05135,Male,32,San Francisco,Gold,550.46,10,3.3,FALSE,62,Neutral
+CUST05136,Female,37,San Francisco,Silver,913.08,7,3.1,FALSE,55,Satisfied
+CUST05137,Male,34,Miami,Bronze,982.63,12,3.6,FALSE,18,Satisfied
+CUST05138,Male,36,Chicago,Silver,558.76,7,3.3,TRUE,13,Neutral
+CUST05139,Female,35,Chicago,Silver,1497.24,17,4.2,FALSE,22,Unsatisfied
+CUST05140,Male,26,Chicago,Bronze,696.74,10,4.3,TRUE,32,Neutral
+CUST05141,Female,43,Los Angeles,Gold,919.79,21,3.3,TRUE,36,Neutral
+CUST05142,Male,29,San Francisco,Bronze,650.71,19,3,FALSE,29,Neutral
+CUST05143,Female,30,New York,Gold,958.71,13,4.5,TRUE,53,Neutral
+CUST05144,Female,34,New York,Gold,1249.45,18,3,FALSE,59,Unsatisfied
+CUST05145,Male,42,Miami,Silver,988.86,12,3.7,FALSE,48,Neutral
+CUST05146,Female,28,Los Angeles,Silver,727.67,14,3.9,TRUE,20,Unsatisfied
+CUST05147,Male,41,Houston,Gold,686.35,10,4.6,FALSE,28,Neutral
+CUST05148,Female,30,Los Angeles,Bronze,1252.69,15,4.6,FALSE,59,Unsatisfied
+CUST05149,Male,41,San Francisco,Gold,541.96,16,4.4,FALSE,40,Neutral
+CUST05150,Female,28,Houston,Silver,821.2,14,3.5,FALSE,59,Satisfied
+CUST05151,Female,40,New York,Bronze,578.84,20,4.4,FALSE,46,Neutral
+CUST05152,Male,28,Los Angeles,Bronze,696.97,21,3.5,FALSE,48,Neutral
+CUST05153,Male,39,Miami,Silver,580.17,11,3.4,FALSE,50,Satisfied
+CUST05154,Female,41,New York,Bronze,1394.5,20,4,TRUE,29,Satisfied
+CUST05155,Female,42,Los Angeles,Bronze,1222.7,12,4.3,FALSE,25,Neutral
+CUST05156,Female,43,San Francisco,Gold,1033.04,11,3.1,FALSE,9,Unsatisfied
+CUST05157,Female,43,San Francisco,Gold,659.75,21,3.1,TRUE,59,Satisfied
+CUST05158,Female,39,Houston,Silver,976.79,12,4.5,FALSE,52,Satisfied
+CUST05159,Female,43,San Francisco,Gold,988.56,7,4.6,FALSE,36,Satisfied
+CUST05160,Female,40,San Francisco,Bronze,1065.73,10,4.1,TRUE,62,Satisfied
+CUST05161,Female,40,New York,Silver,477.45,15,3.8,FALSE,10,Satisfied
+CUST05162,Male,31,New York,Silver,1490.04,10,4.6,TRUE,25,Satisfied
+CUST05163,Male,40,Los Angeles,Silver,927.11,8,4.4,FALSE,47,Neutral
+CUST05164,Male,43,Miami,Bronze,1438.6,12,4.1,TRUE,22,Neutral
+CUST05165,Male,29,Chicago,Gold,421.68,8,3.6,FALSE,22,Satisfied
+CUST05166,Female,33,Chicago,Bronze,685.42,9,3.4,TRUE,52,Unsatisfied
+CUST05167,Female,40,San Francisco,Bronze,526.16,13,3.8,TRUE,56,Unsatisfied
+CUST05168,Male,28,Los Angeles,Gold,1264.54,10,3.5,TRUE,26,Unsatisfied
+CUST05169,Female,40,Chicago,Gold,765.91,7,3.6,FALSE,48,Neutral
+CUST05170,Female,38,Chicago,Bronze,1343.16,15,4,TRUE,42,Neutral
+CUST05171,Male,34,Chicago,Gold,1334.17,12,3.3,FALSE,51,Neutral
+CUST05172,Male,27,Chicago,Bronze,1151.58,15,4.5,TRUE,9,Neutral
+CUST05173,Male,33,Houston,Gold,1149.35,9,3.3,FALSE,50,Satisfied
+CUST05174,Female,42,Chicago,Bronze,1187.49,11,3.9,TRUE,26,Satisfied
+CUST05175,Female,38,Houston,Gold,1158.21,15,4.4,TRUE,56,Unsatisfied
+CUST05176,Male,26,Houston,Silver,840,12,3.9,TRUE,42,Unsatisfied
+CUST05177,Male,27,Los Angeles,Gold,1168.26,8,3.7,TRUE,31,Satisfied
+CUST05178,Male,40,Chicago,Bronze,1406.29,21,3.9,FALSE,57,Unsatisfied
+CUST05179,Male,37,Chicago,Gold,779.72,7,4.6,FALSE,24,Neutral
+CUST05180,Female,39,Houston,Gold,1458.97,15,4.9,TRUE,27,Unsatisfied
+CUST05181,Male,27,Los Angeles,Bronze,425.87,7,4.2,TRUE,45,Neutral
+CUST05182,Female,43,New York,Gold,798.04,20,4.5,FALSE,63,Unsatisfied
+CUST05183,Male,32,New York,Silver,557.34,21,3,FALSE,14,Neutral
+CUST05184,Female,31,New York,Silver,551.26,11,4.7,FALSE,32,Unsatisfied
+CUST05185,Female,39,Chicago,Silver,1315.36,7,4.8,TRUE,25,Neutral
+CUST05186,Male,33,Los Angeles,Silver,1429.55,11,4.1,FALSE,56,Satisfied
+CUST05187,Female,27,New York,Gold,1273.57,11,4.4,TRUE,24,Satisfied
+CUST05188,Male,42,San Francisco,Silver,1494.16,13,4,FALSE,47,Neutral
+CUST05189,Male,30,San Francisco,Gold,650.77,13,3.5,TRUE,56,Satisfied
+CUST05190,Male,39,Los Angeles,Silver,566.99,17,4.6,FALSE,49,Unsatisfied
+CUST05191,Female,28,Chicago,Silver,988.42,16,4.1,TRUE,63,Satisfied
+CUST05192,Male,30,Houston,Bronze,1330.45,7,4.1,TRUE,14,Neutral
+CUST05193,Female,41,New York,Gold,454.99,15,4.3,FALSE,24,Satisfied
+CUST05194,Male,43,Chicago,Gold,1515.18,7,4.6,FALSE,17,Unsatisfied
+CUST05195,Female,42,Houston,Gold,1078.87,11,4.4,TRUE,37,Neutral
+CUST05196,Male,36,New York,Bronze,1496.74,13,3.4,FALSE,12,Satisfied
+CUST05197,Male,42,Miami,Gold,815.79,18,3.9,TRUE,34,Satisfied
+CUST05198,Female,41,Miami,Bronze,918.89,14,4.9,TRUE,62,Satisfied
+CUST05199,Female,27,Chicago,Gold,1245.39,8,4.1,TRUE,46,Unsatisfied
+CUST05200,Female,29,San Francisco,Silver,1290.14,20,4.8,FALSE,34,Satisfied
+CUST05201,Male,32,Chicago,Bronze,669.3,7,4.5,FALSE,22,Unsatisfied
+CUST05202,Female,27,New York,Bronze,1442.23,10,4.3,TRUE,43,Neutral
+CUST05203,Female,31,Chicago,Bronze,1373.03,18,3.7,TRUE,63,Unsatisfied
+CUST05204,Female,42,Chicago,Gold,431,21,3.6,TRUE,57,Satisfied
+CUST05205,Female,32,New York,Silver,553.42,10,4.2,FALSE,51,Neutral
+CUST05206,Male,30,San Francisco,Bronze,961.12,16,3.8,TRUE,32,Satisfied
+CUST05207,Female,30,Miami,Bronze,922.14,18,4.5,TRUE,16,Satisfied
+CUST05208,Female,41,Houston,Gold,1196.62,12,4.4,TRUE,48,Unsatisfied
+CUST05209,Male,34,New York,Gold,510.32,7,3.6,TRUE,33,Satisfied
+CUST05210,Male,30,Chicago,Silver,1126.14,20,4.3,FALSE,12,Unsatisfied
+CUST05211,Male,33,Los Angeles,Bronze,1094.54,7,3.9,TRUE,23,Neutral
+CUST05212,Female,34,Chicago,Bronze,669.95,9,3.6,TRUE,24,Neutral
+CUST05213,Female,30,Houston,Bronze,1012.48,11,3.8,TRUE,62,Neutral
+CUST05214,Female,35,Chicago,Bronze,657.29,18,4.7,TRUE,19,Satisfied
+CUST05215,Female,27,Los Angeles,Bronze,573.78,12,3.7,FALSE,36,Unsatisfied
+CUST05216,Female,34,Houston,Silver,1046.58,11,3.5,TRUE,15,Satisfied
+CUST05217,Male,36,Chicago,Bronze,1495.11,19,3.7,FALSE,58,Satisfied
+CUST05218,Female,29,Los Angeles,Gold,673.63,19,3.4,TRUE,46,Unsatisfied
+CUST05219,Female,27,Chicago,Bronze,804.97,19,4,FALSE,32,Satisfied
+CUST05220,Female,31,San Francisco,Bronze,695.42,11,3.3,TRUE,39,Neutral
+CUST05221,Female,39,Houston,Bronze,706.38,15,4.6,FALSE,12,Unsatisfied
+CUST05222,Female,26,Miami,Bronze,859.17,8,3.4,FALSE,45,Neutral
+CUST05223,Female,43,San Francisco,Bronze,1189.37,18,4.1,FALSE,43,Satisfied
+CUST05224,Male,32,New York,Silver,453.85,18,3.2,FALSE,14,Satisfied
+CUST05225,Male,26,New York,Gold,1472.54,7,4.9,TRUE,54,Neutral
+CUST05226,Male,26,Chicago,Silver,462.14,12,3.9,FALSE,41,Satisfied
+CUST05227,Male,26,New York,Gold,1388.37,15,4.6,TRUE,60,Satisfied
+CUST05228,Male,29,New York,Gold,1402.93,13,4.5,TRUE,40,Unsatisfied
+CUST05229,Male,29,Chicago,Gold,992.62,14,4.4,TRUE,54,Unsatisfied
+CUST05230,Female,43,Chicago,Bronze,562.77,11,4.6,TRUE,46,Neutral
+CUST05231,Female,36,Miami,Silver,1037.72,16,3.2,TRUE,43,Satisfied
+CUST05232,Male,26,Los Angeles,Gold,1108.14,10,4.3,FALSE,25,Neutral
+CUST05233,Male,35,Chicago,Gold,1362.31,12,3.5,TRUE,62,Satisfied
+CUST05234,Female,34,Miami,Bronze,1021.91,9,4.5,FALSE,40,Unsatisfied
+CUST05235,Female,29,San Francisco,Bronze,866.4,7,4.8,TRUE,22,Unsatisfied
+CUST05236,Male,31,New York,Silver,1340.72,17,4.7,TRUE,27,Satisfied
+CUST05237,Male,41,Los Angeles,Gold,1498.97,10,3.2,FALSE,32,Unsatisfied
+CUST05238,Male,27,Houston,Gold,1126.41,15,3.7,TRUE,47,Unsatisfied
+CUST05239,Female,43,San Francisco,Gold,1380.76,10,3.7,FALSE,19,Satisfied
+CUST05240,Male,35,Chicago,Silver,1074.98,7,3.2,TRUE,15,Unsatisfied
+CUST05241,Male,42,San Francisco,Bronze,1175.98,20,3.2,FALSE,53,Satisfied
+CUST05242,Male,38,Houston,Bronze,1174.18,10,3.7,TRUE,32,Neutral
+CUST05243,Male,43,Miami,Silver,1192.62,13,4.9,FALSE,63,Satisfied
+CUST05244,Female,38,Chicago,Bronze,766.9,9,4.1,FALSE,61,Neutral
+CUST05245,Male,42,Chicago,Gold,1049.38,16,4.2,FALSE,32,Satisfied
+CUST05246,Female,30,Los Angeles,Gold,1069.87,12,3.9,TRUE,22,Satisfied
+CUST05247,Female,36,Miami,Silver,760.31,21,4.3,FALSE,32,Satisfied
+CUST05248,Male,32,New York,Bronze,798.89,20,4.8,TRUE,19,Satisfied
+CUST05249,Male,35,San Francisco,Silver,1256.36,7,4.1,FALSE,16,Satisfied
+CUST05250,Female,42,Houston,Silver,1057.22,17,3.1,TRUE,52,Neutral
+CUST05251,Female,40,Los Angeles,Bronze,576.32,10,3.9,TRUE,23,Unsatisfied
+CUST05252,Female,43,Houston,Silver,1339.99,9,4.9,TRUE,50,Satisfied
+CUST05253,Female,27,Los Angeles,Gold,1390.44,20,3.7,TRUE,62,Neutral
+CUST05254,Female,29,Chicago,Silver,927.89,7,4.1,FALSE,10,Neutral
+CUST05255,Male,28,San Francisco,Gold,642.54,9,3.2,FALSE,32,Satisfied
+CUST05256,Male,32,Los Angeles,Gold,1461.98,21,3.3,FALSE,53,Satisfied
+CUST05257,Male,43,Chicago,Silver,1389.5,10,4.7,FALSE,18,Satisfied
+CUST05258,Female,35,Chicago,Gold,681.89,11,3.6,TRUE,40,Neutral
+CUST05259,Female,32,Miami,Silver,516.84,12,3.6,FALSE,25,Satisfied
+CUST05260,Female,33,Chicago,Silver,899.62,8,3.7,TRUE,62,Satisfied
+CUST05261,Female,31,New York,Bronze,1161.13,8,4.8,FALSE,18,Unsatisfied
+CUST05262,Male,26,Miami,Silver,605.36,12,3.2,TRUE,30,Neutral
+CUST05263,Male,29,Miami,Gold,980.11,11,4.6,TRUE,14,Satisfied
+CUST05264,Female,39,New York,Silver,882.71,7,3.6,TRUE,35,Neutral
+CUST05265,Female,42,New York,Silver,1398.69,9,4.6,TRUE,28,Satisfied
+CUST05266,Male,43,Houston,Bronze,887.32,17,4.9,TRUE,9,Satisfied
+CUST05267,Male,36,Los Angeles,Bronze,1002.92,11,3.7,TRUE,25,Neutral
+CUST05268,Male,39,Houston,Gold,1470.5,21,3.2,TRUE,9,Neutral
+CUST05269,Female,34,Los Angeles,Gold,743.25,19,3.3,TRUE,45,Neutral
+CUST05270,Male,40,Houston,Gold,731.38,18,4.4,FALSE,23,Neutral
+CUST05271,Female,37,New York,Gold,1297.79,18,3.3,TRUE,63,Unsatisfied
+CUST05272,Male,35,Los Angeles,Bronze,718.67,8,3.5,FALSE,9,Neutral
+CUST05273,Male,31,New York,Silver,1333.59,7,3.4,FALSE,25,Satisfied
+CUST05274,Male,31,New York,Bronze,516.78,15,3.7,TRUE,54,Satisfied
+CUST05275,Female,33,Houston,Bronze,534.22,21,3.1,FALSE,53,Neutral
+CUST05276,Female,26,Chicago,Bronze,1410.64,11,4.6,FALSE,51,Neutral
+CUST05277,Male,42,Los Angeles,Silver,1010.72,8,4.6,FALSE,52,Neutral
+CUST05278,Female,42,Miami,Silver,1208.18,16,3.8,TRUE,46,Neutral
+CUST05279,Male,40,Miami,Bronze,660.71,10,4.2,FALSE,51,Neutral
+CUST05280,Female,32,Los Angeles,Silver,595.25,9,4.2,TRUE,10,Satisfied
+CUST05281,Male,28,Los Angeles,Bronze,1337.01,13,4.4,TRUE,26,Unsatisfied
+CUST05282,Female,36,Los Angeles,Bronze,808.62,7,4,FALSE,20,Neutral
+CUST05283,Female,34,Los Angeles,Gold,915.57,21,4,TRUE,37,Neutral
+CUST05284,Male,35,Chicago,Bronze,441.83,16,4.2,FALSE,31,Neutral
+CUST05285,Male,27,New York,Bronze,838.86,18,4.3,TRUE,55,Neutral
+CUST05286,Female,26,Los Angeles,Bronze,1265.45,18,3.7,FALSE,17,Unsatisfied
+CUST05287,Male,41,Houston,Gold,1321.84,10,3.6,TRUE,16,Unsatisfied
+CUST05288,Male,43,Los Angeles,Silver,1185.93,13,3.5,FALSE,58,Satisfied
+CUST05289,Male,42,New York,Gold,1178.63,17,4,FALSE,24,Neutral
+CUST05290,Male,31,New York,Silver,972.37,16,3.7,TRUE,31,Neutral
+CUST05291,Female,39,New York,Gold,1007.97,19,4,FALSE,61,Satisfied
+CUST05292,Male,40,Houston,Silver,1234.6,11,3.8,TRUE,37,Satisfied
+CUST05293,Female,39,San Francisco,Gold,685.13,10,4.6,TRUE,18,Neutral
+CUST05294,Female,28,Miami,Bronze,667.62,10,3.1,TRUE,20,Unsatisfied
+CUST05295,Female,37,Houston,Silver,1464.55,17,4.1,TRUE,60,Satisfied
+CUST05296,Female,27,Los Angeles,Gold,441.52,18,4.1,FALSE,20,Neutral
+CUST05297,Male,28,Chicago,Gold,565.51,20,3.7,FALSE,38,Neutral
+CUST05298,Female,43,Chicago,Gold,1043.47,8,3.8,FALSE,18,Neutral
+CUST05299,Male,26,New York,Silver,1229.28,14,4.5,FALSE,22,Satisfied
+CUST05300,Male,31,Chicago,Bronze,1007.48,18,3.5,TRUE,12,Satisfied
+CUST05301,Female,30,Miami,Gold,804.67,10,4.7,TRUE,55,Satisfied
+CUST05302,Male,26,Los Angeles,Silver,1495.67,8,4.7,TRUE,28,Neutral
+CUST05303,Female,26,Chicago,Silver,1191.58,15,4.2,FALSE,49,Satisfied
+CUST05304,Male,41,Miami,Bronze,1333.06,20,4.5,FALSE,47,Neutral
+CUST05305,Male,37,Miami,Bronze,455.45,20,4.2,TRUE,15,Unsatisfied
+CUST05306,Male,33,San Francisco,Bronze,672.51,19,4,TRUE,38,Unsatisfied
+CUST05307,Female,41,San Francisco,Silver,825.87,18,4.8,TRUE,60,Unsatisfied
+CUST05308,Female,26,Chicago,Silver,613.36,16,3.5,TRUE,49,Satisfied
+CUST05309,Female,29,Miami,Bronze,491.67,19,3.3,TRUE,32,Neutral
+CUST05310,Male,35,New York,Gold,660.49,13,3.5,TRUE,18,Satisfied
+CUST05311,Female,36,San Francisco,Bronze,1002.76,21,4.2,FALSE,60,Unsatisfied
+CUST05312,Male,42,Miami,Bronze,1182.59,9,3.4,FALSE,53,Neutral
+CUST05313,Male,32,San Francisco,Bronze,1269.42,21,4.7,TRUE,46,Unsatisfied
+CUST05314,Male,37,Los Angeles,Bronze,458.43,13,3.8,FALSE,44,Neutral
+CUST05315,Male,32,Miami,Gold,885.57,7,4.6,FALSE,25,Satisfied
+CUST05316,Female,37,Miami,Gold,546.37,18,3.5,FALSE,29,Neutral
+CUST05317,Female,40,Houston,Bronze,889.13,7,3.6,FALSE,54,Unsatisfied
+CUST05318,Male,27,Los Angeles,Silver,892.21,10,3.1,TRUE,11,Neutral
+CUST05319,Male,39,Houston,Silver,963.47,10,3.5,TRUE,9,Neutral
+CUST05320,Male,38,San Francisco,Gold,1401.22,10,3.9,FALSE,26,Unsatisfied
+CUST05321,Female,29,Los Angeles,Bronze,1303.89,15,4.8,TRUE,10,Unsatisfied
+CUST05322,Male,39,Chicago,Silver,1117.11,12,3.7,FALSE,48,Unsatisfied
+CUST05323,Female,39,New York,Gold,1392.98,9,4.2,TRUE,56,Unsatisfied
+CUST05324,Female,41,San Francisco,Gold,1163.43,12,3.8,TRUE,12,Neutral
+CUST05325,Female,32,Miami,Gold,1319.16,8,3.1,FALSE,40,Neutral
+CUST05326,Male,27,Chicago,Gold,1036.2,8,4,TRUE,27,Unsatisfied
+CUST05327,Female,35,San Francisco,Bronze,993.42,13,3.1,TRUE,28,Neutral
+CUST05328,Female,43,New York,Gold,1214.04,20,4.7,TRUE,50,Unsatisfied
+CUST05329,Female,42,Miami,Silver,432.64,9,4.4,FALSE,57,Neutral
+CUST05330,Female,30,Los Angeles,Bronze,1176.64,13,3.7,FALSE,57,Satisfied
+CUST05331,Female,37,New York,Gold,1447.46,9,4.2,FALSE,61,Neutral
+CUST05332,Male,31,Houston,Silver,1202.78,18,3.2,TRUE,15,Unsatisfied
+CUST05333,Male,34,San Francisco,Silver,451.62,18,4.3,TRUE,17,Satisfied
+CUST05334,Female,26,Miami,Silver,829.99,8,4.6,FALSE,15,Satisfied
+CUST05335,Male,40,San Francisco,Bronze,1308.87,10,4.6,FALSE,35,Unsatisfied
+CUST05336,Female,31,New York,Bronze,1474.18,21,3.5,FALSE,29,Unsatisfied
+CUST05337,Male,43,Miami,Silver,821.42,10,3.5,FALSE,43,Neutral
+CUST05338,Male,31,New York,Bronze,1343.94,9,4,TRUE,32,Neutral
+CUST05339,Female,38,San Francisco,Gold,1369.02,15,4.8,TRUE,40,Satisfied
+CUST05340,Female,26,Houston,Gold,547.56,12,4.7,TRUE,20,Neutral
+CUST05341,Male,38,Miami,Gold,1349.03,11,3.7,TRUE,31,Neutral
+CUST05342,Male,32,Miami,Bronze,770.49,19,4.5,FALSE,44,Neutral
+CUST05343,Male,40,Miami,Bronze,1068.88,18,4.8,FALSE,57,Satisfied
+CUST05344,Female,37,San Francisco,Bronze,1008.67,18,3.5,FALSE,37,Neutral
+CUST05345,Female,26,Chicago,Silver,1146.33,12,4.6,TRUE,11,Neutral
+CUST05346,Male,40,Houston,Gold,1232.2,19,3.5,FALSE,51,Unsatisfied
+CUST05347,Female,29,San Francisco,Silver,899.87,17,3.7,FALSE,16,Satisfied
+CUST05348,Male,38,Los Angeles,Silver,1396.2,14,3.4,FALSE,42,Unsatisfied
+CUST05349,Female,30,Chicago,Gold,1308.78,11,4,TRUE,22,Satisfied
+CUST05350,Female,27,San Francisco,Bronze,1282.07,19,4.6,FALSE,44,Unsatisfied
+CUST05351,Female,26,Los Angeles,Silver,919.13,21,4,FALSE,56,Unsatisfied
+CUST05352,Male,41,New York,Silver,452.48,19,3.2,TRUE,54,Unsatisfied
+CUST05353,Male,31,Los Angeles,Bronze,956.86,10,3.5,TRUE,40,Unsatisfied
+CUST05354,Male,41,Houston,Bronze,1407.45,13,4.1,FALSE,15,Neutral
+CUST05355,Female,39,Miami,Gold,622.07,18,4.1,FALSE,18,Neutral
+CUST05356,Female,28,Houston,Silver,1500.79,20,4.1,FALSE,20,Neutral
+CUST05357,Male,40,Chicago,Gold,1306.77,11,3.1,TRUE,63,Unsatisfied
+CUST05358,Male,28,San Francisco,Silver,1198.21,10,4.4,TRUE,48,Satisfied
+CUST05359,Female,27,Houston,Gold,1161.97,20,4.7,FALSE,31,Satisfied
+CUST05360,Female,26,San Francisco,Gold,1061.99,11,4,TRUE,19,Unsatisfied
+CUST05361,Female,34,Miami,Bronze,1210.24,17,4.4,TRUE,60,Unsatisfied
+CUST05362,Female,34,Chicago,Silver,878.82,10,4.7,TRUE,21,Neutral
+CUST05363,Female,32,Chicago,Gold,1348.48,14,4.2,FALSE,20,Unsatisfied
+CUST05364,Female,28,Houston,Bronze,1183.26,14,4.3,TRUE,15,Neutral
+CUST05365,Male,43,Miami,Bronze,1266.35,7,4.4,TRUE,61,Neutral
+CUST05366,Female,36,Chicago,Bronze,1289.91,20,3.5,FALSE,52,Unsatisfied
+CUST05367,Male,32,Miami,Silver,512.93,18,4.1,TRUE,18,Satisfied
+CUST05368,Female,34,Los Angeles,Gold,472.52,9,4.6,FALSE,15,Satisfied
+CUST05369,Female,26,Houston,Silver,1299.33,17,3.6,TRUE,59,Unsatisfied
+CUST05370,Male,39,Miami,Silver,698.53,10,4.7,FALSE,35,Neutral
+CUST05371,Female,31,San Francisco,Bronze,1056.38,8,4.2,TRUE,15,Neutral
+CUST05372,Male,32,New York,Silver,903.01,20,3.8,TRUE,63,Satisfied
+CUST05373,Male,35,Los Angeles,Silver,435.25,19,4.2,TRUE,58,Neutral
+CUST05374,Male,32,Houston,Gold,455.48,11,3.8,TRUE,32,Satisfied
+CUST05375,Female,27,Houston,Bronze,1328.33,17,4.6,FALSE,31,Unsatisfied
+CUST05376,Male,29,Houston,Bronze,1084.9,14,3.9,TRUE,33,Unsatisfied
+CUST05377,Male,42,San Francisco,Gold,991.9,18,4.7,TRUE,52,Neutral
+CUST05378,Female,26,Los Angeles,Silver,1458.37,8,4,TRUE,44,Unsatisfied
+CUST05379,Male,35,San Francisco,Gold,602.84,20,4.3,FALSE,41,Unsatisfied
+CUST05380,Male,40,Chicago,Gold,696.97,15,4.9,TRUE,45,Neutral
+CUST05381,Female,35,Miami,Silver,1250.25,19,3.3,TRUE,50,Neutral
+CUST05382,Male,37,San Francisco,Bronze,1270.77,13,4.4,TRUE,47,Satisfied
+CUST05383,Female,41,San Francisco,Gold,859.95,12,3.3,FALSE,60,Unsatisfied
+CUST05384,Male,34,Chicago,Silver,1465.72,14,4.6,TRUE,15,Unsatisfied
+CUST05385,Female,40,New York,Bronze,1451.61,20,4.1,FALSE,38,Neutral
+CUST05386,Male,42,New York,Gold,424.57,8,4.8,TRUE,39,Unsatisfied
+CUST05387,Male,39,Miami,Gold,601.96,20,4.6,TRUE,53,Satisfied
+CUST05388,Female,43,Chicago,Bronze,1320.67,11,3.1,FALSE,54,Satisfied
+CUST05389,Male,27,Los Angeles,Gold,782.66,10,3.3,TRUE,45,Neutral
+CUST05390,Male,29,San Francisco,Gold,516.7,14,4.1,FALSE,29,Unsatisfied
+CUST05391,Male,43,Miami,Silver,1281.6,19,4,FALSE,42,Satisfied
+CUST05392,Female,32,New York,Gold,915.07,7,3.3,FALSE,54,Unsatisfied
+CUST05393,Female,38,Los Angeles,Gold,957.03,18,3.2,TRUE,29,Neutral
+CUST05394,Female,40,Houston,Silver,617.54,9,4.1,TRUE,48,Neutral
+CUST05395,Male,26,Chicago,Silver,1143.93,16,3.1,FALSE,28,Unsatisfied
+CUST05396,Female,36,Houston,Bronze,1022.29,14,4.7,TRUE,42,Satisfied
+CUST05397,Male,35,San Francisco,Bronze,640.06,11,4.5,FALSE,16,Neutral
+CUST05398,Female,30,Houston,Bronze,788.33,10,4.5,TRUE,40,Unsatisfied
+CUST05399,Female,41,Houston,Silver,1072.92,12,3,FALSE,60,Unsatisfied
+CUST05400,Female,36,San Francisco,Gold,1436.76,18,3.1,FALSE,38,Satisfied
+CUST05401,Female,31,New York,Gold,1431.77,11,4,TRUE,37,Neutral
+CUST05402,Male,34,Houston,Gold,730.17,9,4.9,FALSE,13,Unsatisfied
+CUST05403,Female,38,New York,Gold,1226.82,19,3.7,FALSE,38,Neutral
+CUST05404,Male,33,Miami,Silver,1271.08,17,3.7,TRUE,20,Neutral
+CUST05405,Female,39,Houston,Bronze,1308.03,20,3.3,TRUE,47,Neutral
+CUST05406,Male,26,Houston,Bronze,1043.95,11,4.3,TRUE,35,Unsatisfied
+CUST05407,Male,42,San Francisco,Bronze,422.46,10,4.2,FALSE,61,Unsatisfied
+CUST05408,Female,30,San Francisco,Silver,1255.73,7,3.2,TRUE,21,Satisfied
+CUST05409,Male,27,Houston,Bronze,529.05,7,3.9,FALSE,55,Satisfied
+CUST05410,Male,34,Houston,Silver,540.45,20,4.3,TRUE,18,Neutral
+CUST05411,Female,29,San Francisco,Gold,1082.62,21,3.9,TRUE,44,Unsatisfied
+CUST05412,Female,42,San Francisco,Silver,1501.82,13,4.3,TRUE,39,Neutral
+CUST05413,Female,42,Los Angeles,Silver,679.85,10,4.6,FALSE,24,Unsatisfied
+CUST05414,Male,43,Chicago,Bronze,1127.2,7,4.3,TRUE,47,Unsatisfied
+CUST05415,Female,41,Los Angeles,Gold,747.64,12,4.2,FALSE,53,Neutral
+CUST05416,Female,33,Houston,Silver,1407.76,17,4.6,TRUE,44,Satisfied
+CUST05417,Male,36,Chicago,Silver,1069.19,18,4.7,TRUE,34,Unsatisfied
+CUST05418,Female,43,Los Angeles,Silver,640.95,21,3.7,TRUE,52,Neutral
+CUST05419,Female,35,Miami,Silver,701.58,17,3.3,TRUE,28,Satisfied
+CUST05420,Male,38,Chicago,Bronze,890.55,18,4.6,TRUE,42,Satisfied
+CUST05421,Female,42,San Francisco,Bronze,546.18,17,3.4,TRUE,45,Unsatisfied
+CUST05422,Male,43,Chicago,Bronze,498.14,17,4.8,FALSE,16,Neutral
+CUST05423,Female,35,San Francisco,Gold,1165.19,7,3,FALSE,12,Satisfied
+CUST05424,Male,41,Miami,Bronze,862.47,14,4.8,FALSE,37,Unsatisfied
+CUST05425,Male,30,Houston,Silver,1216.4,18,4.1,FALSE,39,Neutral
+CUST05426,Female,38,Chicago,Silver,532.89,19,4.5,FALSE,10,Unsatisfied
+CUST05427,Female,43,New York,Gold,1087.32,15,3.8,FALSE,33,Neutral
+CUST05428,Male,42,San Francisco,Gold,902.56,17,4.9,TRUE,46,Unsatisfied
+CUST05429,Male,34,Chicago,Silver,475.14,9,3.4,TRUE,11,Unsatisfied
+CUST05430,Male,39,Los Angeles,Bronze,1015.15,13,3.5,TRUE,54,Neutral
+CUST05431,Female,42,Chicago,Bronze,502.65,19,3.1,FALSE,50,Unsatisfied
+CUST05432,Male,29,San Francisco,Silver,1328.99,21,4.8,FALSE,51,Neutral
+CUST05433,Male,43,New York,Gold,1111.83,11,3.9,TRUE,13,Satisfied
+CUST05434,Female,40,New York,Silver,1028.64,9,4.3,FALSE,30,Satisfied
+CUST05435,Female,36,Los Angeles,Gold,558.86,11,4.3,FALSE,24,Unsatisfied
+CUST05436,Male,37,Miami,Bronze,729.68,16,4.7,TRUE,17,Neutral
+CUST05437,Male,34,New York,Bronze,957.55,13,4.3,FALSE,61,Satisfied
+CUST05438,Male,38,Houston,Silver,1113.3,13,4.1,FALSE,56,Neutral
+CUST05439,Female,40,Miami,Bronze,614.06,15,4.3,TRUE,17,Satisfied
+CUST05440,Female,40,San Francisco,Silver,420.64,14,4.4,TRUE,57,Neutral
+CUST05441,Male,30,Chicago,Silver,793.24,10,3.4,TRUE,20,Neutral
+CUST05442,Female,39,Miami,Gold,946.45,21,3.2,FALSE,55,Satisfied
+CUST05443,Female,42,Houston,Silver,615.39,11,3.1,FALSE,50,Satisfied
+CUST05444,Female,43,San Francisco,Silver,956.76,11,3.7,FALSE,12,Unsatisfied
+CUST05445,Female,28,San Francisco,Bronze,786.28,16,3.9,FALSE,57,Neutral
+CUST05446,Female,27,San Francisco,Gold,915.63,18,4.2,TRUE,26,Unsatisfied
+CUST05447,Female,26,Houston,Gold,796.23,8,4.8,TRUE,26,Satisfied
+CUST05448,Male,35,Los Angeles,Gold,1107.96,18,3.6,FALSE,50,Satisfied
+CUST05449,Male,42,Houston,Bronze,458.39,13,4.4,TRUE,51,Neutral
+CUST05450,Female,37,Los Angeles,Gold,600.39,13,4,FALSE,61,Neutral
+CUST05451,Male,26,Miami,Bronze,890.85,15,3.4,TRUE,41,Satisfied
+CUST05452,Male,37,San Francisco,Gold,806.04,19,4.2,TRUE,50,Unsatisfied
+CUST05453,Male,42,Miami,Silver,845.24,15,4.8,FALSE,11,Neutral
+CUST05454,Female,28,New York,Gold,1302.41,10,3.2,FALSE,46,Neutral
+CUST05455,Female,36,Miami,Bronze,1394.01,11,4,FALSE,25,Unsatisfied
+CUST05456,Male,42,Chicago,Bronze,686.65,13,3.1,FALSE,20,Satisfied
+CUST05457,Male,28,San Francisco,Silver,1338.61,16,3.6,FALSE,19,Satisfied
+CUST05458,Male,33,Miami,Silver,919.74,21,4.2,TRUE,25,Satisfied
+CUST05459,Male,29,Los Angeles,Bronze,714.55,13,4.6,TRUE,43,Satisfied
+CUST05460,Male,32,Chicago,Gold,1503.97,17,4.4,TRUE,49,Unsatisfied
+CUST05461,Male,39,Miami,Silver,1325.75,16,3.9,FALSE,58,Satisfied
+CUST05462,Female,39,Miami,Silver,1513.73,17,4.7,FALSE,14,Neutral
+CUST05463,Male,29,Miami,Gold,597.37,14,3.6,FALSE,43,Neutral
+CUST05464,Female,41,Houston,Bronze,570.36,14,4.4,TRUE,14,Neutral
+CUST05465,Male,26,Houston,Silver,969.2,8,3.9,TRUE,40,Unsatisfied
+CUST05466,Male,42,Houston,Silver,1119.25,18,4.7,FALSE,19,Unsatisfied
+CUST05467,Male,35,Los Angeles,Bronze,600.56,15,4.5,FALSE,51,Neutral
+CUST05468,Female,41,Miami,Gold,1365.28,17,4.7,TRUE,47,Satisfied
+CUST05469,Female,41,Houston,Gold,1000.96,10,3.4,FALSE,21,Satisfied
+CUST05470,Male,33,New York,Silver,866.66,7,4.3,FALSE,21,Satisfied
+CUST05471,Female,32,New York,Bronze,1078.66,7,4.4,TRUE,47,Satisfied
+CUST05472,Female,31,New York,Gold,1115.15,11,4.4,FALSE,54,Neutral
+CUST05473,Female,41,Miami,Bronze,458.26,13,4,FALSE,42,Satisfied
+CUST05474,Male,41,Chicago,Silver,1519.98,11,3,FALSE,11,Unsatisfied
+CUST05475,Male,32,Los Angeles,Gold,814.5,21,3.5,FALSE,40,Satisfied
+CUST05476,Male,34,New York,Bronze,479.07,19,3.6,FALSE,12,Satisfied
+CUST05477,Female,39,New York,Bronze,1356.28,9,4.6,TRUE,48,Neutral
+CUST05478,Female,36,Houston,Silver,1512.36,17,4.6,TRUE,61,Satisfied
+CUST05479,Male,39,Chicago,Gold,1316.39,13,3.2,FALSE,9,Neutral
+CUST05480,Male,32,New York,Silver,1355.79,7,4.8,FALSE,17,Neutral
+CUST05481,Female,26,Los Angeles,Silver,1105.15,17,3.3,TRUE,57,Satisfied
+CUST05482,Male,38,Chicago,Gold,1433.94,7,3.8,TRUE,58,Neutral
+CUST05483,Male,28,San Francisco,Bronze,450.44,18,3.4,FALSE,15,Unsatisfied
+CUST05484,Male,29,Los Angeles,Bronze,1261.33,8,4.6,FALSE,35,Neutral
+CUST05485,Male,36,Los Angeles,Bronze,1154.82,7,4.4,TRUE,11,Neutral
+CUST05486,Female,27,Miami,Gold,465.8,15,3.7,FALSE,30,Satisfied
+CUST05487,Male,39,San Francisco,Silver,1014.23,10,4.3,FALSE,24,Satisfied
+CUST05488,Male,37,San Francisco,Bronze,982.16,13,3.4,TRUE,16,Neutral
+CUST05489,Female,42,Chicago,Bronze,1177.92,11,3.7,FALSE,13,Unsatisfied
+CUST05490,Female,37,New York,Gold,496.81,20,3.7,TRUE,57,Unsatisfied
+CUST05491,Male,37,San Francisco,Gold,1304.1,13,3.5,TRUE,38,Neutral
+CUST05492,Male,26,Chicago,Silver,565.44,19,4.7,FALSE,36,Neutral
+CUST05493,Female,38,San Francisco,Silver,875.22,19,4.3,TRUE,59,Neutral
+CUST05494,Male,39,Houston,Bronze,1388.41,21,3.5,FALSE,35,Neutral
+CUST05495,Female,27,Los Angeles,Bronze,1032.6,13,3.5,TRUE,58,Satisfied
+CUST05496,Male,37,Houston,Gold,831.88,7,3,FALSE,30,Neutral
+CUST05497,Male,41,San Francisco,Silver,464.27,7,3.7,TRUE,38,Neutral
+CUST05498,Male,29,New York,Bronze,1156.55,17,4,TRUE,45,Unsatisfied
+CUST05499,Male,33,Chicago,Gold,1505.18,9,3.5,FALSE,15,Neutral
+CUST05500,Male,27,New York,Silver,1422.26,16,4.3,TRUE,58,Neutral
+CUST05501,Male,35,Miami,Silver,1206.5,8,3.8,FALSE,38,Neutral
+CUST05502,Female,34,New York,Silver,527.6,20,3.6,TRUE,21,Neutral
+CUST05503,Female,40,New York,Gold,676.41,13,4.8,FALSE,30,Neutral
+CUST05504,Male,38,Chicago,Silver,618.07,9,3.5,TRUE,19,Unsatisfied
+CUST05505,Female,42,Houston,Gold,805.11,13,3.8,FALSE,13,Satisfied
+CUST05506,Female,41,Los Angeles,Gold,672.06,15,3.7,TRUE,30,Satisfied
+CUST05507,Female,27,Houston,Gold,681.96,18,3.5,FALSE,23,Unsatisfied
+CUST05508,Male,39,San Francisco,Silver,1094.94,17,3.4,TRUE,61,Neutral
+CUST05509,Female,28,San Francisco,Bronze,764.34,7,3.6,FALSE,47,Unsatisfied
+CUST05510,Female,37,Chicago,Bronze,1161.98,21,4.6,FALSE,45,Neutral
+CUST05511,Female,33,Chicago,Gold,1462.29,9,4.5,TRUE,39,Satisfied
+CUST05512,Male,27,Houston,Gold,1119.06,19,4.3,FALSE,37,Satisfied
+CUST05513,Male,29,Los Angeles,Bronze,1244.61,17,3.9,TRUE,47,Satisfied
+CUST05514,Female,39,Los Angeles,Silver,1244.53,21,4,FALSE,25,Neutral
+CUST05515,Male,41,Miami,Bronze,777.65,21,3.5,FALSE,49,Neutral
+CUST05516,Male,27,San Francisco,Bronze,427.39,12,3.1,FALSE,14,Unsatisfied
+CUST05517,Male,37,San Francisco,Silver,471.86,21,3.6,FALSE,49,Neutral
+CUST05518,Male,39,Miami,Gold,723.69,19,3.9,TRUE,25,Neutral
+CUST05519,Female,31,Chicago,Bronze,1175.71,15,3.1,FALSE,42,Satisfied
+CUST05520,Male,38,San Francisco,Gold,1416.58,11,3.2,FALSE,31,Neutral
+CUST05521,Female,29,New York,Silver,1474.39,9,3.5,FALSE,60,Unsatisfied
+CUST05522,Female,43,Chicago,Silver,439.47,14,3.7,FALSE,38,Unsatisfied
+CUST05523,Male,37,Chicago,Silver,1509.1,19,3.7,TRUE,21,Satisfied
+CUST05524,Male,33,Los Angeles,Silver,768.55,20,3.2,FALSE,38,Neutral
+CUST05525,Male,32,Houston,Silver,1345.89,18,3.4,TRUE,57,Satisfied
+CUST05526,Female,41,Miami,Gold,610.8,11,3.5,TRUE,61,Satisfied
+CUST05527,Male,31,Houston,Silver,480.57,21,3.1,FALSE,28,Unsatisfied
+CUST05528,Male,36,Houston,Gold,830.51,12,3.6,FALSE,14,Satisfied
+CUST05529,Male,30,Chicago,Silver,1363.61,19,3.1,FALSE,63,Satisfied
+CUST05530,Female,41,Los Angeles,Gold,655.76,8,4.3,FALSE,39,Unsatisfied
+CUST05531,Male,32,New York,Silver,581.58,10,3.7,FALSE,27,Satisfied
+CUST05532,Female,30,New York,Silver,1420.05,7,3.6,TRUE,14,Satisfied
+CUST05533,Male,36,San Francisco,Gold,1451.7,21,3.2,FALSE,42,Neutral
+CUST05534,Male,40,Miami,Bronze,424.72,20,3.4,FALSE,36,Neutral
+CUST05535,Male,28,Miami,Silver,1217.74,19,3.4,FALSE,21,Neutral
+CUST05536,Male,30,Los Angeles,Gold,753.8,10,4.9,TRUE,60,Neutral
+CUST05537,Female,30,San Francisco,Gold,826.46,7,4.6,FALSE,18,Unsatisfied
+CUST05538,Female,34,Houston,Bronze,931.18,10,3,TRUE,49,Unsatisfied
+CUST05539,Female,40,Miami,Silver,884.24,20,4.2,TRUE,53,Neutral
+CUST05540,Female,28,San Francisco,Bronze,982.06,8,3.5,TRUE,15,Satisfied
+CUST05541,Male,31,Los Angeles,Gold,1056.81,12,3.2,TRUE,26,Satisfied
+CUST05542,Female,42,San Francisco,Silver,927.29,12,4.3,TRUE,30,Satisfied
+CUST05543,Male,33,Chicago,Bronze,1189.04,14,3.3,TRUE,22,Neutral
+CUST05544,Female,36,Chicago,Silver,1207.94,15,3.8,FALSE,44,Satisfied
+CUST05545,Female,31,Chicago,Gold,899.29,14,4.2,FALSE,16,Unsatisfied
+CUST05546,Male,33,Chicago,Bronze,568.83,7,4.1,TRUE,20,Neutral
+CUST05547,Male,35,New York,Gold,1121.46,19,4.9,FALSE,48,Neutral
+CUST05548,Male,28,Houston,Gold,1268.24,9,4.5,FALSE,56,Satisfied
+CUST05549,Female,39,New York,Bronze,1118.65,12,4.5,FALSE,41,Neutral
+CUST05550,Female,39,Miami,Bronze,1063.13,7,3.7,TRUE,32,Satisfied
+CUST05551,Male,35,New York,Bronze,665.29,14,3,FALSE,50,Neutral
+CUST05552,Female,37,Houston,Gold,1126.45,20,4.4,TRUE,47,Satisfied
+CUST05553,Male,31,San Francisco,Silver,782.26,12,4.9,TRUE,22,Satisfied
+CUST05554,Male,37,San Francisco,Silver,1430.87,7,3.8,FALSE,57,Satisfied
+CUST05555,Male,39,New York,Silver,1135.97,16,4.9,TRUE,59,Satisfied
+CUST05556,Female,27,San Francisco,Silver,719.38,8,3.3,FALSE,13,Satisfied
+CUST05557,Male,34,Houston,Silver,935.42,12,3.6,FALSE,27,Unsatisfied
+CUST05558,Male,35,Miami,Silver,1349.91,16,3.3,FALSE,11,Unsatisfied
+CUST05559,Male,42,Los Angeles,Bronze,782.93,20,3.9,TRUE,9,Satisfied
+CUST05560,Female,42,New York,Silver,993.67,14,4.5,TRUE,48,Unsatisfied
+CUST05561,Female,28,Chicago,Gold,1164.76,11,3.6,FALSE,49,Satisfied
+CUST05562,Male,26,San Francisco,Gold,1247.8,7,4.7,TRUE,45,Satisfied
+CUST05563,Female,37,San Francisco,Silver,603.7,20,4,FALSE,41,Unsatisfied
+CUST05564,Female,32,Los Angeles,Gold,1037.72,16,3.9,FALSE,57,Unsatisfied
+CUST05565,Female,29,Miami,Gold,1422.7,8,4.5,FALSE,54,Satisfied
+CUST05566,Female,35,San Francisco,Silver,1485,10,3.2,TRUE,25,Unsatisfied
+CUST05567,Female,38,Chicago,Bronze,1138.66,10,4.5,FALSE,17,Neutral
+CUST05568,Female,27,Los Angeles,Bronze,1501.97,13,3.5,TRUE,39,Unsatisfied
+CUST05569,Female,35,San Francisco,Silver,1043.92,8,3.5,FALSE,43,Satisfied
+CUST05570,Male,29,Houston,Bronze,901.78,13,4.1,FALSE,11,Neutral
+CUST05571,Female,43,Houston,Bronze,1022.68,13,4.7,FALSE,21,Unsatisfied
+CUST05572,Male,30,Chicago,Silver,539.16,13,4.1,FALSE,60,Unsatisfied
+CUST05573,Male,27,Houston,Gold,856.42,19,4.2,FALSE,45,Unsatisfied
+CUST05574,Female,37,San Francisco,Bronze,919.31,9,4.5,FALSE,46,Unsatisfied
+CUST05575,Male,42,Chicago,Silver,1352.18,12,3.5,FALSE,22,Unsatisfied
+CUST05576,Male,35,Houston,Gold,1252.37,18,4.6,TRUE,14,Satisfied
+CUST05577,Male,27,Los Angeles,Bronze,1077.96,12,3.8,FALSE,37,Unsatisfied
+CUST05578,Male,31,Miami,Silver,796.03,10,3.3,FALSE,57,Neutral
+CUST05579,Female,33,New York,Bronze,618.28,7,3.7,FALSE,17,Unsatisfied
+CUST05580,Female,36,Houston,Bronze,796.58,15,3.5,FALSE,44,Unsatisfied
+CUST05581,Male,37,New York,Silver,1164.91,8,3.4,FALSE,31,Satisfied
+CUST05582,Male,34,Miami,Gold,702.59,15,3.5,FALSE,23,Satisfied
+CUST05583,Male,27,San Francisco,Silver,884.35,14,3.3,FALSE,62,Neutral
+CUST05584,Female,33,Los Angeles,Gold,839.84,7,4.3,FALSE,58,Satisfied
+CUST05585,Male,36,Chicago,Silver,1260.07,17,4.1,TRUE,55,Neutral
+CUST05586,Female,29,Los Angeles,Silver,1391.18,13,4.2,FALSE,58,Unsatisfied
+CUST05587,Female,35,Miami,Bronze,1186.61,19,3.7,TRUE,15,Satisfied
+CUST05588,Male,41,San Francisco,Gold,789.74,16,4.5,TRUE,55,Unsatisfied
+CUST05589,Male,33,San Francisco,Gold,891.32,9,3.2,TRUE,33,Unsatisfied
+CUST05590,Female,29,Miami,Gold,569.82,16,4.1,TRUE,45,Satisfied
+CUST05591,Male,35,Los Angeles,Bronze,597.27,19,3.5,FALSE,31,Satisfied
+CUST05592,Male,37,New York,Silver,593.05,16,4,FALSE,19,Satisfied
+CUST05593,Male,39,Los Angeles,Bronze,555.66,20,3.6,TRUE,54,Unsatisfied
+CUST05594,Female,41,Houston,Silver,610.01,20,4.5,FALSE,16,Satisfied
+CUST05595,Male,43,San Francisco,Silver,635.64,20,4.7,TRUE,44,Neutral
+CUST05596,Female,37,San Francisco,Silver,534.87,15,4.4,TRUE,50,Neutral
+CUST05597,Male,43,Houston,Silver,1121.04,11,3.3,TRUE,47,Satisfied
+CUST05598,Female,32,Houston,Silver,1509.45,17,3.5,TRUE,9,Neutral
+CUST05599,Female,32,Miami,Bronze,1386.08,9,4.7,TRUE,60,Satisfied
+CUST05600,Male,34,Los Angeles,Gold,461.39,14,3.8,FALSE,52,Unsatisfied
+CUST05601,Female,26,New York,Silver,880.1,18,4.8,TRUE,21,Neutral
+CUST05602,Male,31,Los Angeles,Bronze,1364.03,9,3.7,FALSE,24,Neutral
+CUST05603,Male,31,Houston,Bronze,560.19,13,4.8,TRUE,54,Neutral
+CUST05604,Male,37,San Francisco,Bronze,1351.09,20,4.8,TRUE,21,Neutral
+CUST05605,Male,37,Los Angeles,Bronze,1068.28,13,4.3,TRUE,45,Neutral
+CUST05606,Male,35,San Francisco,Bronze,1443.89,13,3,FALSE,22,Unsatisfied
+CUST05607,Male,31,San Francisco,Silver,1382.59,20,3.8,FALSE,21,Neutral
+CUST05608,Female,42,Chicago,Gold,1161.83,18,4.7,FALSE,54,Satisfied
+CUST05609,Female,43,New York,Silver,1140.52,7,4.7,TRUE,20,Neutral
+CUST05610,Male,31,Miami,Silver,647.26,17,3.4,FALSE,63,Satisfied
+CUST05611,Female,35,Houston,Gold,540.31,11,3.8,TRUE,36,Satisfied
+CUST05612,Male,33,New York,Silver,871.6,18,4.6,FALSE,30,Unsatisfied
+CUST05613,Male,31,Los Angeles,Gold,617.77,17,4.1,TRUE,28,Neutral
+CUST05614,Female,32,Houston,Silver,524.41,7,4.6,FALSE,55,Unsatisfied
+CUST05615,Female,26,Houston,Gold,746.17,13,4.6,TRUE,27,Neutral
+CUST05616,Male,43,Chicago,Bronze,1365.34,19,4.7,FALSE,19,Neutral
+CUST05617,Male,37,San Francisco,Gold,429.82,19,3.2,TRUE,38,Unsatisfied
+CUST05618,Male,41,New York,Silver,735.42,14,3.3,TRUE,62,Unsatisfied
+CUST05619,Male,35,San Francisco,Silver,881.2,13,3.2,FALSE,34,Satisfied
+CUST05620,Female,35,San Francisco,Gold,977.18,7,4.8,FALSE,23,Satisfied
+CUST05621,Female,39,Chicago,Bronze,612.22,9,3.9,FALSE,38,Satisfied
+CUST05622,Male,35,Houston,Silver,1480.41,21,3.1,FALSE,37,Unsatisfied
+CUST05623,Female,35,Houston,Bronze,1052.94,16,3.6,TRUE,40,Neutral
+CUST05624,Female,36,New York,Gold,989.98,9,3.7,TRUE,61,Satisfied
+CUST05625,Female,27,Chicago,Gold,420.59,21,4.5,FALSE,38,Unsatisfied
+CUST05626,Female,33,San Francisco,Gold,949.6,13,4.4,TRUE,52,Satisfied
+CUST05627,Male,32,New York,Bronze,1340.03,10,4.3,FALSE,59,Neutral
+CUST05628,Male,33,Houston,Bronze,654.45,18,3,FALSE,24,Unsatisfied
+CUST05629,Male,26,San Francisco,Gold,800.39,9,4.7,TRUE,44,Unsatisfied
+CUST05630,Female,27,San Francisco,Gold,433.62,12,3.4,FALSE,26,Neutral
+CUST05631,Female,43,New York,Gold,1494.51,18,4.2,FALSE,49,Unsatisfied
+CUST05632,Male,40,Miami,Bronze,484.74,16,3.1,TRUE,56,Unsatisfied
+CUST05633,Male,26,Chicago,Bronze,1407.2,12,3.2,FALSE,47,Unsatisfied
+CUST05634,Male,30,Los Angeles,Bronze,758,16,3,TRUE,36,Satisfied
+CUST05635,Male,27,Houston,Gold,1062.58,11,4.1,FALSE,27,Neutral
+CUST05636,Female,28,San Francisco,Bronze,1164.36,18,4.2,TRUE,19,Satisfied
+CUST05637,Male,43,Houston,Silver,567.02,21,3.1,FALSE,25,Neutral
+CUST05638,Male,43,Chicago,Bronze,903.06,12,3.6,TRUE,29,Unsatisfied
+CUST05639,Male,39,Chicago,Bronze,771.84,9,4.6,FALSE,45,Neutral
+CUST05640,Female,33,New York,Silver,473.59,20,3.2,TRUE,52,Unsatisfied
+CUST05641,Female,37,New York,Bronze,1335.06,21,3.4,FALSE,59,Unsatisfied
+CUST05642,Male,35,New York,Gold,460.9,19,3.8,FALSE,42,Neutral
+CUST05643,Female,42,Chicago,Silver,1135.46,16,4.6,FALSE,41,Unsatisfied
+CUST05644,Female,36,New York,Gold,759.21,11,3.5,TRUE,37,Satisfied
+CUST05645,Male,27,Los Angeles,Silver,623.93,15,4.9,TRUE,12,Neutral
+CUST05646,Male,29,Chicago,Bronze,1150.8,10,3.7,TRUE,40,Neutral
+CUST05647,Female,26,New York,Silver,1048.13,17,3.7,FALSE,19,Neutral
+CUST05648,Male,40,San Francisco,Bronze,760.51,8,3.2,FALSE,34,Unsatisfied
+CUST05649,Female,38,Chicago,Bronze,979.83,11,4.3,TRUE,26,Satisfied
+CUST05650,Female,33,Miami,Gold,683.95,9,3.5,TRUE,61,Neutral
+CUST05651,Female,29,Miami,Silver,1368.9,18,4.2,TRUE,40,Unsatisfied
+CUST05652,Female,35,Chicago,Silver,758.92,21,3.4,TRUE,35,Satisfied
+CUST05653,Male,43,Chicago,Bronze,682.75,9,3.7,FALSE,24,Unsatisfied
+CUST05654,Male,30,Miami,Gold,1244.81,10,4.6,TRUE,18,Unsatisfied
+CUST05655,Male,41,San Francisco,Gold,430.32,18,4.4,FALSE,52,Satisfied
+CUST05656,Male,26,San Francisco,Bronze,708.11,10,3.3,FALSE,42,Unsatisfied
+CUST05657,Female,37,San Francisco,Gold,827.23,11,4.2,TRUE,41,Satisfied
+CUST05658,Female,27,Los Angeles,Gold,1389.47,13,4.2,TRUE,18,Neutral
+CUST05659,Female,33,Houston,Bronze,1465.13,10,3.2,FALSE,50,Neutral
+CUST05660,Female,43,Houston,Gold,1205.59,17,3.9,TRUE,34,Satisfied
+CUST05661,Male,41,Los Angeles,Bronze,957.17,13,3.5,TRUE,50,Unsatisfied
+CUST05662,Female,30,San Francisco,Gold,1121.44,15,3.9,TRUE,33,Neutral
+CUST05663,Female,38,Miami,Bronze,870.05,9,4.5,FALSE,10,Satisfied
+CUST05664,Male,28,Los Angeles,Silver,742.29,11,3.3,TRUE,34,Satisfied
+CUST05665,Male,33,New York,Gold,1465.4,10,3.2,FALSE,28,Unsatisfied
+CUST05666,Female,37,Houston,Gold,538.8,21,3.5,TRUE,11,Unsatisfied
+CUST05667,Female,27,Los Angeles,Gold,795.05,15,4.8,FALSE,40,Neutral
+CUST05668,Male,36,Miami,Gold,1408.16,11,4.4,FALSE,9,Neutral
+CUST05669,Male,37,Miami,Gold,1212.98,16,3,TRUE,32,Neutral
+CUST05670,Male,43,Chicago,Bronze,443.08,8,3.8,TRUE,58,Unsatisfied
+CUST05671,Female,38,Miami,Gold,436.42,16,3.5,TRUE,51,Neutral
+CUST05672,Female,30,San Francisco,Bronze,983.77,7,4.2,TRUE,52,Satisfied
+CUST05673,Female,37,Miami,Silver,947.98,13,3.9,TRUE,41,Satisfied
+CUST05674,Male,27,Los Angeles,Silver,902.21,17,4.8,FALSE,46,Neutral
+CUST05675,Male,30,Los Angeles,Bronze,746.19,7,3.4,FALSE,56,Unsatisfied
+CUST05676,Male,32,Los Angeles,Silver,1505.28,14,4.1,FALSE,60,Neutral
+CUST05677,Female,37,Miami,Bronze,712.52,21,4.3,TRUE,43,Satisfied
+CUST05678,Female,41,San Francisco,Gold,954.4,15,4.6,FALSE,25,Neutral
+CUST05679,Male,33,Houston,Bronze,859.95,13,3.8,FALSE,56,Satisfied
+CUST05680,Male,34,San Francisco,Silver,599.66,15,4.3,TRUE,51,Unsatisfied
+CUST05681,Male,40,Chicago,Bronze,635.57,16,3.6,TRUE,56,Satisfied
+CUST05682,Female,30,New York,Silver,1429.47,12,3.8,TRUE,52,Neutral
+CUST05683,Female,38,San Francisco,Bronze,1362.89,21,4.7,TRUE,41,Unsatisfied
+CUST05684,Male,30,Houston,Silver,631.6,21,4.8,TRUE,19,Unsatisfied
+CUST05685,Male,36,Houston,Gold,1382.17,13,4.4,TRUE,31,Unsatisfied
+CUST05686,Female,35,Los Angeles,Bronze,642.85,9,3.7,FALSE,46,Neutral
+CUST05687,Male,38,Chicago,Gold,1105.83,20,4.6,TRUE,40,Satisfied
+CUST05688,Male,34,Houston,Gold,500.96,20,3,FALSE,27,Neutral
+CUST05689,Male,39,San Francisco,Gold,1387.39,15,3.2,FALSE,20,Satisfied
+CUST05690,Female,43,San Francisco,Silver,467.93,9,4.3,FALSE,36,Unsatisfied
+CUST05691,Female,40,New York,Silver,1026.4,12,3.6,FALSE,10,Satisfied
+CUST05692,Female,35,New York,Gold,1275.73,10,4.8,FALSE,18,Unsatisfied
+CUST05693,Female,32,New York,Bronze,540.4,15,3.8,TRUE,27,Unsatisfied
+CUST05694,Female,33,San Francisco,Silver,859.49,7,3.8,TRUE,36,Unsatisfied
+CUST05695,Female,28,Houston,Silver,457.34,15,4.3,FALSE,55,Unsatisfied
+CUST05696,Female,40,San Francisco,Gold,1168.18,18,4.5,TRUE,16,Neutral
+CUST05697,Male,41,Los Angeles,Silver,751.85,10,3.9,TRUE,51,Satisfied
+CUST05698,Male,29,Miami,Bronze,1031.34,16,3.4,TRUE,31,Neutral
+CUST05699,Female,31,New York,Silver,1445.48,11,4.5,FALSE,56,Unsatisfied
+CUST05700,Male,26,Los Angeles,Silver,750.09,17,3.6,FALSE,53,Satisfied
+CUST05701,Female,29,Los Angeles,Bronze,464.74,19,3.3,TRUE,38,Satisfied
+CUST05702,Female,36,Houston,Bronze,1160.27,7,4.2,FALSE,36,Satisfied
+CUST05703,Female,37,Chicago,Silver,1283.64,20,3.2,FALSE,21,Neutral
+CUST05704,Male,30,Los Angeles,Bronze,1473.36,7,4.8,TRUE,63,Satisfied
+CUST05705,Female,41,New York,Silver,585.85,12,4.2,TRUE,45,Satisfied
+CUST05706,Male,38,Miami,Bronze,845.8,16,4.9,TRUE,20,Satisfied
+CUST05707,Female,38,Los Angeles,Gold,1347.21,21,3.6,TRUE,18,Satisfied
+CUST05708,Male,42,San Francisco,Silver,1305.86,19,4.8,FALSE,59,Unsatisfied
+CUST05709,Female,32,San Francisco,Gold,1103.89,21,3.3,TRUE,25,Satisfied
+CUST05710,Male,33,Los Angeles,Silver,709.61,21,3.1,FALSE,9,Unsatisfied
+CUST05711,Female,38,New York,Bronze,725.88,7,3.1,TRUE,30,Satisfied
+CUST05712,Male,41,Houston,Gold,548.36,19,3.9,TRUE,23,Satisfied
+CUST05713,Male,29,Houston,Silver,1433.41,8,3.2,FALSE,24,Neutral
+CUST05714,Male,33,Miami,Bronze,602.63,19,4,TRUE,28,Neutral
+CUST05715,Female,41,Miami,Bronze,1046.3,20,3.6,TRUE,63,Neutral
+CUST05716,Male,35,New York,Gold,1059.02,9,3.6,TRUE,18,Satisfied
+CUST05717,Female,37,San Francisco,Silver,820.8,13,4.2,TRUE,50,Unsatisfied
+CUST05718,Female,37,San Francisco,Gold,801.85,8,3.3,TRUE,34,Neutral
+CUST05719,Male,30,Houston,Silver,1152.47,11,4.5,TRUE,57,Neutral
+CUST05720,Male,41,Houston,Bronze,841.54,15,4.1,TRUE,62,Satisfied
+CUST05721,Male,26,Chicago,Bronze,693.8,18,4.7,FALSE,31,Neutral
+CUST05722,Male,34,Los Angeles,Bronze,853.56,18,3.7,TRUE,25,Satisfied
+CUST05723,Female,37,Houston,Silver,1306.74,16,4.9,FALSE,42,Unsatisfied
+CUST05724,Male,30,Los Angeles,Silver,1482.91,14,4.1,TRUE,49,Satisfied
+CUST05725,Male,28,Houston,Bronze,1116.26,18,4.8,FALSE,30,Unsatisfied
+CUST05726,Female,30,San Francisco,Silver,1278.38,14,3.1,FALSE,12,Unsatisfied
+CUST05727,Male,27,Los Angeles,Silver,1001.86,17,4.4,FALSE,15,Satisfied
+CUST05728,Female,39,New York,Bronze,1103.92,8,4.6,TRUE,13,Satisfied
+CUST05729,Male,27,Miami,Bronze,1506.88,7,3.1,TRUE,39,Unsatisfied
+CUST05730,Male,38,Houston,Silver,897.14,15,4.1,FALSE,27,Neutral
+CUST05731,Male,32,Chicago,Silver,484.3,16,4.5,FALSE,12,Satisfied
+CUST05732,Male,35,New York,Gold,1472.41,18,4.1,TRUE,58,Satisfied
+CUST05733,Female,38,New York,Silver,1290.54,10,3.1,FALSE,30,Satisfied
+CUST05734,Male,41,New York,Gold,852.65,15,4.3,FALSE,11,Unsatisfied
+CUST05735,Female,39,Los Angeles,Silver,1500.57,17,3.1,TRUE,31,Neutral
+CUST05736,Female,36,Miami,Gold,794.1,20,4.6,FALSE,12,Satisfied
+CUST05737,Male,35,Chicago,Gold,823.59,18,3.1,FALSE,54,Satisfied
+CUST05738,Male,31,San Francisco,Bronze,1087.17,17,3.3,FALSE,32,Neutral
+CUST05739,Male,29,New York,Silver,715.13,13,3.5,FALSE,22,Unsatisfied
+CUST05740,Male,26,New York,Bronze,1185.73,18,4.2,TRUE,57,Satisfied
+CUST05741,Male,32,New York,Bronze,580.36,12,4.9,TRUE,49,Satisfied
+CUST05742,Female,34,San Francisco,Silver,530.63,16,3.2,FALSE,59,Unsatisfied
+CUST05743,Female,33,Houston,Bronze,1004.14,19,3.3,TRUE,11,Satisfied
+CUST05744,Male,30,Los Angeles,Bronze,1027.01,15,3.7,FALSE,55,Unsatisfied
+CUST05745,Male,35,Los Angeles,Bronze,529.11,16,4.6,TRUE,29,Neutral
+CUST05746,Female,36,Miami,Bronze,1480.36,10,3.9,TRUE,34,Neutral
+CUST05747,Female,40,Los Angeles,Gold,1046.75,20,3.6,TRUE,9,Unsatisfied
+CUST05748,Male,31,Los Angeles,Silver,578.34,7,4.1,TRUE,38,Unsatisfied
+CUST05749,Female,40,Chicago,Silver,756.28,11,3.5,TRUE,59,Unsatisfied
+CUST05750,Male,30,Chicago,Bronze,1298.5,19,3.8,TRUE,12,Neutral
+CUST05751,Female,35,Los Angeles,Silver,991.22,12,3.6,FALSE,22,Neutral
+CUST05752,Male,37,Chicago,Gold,619.51,12,4.5,TRUE,26,Satisfied
+CUST05753,Male,29,Houston,Bronze,524.89,18,4.8,FALSE,20,Unsatisfied
+CUST05754,Male,43,Miami,Bronze,888.66,7,4.4,FALSE,46,Unsatisfied
+CUST05755,Female,41,Los Angeles,Bronze,785.09,21,3.8,TRUE,50,Satisfied
+CUST05756,Female,33,Chicago,Gold,1138.41,13,4,FALSE,44,Satisfied
+CUST05757,Female,29,San Francisco,Silver,1437.18,14,3.2,FALSE,24,Neutral
+CUST05758,Female,37,Chicago,Gold,685.61,18,4.4,TRUE,9,Satisfied
+CUST05759,Male,27,Chicago,Silver,1359.51,11,4.1,TRUE,11,Satisfied
+CUST05760,Male,29,San Francisco,Gold,1431.87,8,4.7,TRUE,47,Unsatisfied
+CUST05761,Female,30,Miami,Gold,1411.39,8,3.4,FALSE,43,Satisfied
+CUST05762,Female,28,San Francisco,Bronze,1466.94,17,4.4,FALSE,62,Unsatisfied
+CUST05763,Male,34,Miami,Bronze,1344.95,11,4.3,FALSE,23,Unsatisfied
+CUST05764,Male,43,Houston,Bronze,1069.15,13,3.5,TRUE,46,Unsatisfied
+CUST05765,Female,36,San Francisco,Gold,865.44,13,4.3,FALSE,24,Satisfied
+CUST05766,Female,28,Miami,Gold,956.23,19,4.8,FALSE,25,Satisfied
+CUST05767,Female,27,Miami,Silver,1378.79,10,4.7,TRUE,42,Unsatisfied
+CUST05768,Male,34,New York,Gold,745.14,17,4.4,FALSE,18,Neutral
+CUST05769,Male,39,New York,Silver,587.47,20,3.1,FALSE,19,Neutral
+CUST05770,Male,29,Chicago,Bronze,567.01,9,4.7,TRUE,36,Unsatisfied
+CUST05771,Male,34,San Francisco,Bronze,1328.19,15,4.2,FALSE,35,Neutral
+CUST05772,Female,38,Miami,Gold,1255.52,18,3.6,FALSE,46,Satisfied
+CUST05773,Male,43,New York,Silver,962.84,20,3.4,TRUE,26,Unsatisfied
+CUST05774,Female,40,Chicago,Silver,715.71,20,3.2,TRUE,55,Satisfied
+CUST05775,Male,35,Chicago,Bronze,1162.48,13,3.1,TRUE,56,Neutral
+CUST05776,Female,41,Chicago,Gold,453.43,8,4.4,TRUE,38,Neutral
+CUST05777,Female,37,New York,Silver,1041.14,7,3.4,TRUE,21,Satisfied
+CUST05778,Male,30,Houston,Silver,852.77,17,3,TRUE,24,Neutral
+CUST05779,Female,27,Los Angeles,Silver,1495.54,8,3.8,FALSE,10,Neutral
+CUST05780,Female,35,Houston,Bronze,973.84,19,3.9,TRUE,28,Satisfied
+CUST05781,Male,26,Houston,Gold,1023.43,18,3.3,TRUE,20,Satisfied
+CUST05782,Female,32,Chicago,Silver,1201.02,9,3.1,FALSE,37,Satisfied
+CUST05783,Male,42,Los Angeles,Gold,948.3,11,3.4,FALSE,54,Satisfied
+CUST05784,Male,41,Los Angeles,Silver,659.91,20,4.3,FALSE,16,Neutral
+CUST05785,Male,28,Los Angeles,Bronze,1006.8,21,3.2,FALSE,46,Satisfied
+CUST05786,Female,39,Chicago,Gold,1458.28,9,4.1,TRUE,54,Unsatisfied
+CUST05787,Female,35,Miami,Silver,865.51,16,3.3,FALSE,55,Neutral
+CUST05788,Male,32,Los Angeles,Bronze,1164.73,15,3.4,TRUE,28,Neutral
+CUST05789,Male,42,New York,Bronze,1495.73,16,3.7,FALSE,43,Satisfied
+CUST05790,Female,31,New York,Bronze,1331.43,10,3.2,TRUE,47,Neutral
+CUST05791,Male,29,Los Angeles,Silver,1141.87,13,3.3,TRUE,39,Satisfied
+CUST05792,Male,42,Los Angeles,Bronze,1227.24,10,3.7,TRUE,24,Neutral
+CUST05793,Male,34,Los Angeles,Bronze,1449.64,9,3.6,TRUE,31,Satisfied
+CUST05794,Female,29,New York,Bronze,1475.45,16,4.4,TRUE,42,Neutral
+CUST05795,Female,32,San Francisco,Bronze,1485.68,7,3.1,TRUE,40,Unsatisfied
+CUST05796,Female,27,Miami,Bronze,1104.82,20,4.6,TRUE,25,Satisfied
+CUST05797,Male,42,San Francisco,Silver,837.56,18,4.6,TRUE,51,Satisfied
+CUST05798,Male,33,New York,Gold,558.51,15,4.5,TRUE,32,Unsatisfied
+CUST05799,Male,40,New York,Silver,838.49,19,3.6,FALSE,43,Satisfied
+CUST05800,Male,40,Chicago,Silver,1456.82,17,4.6,TRUE,62,Neutral
+CUST05801,Female,33,San Francisco,Silver,1397.85,7,3.3,TRUE,31,Neutral
+CUST05802,Female,41,Los Angeles,Gold,991.7,17,3.2,FALSE,16,Neutral
+CUST05803,Male,36,Houston,Gold,1006.5,19,3.1,TRUE,62,Unsatisfied
+CUST05804,Female,27,Los Angeles,Bronze,753.49,7,4.8,FALSE,31,Unsatisfied
+CUST05805,Male,42,New York,Gold,914.99,21,3.6,FALSE,29,Neutral
+CUST05806,Male,41,Chicago,Silver,1203.34,7,4.7,TRUE,27,Unsatisfied
+CUST05807,Female,40,San Francisco,Bronze,857.22,20,3.5,TRUE,39,Satisfied
+CUST05808,Female,38,Chicago,Gold,619.33,11,4.7,TRUE,58,Unsatisfied
+CUST05809,Male,40,Miami,Silver,1010.78,13,4.7,TRUE,15,Satisfied
+CUST05810,Male,29,Chicago,Bronze,660.77,13,4.8,TRUE,56,Neutral
+CUST05811,Female,41,Miami,Bronze,1491.58,16,3.9,FALSE,32,Neutral
+CUST05812,Female,37,San Francisco,Bronze,843.8,7,4.6,FALSE,54,Neutral
+CUST05813,Female,29,Los Angeles,Silver,1419.89,12,4.8,TRUE,16,Unsatisfied
+CUST05814,Male,28,Miami,Bronze,661.01,15,3.6,TRUE,21,Neutral
+CUST05815,Female,42,Los Angeles,Silver,620.69,12,3.8,FALSE,11,Unsatisfied
+CUST05816,Female,43,Chicago,Gold,1095.13,21,4.4,TRUE,42,Neutral
+CUST05817,Female,43,Chicago,Bronze,1275.37,10,3.6,FALSE,21,Satisfied
+CUST05818,Male,42,San Francisco,Gold,1039.51,21,4.4,TRUE,62,Unsatisfied
+CUST05819,Female,37,Los Angeles,Bronze,665.71,16,3.1,TRUE,40,Satisfied
+CUST05820,Female,29,San Francisco,Bronze,452.84,15,4,TRUE,43,Satisfied
+CUST05821,Female,37,Miami,Bronze,1096.67,19,3.2,TRUE,29,Satisfied
+CUST05822,Female,40,Chicago,Silver,556.16,9,3.6,FALSE,9,Neutral
+CUST05823,Male,41,Chicago,Gold,791.49,19,3.5,TRUE,10,Satisfied
+CUST05824,Female,30,Chicago,Bronze,1160.45,16,4.6,TRUE,50,Satisfied
+CUST05825,Male,40,Houston,Bronze,519.54,10,3.4,TRUE,51,Satisfied
+CUST05826,Female,42,Chicago,Silver,551.96,10,4.5,TRUE,34,Unsatisfied
+CUST05827,Female,43,Chicago,Bronze,479.21,10,4.5,TRUE,11,Unsatisfied
+CUST05828,Female,30,Miami,Silver,1515.75,12,3.9,TRUE,32,Unsatisfied
+CUST05829,Female,38,Miami,Bronze,840.18,19,3.4,FALSE,34,Unsatisfied
+CUST05830,Female,38,San Francisco,Gold,1415.6,17,3.4,TRUE,16,Unsatisfied
+CUST05831,Female,43,New York,Silver,736.47,21,3.9,TRUE,55,Unsatisfied
+CUST05832,Male,39,Chicago,Silver,1246.33,21,3,TRUE,45,Unsatisfied
+CUST05833,Male,29,Chicago,Bronze,653.81,17,4,FALSE,16,Neutral
+CUST05834,Male,29,New York,Gold,963.59,13,4.8,FALSE,26,Unsatisfied
+CUST05835,Male,38,San Francisco,Bronze,1325.55,20,3.3,FALSE,26,Satisfied
+CUST05836,Male,37,Miami,Silver,1316.36,15,4.1,TRUE,20,Neutral
+CUST05837,Female,32,Chicago,Bronze,1291.9,20,4.8,FALSE,44,Unsatisfied
+CUST05838,Female,37,San Francisco,Gold,1324.57,17,4.6,FALSE,48,Unsatisfied
+CUST05839,Female,29,New York,Silver,645.39,9,4.6,FALSE,10,Satisfied
+CUST05840,Female,27,Miami,Gold,945.72,14,4.6,FALSE,28,Satisfied
+CUST05841,Male,27,Miami,Gold,948.67,14,3.6,TRUE,11,Satisfied
+CUST05842,Male,30,San Francisco,Silver,1398.63,7,4.7,FALSE,48,Neutral
+CUST05843,Female,35,Los Angeles,Gold,740.14,11,4.8,TRUE,52,Neutral
+CUST05844,Female,35,Los Angeles,Bronze,1444.11,19,3.9,FALSE,42,Neutral
+CUST05845,Male,34,Houston,Silver,910.87,16,3.7,FALSE,57,Neutral
+CUST05846,Male,38,Houston,Gold,1153.79,11,3.8,TRUE,54,Satisfied
+CUST05847,Female,32,Los Angeles,Gold,709.07,18,3.6,FALSE,54,Satisfied
+CUST05848,Male,30,New York,Bronze,865.94,14,3.4,FALSE,14,Satisfied
+CUST05849,Female,35,Los Angeles,Bronze,1198.18,14,4.2,TRUE,48,Satisfied
+CUST05850,Female,35,San Francisco,Bronze,979.59,18,4.1,FALSE,18,Satisfied
+CUST05851,Male,31,Miami,Bronze,1443.23,8,3.9,FALSE,32,Unsatisfied
+CUST05852,Male,33,San Francisco,Gold,1228.49,9,3.2,FALSE,26,Satisfied
+CUST05853,Female,26,San Francisco,Gold,1036.89,8,4.5,TRUE,41,Satisfied
+CUST05854,Male,42,Chicago,Gold,1394.38,7,3.3,FALSE,47,Unsatisfied
+CUST05855,Male,32,New York,Silver,1149.1,8,3.2,TRUE,15,Neutral
+CUST05856,Female,39,Miami,Gold,1128.87,16,4.2,TRUE,53,Satisfied
+CUST05857,Female,42,Chicago,Silver,684.1,12,3.8,FALSE,56,Unsatisfied
+CUST05858,Female,34,New York,Gold,848.81,18,3.1,TRUE,52,Unsatisfied
+CUST05859,Male,42,Miami,Bronze,1168.79,7,3.7,FALSE,37,Unsatisfied
+CUST05860,Female,30,Chicago,Gold,1400.06,12,4.5,TRUE,27,Unsatisfied
+CUST05861,Female,33,Houston,Silver,760.84,7,4.2,FALSE,46,Neutral
+CUST05862,Female,31,Los Angeles,Bronze,649.84,8,3.7,TRUE,47,Neutral
+CUST05863,Male,36,San Francisco,Gold,1069.39,14,3.4,FALSE,33,Neutral
+CUST05864,Male,29,Houston,Silver,485.34,20,4.2,FALSE,25,Satisfied
+CUST05865,Female,43,Los Angeles,Gold,1203.44,12,4.7,TRUE,59,Unsatisfied
+CUST05866,Male,26,Miami,Bronze,1190.79,15,4.2,FALSE,45,Satisfied
+CUST05867,Male,38,Houston,Silver,804.56,7,4.5,TRUE,11,Unsatisfied
+CUST05868,Female,39,Houston,Bronze,1401.05,11,4,FALSE,32,Unsatisfied
+CUST05869,Male,26,Chicago,Silver,967.87,13,4.4,TRUE,62,Neutral
+CUST05870,Male,36,Chicago,Bronze,1127.15,15,4.7,FALSE,26,Neutral
+CUST05871,Female,42,Chicago,Silver,643.29,20,4.5,TRUE,57,Satisfied
+CUST05872,Male,29,San Francisco,Silver,873.76,17,4.7,TRUE,34,Unsatisfied
+CUST05873,Male,37,Chicago,Gold,1367.48,15,3.8,TRUE,29,Unsatisfied
+CUST05874,Male,35,New York,Bronze,647.01,10,4.7,FALSE,19,Satisfied
+CUST05875,Male,31,New York,Gold,844.06,19,4.2,FALSE,49,Neutral
+CUST05876,Male,26,New York,Bronze,763.64,10,4.7,FALSE,25,Unsatisfied
+CUST05877,Female,32,Houston,Bronze,578.43,21,3.1,FALSE,59,Unsatisfied
+CUST05878,Female,41,Los Angeles,Gold,732.18,10,4.2,FALSE,53,Unsatisfied
+CUST05879,Male,39,Miami,Silver,669.01,9,4.6,FALSE,46,Neutral
+CUST05880,Female,31,Los Angeles,Bronze,1435.34,14,3.3,TRUE,29,Neutral
+CUST05881,Female,30,Houston,Silver,1232.88,11,4.3,TRUE,12,Satisfied
+CUST05882,Female,43,Los Angeles,Bronze,761.45,13,4.6,FALSE,40,Neutral
+CUST05883,Female,40,San Francisco,Gold,1257.57,16,3.5,TRUE,26,Neutral
+CUST05884,Male,31,Houston,Silver,435.36,12,3.8,FALSE,52,Satisfied
+CUST05885,Male,26,Los Angeles,Gold,994.87,20,4.1,FALSE,36,Satisfied
+CUST05886,Male,26,San Francisco,Bronze,688.5,15,4,FALSE,44,Unsatisfied
+CUST05887,Female,38,New York,Gold,537.62,20,3.1,FALSE,45,Neutral
+CUST05888,Male,28,New York,Bronze,1391.15,9,3.2,TRUE,52,Satisfied
+CUST05889,Female,35,Los Angeles,Silver,631.93,12,3.2,TRUE,58,Satisfied
+CUST05890,Male,28,Los Angeles,Silver,1323.08,9,3.5,FALSE,34,Unsatisfied
+CUST05891,Male,34,New York,Gold,869.19,8,3.5,TRUE,57,Neutral
+CUST05892,Female,33,Chicago,Gold,426.65,9,4.4,TRUE,63,Unsatisfied
+CUST05893,Male,28,New York,Silver,1223.4,8,4.1,TRUE,63,Neutral
+CUST05894,Female,38,Chicago,Gold,1072.34,8,4.5,FALSE,32,Satisfied
+CUST05895,Male,31,New York,Gold,792.59,16,3.1,FALSE,18,Unsatisfied
+CUST05896,Female,38,Miami,Silver,723.12,17,3.9,TRUE,46,Neutral
+CUST05897,Female,37,San Francisco,Bronze,492.55,13,3.6,TRUE,57,Satisfied
+CUST05898,Female,38,San Francisco,Gold,1455.12,16,4.6,FALSE,16,Unsatisfied
+CUST05899,Male,27,Miami,Gold,958.78,21,4.3,FALSE,10,Unsatisfied
+CUST05900,Male,41,Chicago,Silver,505.67,9,4.7,FALSE,52,Satisfied
+CUST05901,Female,31,Los Angeles,Bronze,1374.43,14,3.1,FALSE,43,Neutral
+CUST05902,Female,38,Los Angeles,Bronze,720.11,19,4.4,TRUE,60,Neutral
+CUST05903,Female,42,San Francisco,Gold,636.66,8,4,FALSE,29,Unsatisfied
+CUST05904,Male,34,Los Angeles,Gold,722.44,17,4.6,FALSE,35,Satisfied
+CUST05905,Female,42,Chicago,Bronze,1037.08,17,4,FALSE,31,Neutral
+CUST05906,Male,27,Los Angeles,Gold,492.95,13,4,FALSE,40,Neutral
+CUST05907,Male,32,New York,Bronze,945.21,9,3.1,FALSE,34,Neutral
+CUST05908,Male,35,Miami,Gold,1404.45,15,4.3,TRUE,15,Unsatisfied
+CUST05909,Female,35,San Francisco,Gold,619.54,13,3.5,FALSE,41,Unsatisfied
+CUST05910,Male,34,Los Angeles,Silver,778.19,21,3,FALSE,25,Unsatisfied
+CUST05911,Female,42,Chicago,Bronze,850.22,15,3.1,FALSE,16,Neutral
+CUST05912,Female,40,Los Angeles,Bronze,1061.09,8,4.8,TRUE,50,Satisfied
+CUST05913,Male,27,Miami,Gold,1430.53,12,3.7,TRUE,25,Satisfied
+CUST05914,Male,29,New York,Silver,848.46,11,4.6,FALSE,56,Satisfied
+CUST05915,Female,42,Houston,Bronze,487.51,20,4.8,TRUE,50,Unsatisfied
+CUST05916,Male,30,San Francisco,Gold,796.78,8,4.8,FALSE,55,Neutral
+CUST05917,Male,32,San Francisco,Gold,621.66,10,4.7,TRUE,56,Neutral
+CUST05918,Male,43,Chicago,Silver,1133.81,10,4.7,FALSE,26,Satisfied
+CUST05919,Male,32,New York,Bronze,443.26,14,3.5,FALSE,44,Neutral
+CUST05920,Female,42,Los Angeles,Bronze,734.64,19,3.3,FALSE,47,Satisfied
+CUST05921,Male,32,Los Angeles,Gold,1015.56,13,4.2,TRUE,52,Unsatisfied
+CUST05922,Male,29,Houston,Gold,718.45,19,3.9,FALSE,31,Satisfied
+CUST05923,Male,33,Houston,Silver,1022.02,11,3.2,FALSE,20,Unsatisfied
+CUST05924,Male,38,Houston,Bronze,538.05,15,4.3,TRUE,31,Neutral
+CUST05925,Male,29,Chicago,Bronze,1456.65,7,4.1,TRUE,61,Neutral
+CUST05926,Male,31,New York,Silver,733.5,10,4.6,FALSE,41,Unsatisfied
+CUST05927,Male,30,Chicago,Bronze,1434.68,11,4.2,FALSE,61,Neutral
+CUST05928,Male,37,Miami,Silver,772.25,14,4.1,TRUE,36,Unsatisfied
+CUST05929,Male,29,Miami,Bronze,1278.1,9,3.8,TRUE,52,Satisfied
+CUST05930,Female,34,Los Angeles,Silver,683.9,20,3.9,TRUE,31,Unsatisfied
+CUST05931,Female,29,Miami,Silver,1153.77,18,4.8,TRUE,15,Satisfied
+CUST05932,Male,39,Chicago,Gold,769.9,11,3.3,TRUE,55,Neutral
+CUST05933,Male,30,San Francisco,Bronze,975.61,9,3.8,TRUE,10,Satisfied
+CUST05934,Female,43,Miami,Gold,1158.26,19,4.2,FALSE,9,Satisfied
+CUST05935,Female,35,Chicago,Silver,1064.05,13,3.8,FALSE,12,Neutral
+CUST05936,Male,37,San Francisco,Silver,1050.07,16,3.5,FALSE,16,Neutral
+CUST05937,Female,43,San Francisco,Silver,483.66,9,3.5,TRUE,57,Satisfied
+CUST05938,Female,42,Houston,Bronze,687.1,13,3.4,FALSE,37,Unsatisfied
+CUST05939,Female,36,Houston,Gold,1045.14,20,3.7,TRUE,26,Satisfied
+CUST05940,Female,28,Miami,Silver,431.12,8,4.7,FALSE,63,Neutral
+CUST05941,Female,42,New York,Bronze,688.84,13,4,FALSE,45,Unsatisfied
+CUST05942,Female,26,Houston,Silver,665.04,15,3.5,TRUE,39,Satisfied
+CUST05943,Female,40,Miami,Silver,687.97,18,3.7,FALSE,14,Neutral
+CUST05944,Female,34,Miami,Silver,1004.95,11,3.2,FALSE,52,Unsatisfied
+CUST05945,Male,40,New York,Silver,1056.37,18,4.7,FALSE,32,Neutral
+CUST05946,Female,28,Miami,Gold,1419.15,12,3.8,FALSE,56,Unsatisfied
+CUST05947,Male,38,Chicago,Silver,839.02,19,4.9,TRUE,49,Satisfied
+CUST05948,Female,37,New York,Silver,1438.65,16,3.7,TRUE,23,Unsatisfied
+CUST05949,Male,26,Chicago,Gold,1134.01,17,4.6,FALSE,48,Unsatisfied
+CUST05950,Male,42,San Francisco,Gold,1423.21,9,3.5,TRUE,20,Satisfied
+CUST05951,Male,38,New York,Silver,1335.37,19,3.1,TRUE,54,Unsatisfied
+CUST05952,Male,26,San Francisco,Gold,1173.54,16,3.1,TRUE,57,Satisfied
+CUST05953,Female,35,Houston,Gold,805.83,11,4.2,FALSE,22,Neutral
+CUST05954,Male,40,Los Angeles,Gold,678.26,19,3.6,FALSE,35,Neutral
+CUST05955,Female,32,Los Angeles,Gold,657.5,21,3.8,TRUE,60,Neutral
+CUST05956,Male,43,Chicago,Silver,1467.05,11,4.6,FALSE,45,Satisfied
+CUST05957,Female,41,San Francisco,Bronze,1474.15,9,3.5,FALSE,21,Satisfied
+CUST05958,Male,39,San Francisco,Bronze,1214.86,14,3.6,TRUE,46,Satisfied
+CUST05959,Female,43,New York,Silver,1391.19,12,4.6,FALSE,54,Satisfied
+CUST05960,Female,32,Los Angeles,Bronze,1430.24,19,3.9,TRUE,46,Neutral
+CUST05961,Male,42,Chicago,Gold,978.27,9,4.6,TRUE,11,Satisfied
+CUST05962,Female,43,Chicago,Bronze,1108.62,7,3.7,FALSE,24,Neutral
+CUST05963,Female,37,New York,Silver,875.32,16,3.8,FALSE,20,Unsatisfied
+CUST05964,Male,33,New York,Bronze,875.03,7,3.3,FALSE,22,Unsatisfied
+CUST05965,Female,27,Houston,Silver,453.43,19,4.7,FALSE,42,Neutral
+CUST05966,Male,32,Chicago,Bronze,892.04,17,4.7,FALSE,58,Unsatisfied
+CUST05967,Male,29,New York,Gold,1157.9,16,4.9,TRUE,39,Neutral
+CUST05968,Female,43,Houston,Gold,878.9,18,3.8,TRUE,47,Satisfied
+CUST05969,Male,31,San Francisco,Gold,1378.56,8,4.6,TRUE,13,Neutral
+CUST05970,Male,34,Chicago,Bronze,779.71,16,3.8,TRUE,20,Satisfied
+CUST05971,Female,34,Miami,Bronze,557.98,11,3.9,FALSE,34,Unsatisfied
+CUST05972,Female,39,Los Angeles,Bronze,1311.06,13,4.6,FALSE,25,Neutral
+CUST05973,Female,33,Los Angeles,Gold,1158.41,7,3.3,FALSE,52,Satisfied
+CUST05974,Male,28,Miami,Bronze,679.05,7,3.4,FALSE,61,Neutral
+CUST05975,Male,43,Miami,Bronze,1005.89,10,3.6,TRUE,19,Neutral
+CUST05976,Female,30,San Francisco,Silver,856.57,19,4.5,FALSE,41,Neutral
+CUST05977,Female,39,Chicago,Gold,1452.28,16,3.7,FALSE,49,Unsatisfied
+CUST05978,Female,29,New York,Bronze,1084.51,21,3.7,FALSE,48,Satisfied
+CUST05979,Female,32,Los Angeles,Silver,586.5,12,4.9,FALSE,54,Unsatisfied
+CUST05980,Female,37,Miami,Silver,967.83,15,3.7,TRUE,12,Satisfied
+CUST05981,Female,27,Chicago,Silver,1367.63,7,3.5,FALSE,40,Neutral
+CUST05982,Female,36,New York,Gold,1155.69,17,4.2,TRUE,39,Unsatisfied
+CUST05983,Female,39,Los Angeles,Silver,1345.33,16,4.5,FALSE,19,Satisfied
+CUST05984,Female,41,Chicago,Gold,688.57,11,3.1,TRUE,25,Satisfied
+CUST05985,Female,31,Los Angeles,Silver,1396.25,15,4.2,TRUE,35,Unsatisfied
+CUST05986,Male,29,San Francisco,Bronze,1249,14,3.1,FALSE,16,Satisfied
+CUST05987,Male,40,Los Angeles,Gold,1219.38,13,4,FALSE,29,Satisfied
+CUST05988,Male,26,San Francisco,Gold,795.22,19,3.5,TRUE,41,Neutral
+CUST05989,Female,32,San Francisco,Bronze,1395.48,16,3.6,FALSE,58,Satisfied
+CUST05990,Female,37,San Francisco,Silver,1118.51,8,3.9,TRUE,13,Satisfied
+CUST05991,Male,35,New York,Gold,1355.75,15,4.8,TRUE,40,Unsatisfied
+CUST05992,Male,30,Houston,Gold,811.23,18,4.4,TRUE,33,Satisfied
+CUST05993,Male,37,New York,Gold,572.37,19,4.8,FALSE,16,Neutral
+CUST05994,Female,43,San Francisco,Gold,779.46,14,4.3,TRUE,35,Unsatisfied
+CUST05995,Female,35,Chicago,Gold,915.82,19,3,FALSE,34,Unsatisfied
+CUST05996,Male,31,Houston,Bronze,1002.51,17,3.5,TRUE,48,Satisfied
+CUST05997,Female,37,Houston,Gold,977.44,21,4.7,FALSE,37,Unsatisfied
+CUST05998,Male,32,San Francisco,Gold,1016.54,16,4.2,TRUE,17,Unsatisfied
+CUST05999,Male,43,Chicago,Bronze,1344.5,16,4.9,FALSE,26,Unsatisfied
+CUST06000,Male,27,Los Angeles,Silver,599.49,15,3.3,TRUE,15,Neutral
+CUST06001,Female,35,New York,Gold,761.4,15,3.6,FALSE,50,Neutral
+CUST06002,Male,40,Chicago,Bronze,1396.53,15,3.7,TRUE,29,Satisfied
+CUST06003,Female,37,Houston,Bronze,1032.52,9,3.6,FALSE,24,Neutral
+CUST06004,Male,42,Chicago,Silver,1057.95,13,3.5,FALSE,11,Satisfied
+CUST06005,Male,29,Chicago,Gold,941.11,18,3.8,TRUE,40,Unsatisfied
+CUST06006,Female,32,Miami,Gold,1019.78,7,4.2,FALSE,18,Neutral
+CUST06007,Female,34,New York,Silver,630.53,15,3.6,FALSE,40,Neutral
+CUST06008,Male,32,Miami,Bronze,1017.44,20,3.2,TRUE,16,Neutral
+CUST06009,Female,27,Los Angeles,Bronze,1516.96,21,4.3,FALSE,40,Neutral
+CUST06010,Male,31,Chicago,Bronze,1038.72,15,3.9,FALSE,58,Unsatisfied
+CUST06011,Male,43,New York,Silver,460.06,9,4.1,FALSE,12,Unsatisfied
+CUST06012,Female,31,Houston,Silver,1294.29,11,3.9,FALSE,37,Neutral
+CUST06013,Male,38,New York,Bronze,850.61,18,4.7,TRUE,20,Unsatisfied
+CUST06014,Male,27,New York,Gold,581.27,19,4.1,FALSE,61,Unsatisfied
+CUST06015,Male,37,Chicago,Gold,1367.59,14,4.8,FALSE,45,Unsatisfied
+CUST06016,Male,40,Houston,Bronze,630.41,12,4,TRUE,44,Satisfied
+CUST06017,Male,39,San Francisco,Gold,1432.21,16,3.6,TRUE,59,Neutral
+CUST06018,Male,31,San Francisco,Bronze,900.88,16,3.7,FALSE,27,Satisfied
+CUST06019,Male,43,San Francisco,Bronze,1234.78,15,4,FALSE,45,Satisfied
+CUST06020,Female,30,Miami,Gold,1017.58,20,4,TRUE,55,Unsatisfied
+CUST06021,Female,43,Chicago,Gold,695.48,19,4.3,FALSE,39,Satisfied
+CUST06022,Male,28,Los Angeles,Silver,1155.24,9,3.4,TRUE,52,Unsatisfied
+CUST06023,Male,28,Miami,Gold,1473.41,18,4.3,FALSE,34,Unsatisfied
+CUST06024,Female,35,New York,Gold,1264.56,13,4.5,TRUE,53,Satisfied
+CUST06025,Male,28,San Francisco,Gold,1080.84,19,4.3,TRUE,14,Neutral
+CUST06026,Female,37,New York,Gold,1509.7,12,3.9,TRUE,37,Neutral
+CUST06027,Female,41,Miami,Bronze,705.13,20,4.9,FALSE,25,Unsatisfied
+CUST06028,Female,42,Houston,Gold,479.96,21,3.8,TRUE,28,Satisfied
+CUST06029,Male,32,San Francisco,Bronze,446.44,11,3.2,FALSE,50,Neutral
+CUST06030,Male,38,Chicago,Bronze,1199.17,10,4.6,TRUE,54,Satisfied
+CUST06031,Female,27,San Francisco,Silver,1331.78,11,3.4,FALSE,55,Satisfied
+CUST06032,Female,29,San Francisco,Bronze,1115.32,19,4.4,FALSE,18,Satisfied
+CUST06033,Male,35,Houston,Gold,1414.75,10,3.3,FALSE,14,Unsatisfied
+CUST06034,Male,32,San Francisco,Silver,1185.06,9,3,FALSE,56,Unsatisfied
+CUST06035,Female,42,Miami,Silver,822.3,13,3.3,FALSE,40,Unsatisfied
+CUST06036,Female,31,San Francisco,Silver,611.87,12,3.7,FALSE,10,Neutral
+CUST06037,Female,30,Houston,Bronze,1436.51,10,3.2,TRUE,18,Satisfied
+CUST06038,Male,35,Miami,Bronze,525.72,15,3.4,FALSE,45,Unsatisfied
+CUST06039,Male,34,New York,Bronze,1013.14,7,4.5,FALSE,35,Satisfied
+CUST06040,Female,38,Chicago,Silver,759.13,7,4.5,TRUE,49,Satisfied
+CUST06041,Male,31,San Francisco,Bronze,711.88,15,4.6,TRUE,27,Unsatisfied
+CUST06042,Male,29,Miami,Bronze,1127.22,13,4.6,FALSE,59,Neutral
+CUST06043,Female,28,San Francisco,Silver,667.31,8,3.8,TRUE,49,Unsatisfied
+CUST06044,Male,28,San Francisco,Silver,1427.32,17,4.6,TRUE,24,Satisfied
+CUST06045,Male,29,Houston,Gold,861.22,16,4,TRUE,59,Satisfied
+CUST06046,Female,30,San Francisco,Silver,1162.21,11,3.9,FALSE,28,Neutral
+CUST06047,Female,33,Los Angeles,Silver,1218.1,19,4.4,TRUE,44,Unsatisfied
+CUST06048,Male,41,Chicago,Silver,1168.39,10,3.4,FALSE,13,Satisfied
+CUST06049,Male,28,Chicago,Gold,1412.94,7,4.5,TRUE,26,Satisfied
+CUST06050,Female,37,Miami,Gold,667.19,18,3.8,FALSE,16,Satisfied
+CUST06051,Male,33,New York,Gold,506.26,19,3.2,TRUE,21,Satisfied
+CUST06052,Female,38,New York,Silver,472.33,15,3.2,FALSE,49,Unsatisfied
+CUST06053,Female,29,New York,Gold,1384.59,21,3.3,FALSE,18,Unsatisfied
+CUST06054,Female,39,San Francisco,Silver,1490.47,12,4.7,TRUE,44,Unsatisfied
+CUST06055,Male,39,Houston,Bronze,746.39,17,4.9,TRUE,27,Unsatisfied
+CUST06056,Female,38,Miami,Gold,1180.11,19,3.7,FALSE,39,Unsatisfied
+CUST06057,Male,31,San Francisco,Bronze,420.69,20,3.6,FALSE,44,Neutral
+CUST06058,Female,42,Houston,Silver,620.05,18,3.4,TRUE,37,Unsatisfied
+CUST06059,Female,29,Los Angeles,Bronze,1175.41,12,4.6,TRUE,53,Satisfied
+CUST06060,Male,33,Miami,Gold,483.89,10,3.4,TRUE,31,Unsatisfied
+CUST06061,Female,42,Miami,Gold,930.52,19,4.8,TRUE,40,Neutral
+CUST06062,Female,28,Houston,Silver,1145.8,8,4.3,TRUE,57,Satisfied
+CUST06063,Male,42,Miami,Gold,1260.48,14,4.7,TRUE,19,Neutral
+CUST06064,Male,34,Houston,Bronze,914.22,21,4.1,TRUE,10,Satisfied
+CUST06065,Female,27,Los Angeles,Bronze,1109.97,21,4.3,TRUE,40,Satisfied
+CUST06066,Female,38,Miami,Gold,1009.35,14,4.2,FALSE,13,Unsatisfied
+CUST06067,Male,27,Houston,Gold,468.82,9,4.6,TRUE,39,Neutral
+CUST06068,Female,36,Houston,Silver,1234.79,13,4.6,FALSE,21,Neutral
+CUST06069,Female,40,Los Angeles,Bronze,602,20,4.1,TRUE,30,Satisfied
+CUST06070,Female,36,New York,Gold,446.08,13,4.2,TRUE,43,Unsatisfied
+CUST06071,Male,28,Houston,Bronze,911.28,20,4.8,TRUE,27,Satisfied
+CUST06072,Male,28,Houston,Silver,1371.05,11,4.8,TRUE,37,Neutral
+CUST06073,Male,37,Miami,Bronze,578.12,21,4.3,FALSE,31,Satisfied
+CUST06074,Male,30,San Francisco,Silver,425.06,11,3,TRUE,27,Unsatisfied
+CUST06075,Female,32,Chicago,Bronze,532.8,21,3.2,FALSE,24,Neutral
+CUST06076,Male,32,Los Angeles,Silver,814.21,14,4.6,FALSE,39,Satisfied
+CUST06077,Male,38,New York,Gold,1054.38,10,3.2,TRUE,24,Unsatisfied
+CUST06078,Male,34,New York,Gold,624.91,7,3.4,FALSE,34,Neutral
+CUST06079,Male,38,Chicago,Silver,1300.42,7,3.4,FALSE,11,Unsatisfied
+CUST06080,Female,37,Miami,Bronze,1246.43,15,4.1,FALSE,31,Satisfied
+CUST06081,Male,38,San Francisco,Bronze,1182.72,10,4.1,FALSE,17,Neutral
+CUST06082,Male,35,Chicago,Bronze,951.55,7,3.5,FALSE,59,Unsatisfied
+CUST06083,Female,26,Miami,Gold,815.94,19,3.4,FALSE,32,Neutral
+CUST06084,Female,33,Houston,Gold,827.44,8,4.5,FALSE,41,Satisfied
+CUST06085,Male,41,Miami,Bronze,968.86,16,4.8,FALSE,22,Satisfied
+CUST06086,Male,38,Los Angeles,Gold,496.57,13,3.1,FALSE,36,Unsatisfied
+CUST06087,Male,28,San Francisco,Gold,1167.68,8,3.3,FALSE,32,Neutral
+CUST06088,Female,28,San Francisco,Gold,800.73,7,4.2,TRUE,51,Satisfied
+CUST06089,Male,30,Los Angeles,Silver,660.12,16,4.5,FALSE,58,Unsatisfied
+CUST06090,Female,36,Miami,Silver,719.55,20,4.5,TRUE,60,Unsatisfied
+CUST06091,Female,32,Miami,Gold,610.8,15,4.4,TRUE,15,Unsatisfied
+CUST06092,Female,35,San Francisco,Gold,1410.91,20,4.7,TRUE,46,Neutral
+CUST06093,Female,35,San Francisco,Gold,598.31,11,3.4,FALSE,52,Satisfied
+CUST06094,Male,27,San Francisco,Bronze,1390.23,20,3.2,FALSE,33,Satisfied
+CUST06095,Female,28,San Francisco,Silver,1045.59,19,4.2,TRUE,10,Neutral
+CUST06096,Male,33,Miami,Bronze,1373.06,10,4.6,FALSE,53,Satisfied
+CUST06097,Female,36,San Francisco,Gold,936.68,10,4.1,FALSE,60,Unsatisfied
+CUST06098,Male,38,Houston,Gold,1439.82,21,4.8,TRUE,9,Unsatisfied
+CUST06099,Male,32,Miami,Bronze,645.41,20,4.5,TRUE,31,Neutral
+CUST06100,Male,38,Los Angeles,Gold,1026.12,17,4.3,TRUE,55,Unsatisfied
+CUST06101,Female,27,Houston,Silver,550.39,19,3.1,TRUE,60,Satisfied
+CUST06102,Female,31,New York,Silver,906.9,7,3.2,TRUE,48,Satisfied
+CUST06103,Male,34,Los Angeles,Gold,1042.99,9,4.5,FALSE,26,Neutral
+CUST06104,Female,27,Los Angeles,Silver,1082.68,19,3.4,TRUE,55,Unsatisfied
+CUST06105,Male,43,Chicago,Gold,816.28,7,3.1,FALSE,16,Satisfied
+CUST06106,Female,41,Los Angeles,Gold,495.48,11,4.7,TRUE,42,Satisfied
+CUST06107,Female,37,Chicago,Gold,1137.75,11,4.7,FALSE,51,Satisfied
+CUST06108,Female,32,Chicago,Silver,952.62,15,3.4,TRUE,16,Unsatisfied
+CUST06109,Male,32,Chicago,Bronze,562.64,19,4.5,FALSE,37,Satisfied
+CUST06110,Male,42,Houston,Silver,1448.97,14,3.1,FALSE,21,Unsatisfied
+CUST06111,Female,38,Los Angeles,Silver,1470.92,11,3.5,TRUE,9,Satisfied
+CUST06112,Male,36,New York,Bronze,1361.03,11,4.2,TRUE,37,Unsatisfied
+CUST06113,Female,31,Houston,Silver,1346.9,13,4.5,TRUE,58,Satisfied
+CUST06114,Male,39,Chicago,Gold,520.26,18,3,TRUE,45,Unsatisfied
+CUST06115,Male,31,San Francisco,Silver,1512.8,8,3.6,TRUE,9,Neutral
+CUST06116,Male,31,San Francisco,Gold,854.94,19,3.4,TRUE,52,Neutral
+CUST06117,Female,27,Miami,Gold,591.75,13,4.9,TRUE,13,Neutral
+CUST06118,Male,40,San Francisco,Silver,1311.66,7,4.3,FALSE,61,Satisfied
+CUST06119,Female,42,San Francisco,Bronze,661.2,20,3.8,FALSE,56,Unsatisfied
+CUST06120,Female,33,Chicago,Silver,994.49,11,3.1,FALSE,63,Satisfied
+CUST06121,Female,30,Houston,Silver,552.81,21,4.1,FALSE,58,Unsatisfied
+CUST06122,Male,42,Los Angeles,Silver,937.32,18,4.2,TRUE,10,Unsatisfied
+CUST06123,Male,26,Houston,Gold,1029.95,21,4.6,TRUE,55,Satisfied
+CUST06124,Female,43,Houston,Gold,905.46,18,3.5,FALSE,30,Unsatisfied
+CUST06125,Male,40,San Francisco,Bronze,487.88,12,4.9,FALSE,38,Neutral
+CUST06126,Female,30,Los Angeles,Bronze,948.74,19,3.8,FALSE,19,Satisfied
+CUST06127,Female,32,New York,Silver,931,17,3.6,FALSE,37,Neutral
+CUST06128,Female,43,Houston,Bronze,701.02,20,3.7,TRUE,50,Neutral
+CUST06129,Male,31,Houston,Silver,1433.13,16,4,TRUE,11,Neutral
+CUST06130,Male,30,San Francisco,Gold,874.26,7,4.8,TRUE,53,Satisfied
+CUST06131,Male,35,New York,Silver,1369.36,21,4.4,TRUE,21,Neutral
+CUST06132,Female,40,New York,Silver,532.45,15,4.1,FALSE,11,Satisfied
+CUST06133,Male,35,Miami,Silver,764.53,15,3.3,FALSE,18,Satisfied
+CUST06134,Female,41,Los Angeles,Silver,606.4,7,3.3,FALSE,12,Neutral
+CUST06135,Female,37,Los Angeles,Bronze,863.85,10,4,FALSE,22,Unsatisfied
+CUST06136,Male,43,Miami,Silver,534.64,21,4.4,FALSE,31,Unsatisfied
+CUST06137,Male,26,Chicago,Gold,900.04,14,4.4,FALSE,25,Satisfied
+CUST06138,Female,41,Miami,Silver,803.35,8,3.4,TRUE,9,Neutral
+CUST06139,Female,31,Houston,Gold,658.52,19,3.2,FALSE,23,Satisfied
+CUST06140,Male,28,Miami,Bronze,1123.17,19,3.7,TRUE,62,Unsatisfied
+CUST06141,Male,27,Miami,Silver,1465.65,17,4.7,FALSE,61,Satisfied
+CUST06142,Female,27,New York,Gold,640.55,19,4,TRUE,10,Satisfied
+CUST06143,Male,38,Los Angeles,Silver,1200.39,14,3.6,FALSE,26,Unsatisfied
+CUST06144,Male,34,Chicago,Silver,1234.32,16,3.6,TRUE,47,Neutral
+CUST06145,Female,41,San Francisco,Bronze,963.37,19,3.3,TRUE,30,Unsatisfied
+CUST06146,Male,30,San Francisco,Gold,1406.58,18,3.9,TRUE,36,Neutral
+CUST06147,Female,32,San Francisco,Gold,1482.82,20,4.5,TRUE,38,Neutral
+CUST06148,Male,38,Chicago,Gold,812.64,19,4.8,FALSE,21,Unsatisfied
+CUST06149,Female,38,San Francisco,Silver,1132.99,15,4,TRUE,11,Satisfied
+CUST06150,Female,32,Chicago,Bronze,1145.39,15,3.3,FALSE,11,Satisfied
+CUST06151,Male,35,San Francisco,Silver,858.55,20,4.3,FALSE,53,Unsatisfied
+CUST06152,Male,40,San Francisco,Bronze,762.22,7,4.4,FALSE,61,Neutral
+CUST06153,Male,31,Chicago,Bronze,1446.6,15,3.1,TRUE,34,Unsatisfied
+CUST06154,Male,30,Los Angeles,Gold,1287.13,10,4.6,FALSE,12,Satisfied
+CUST06155,Female,27,Houston,Bronze,537.78,18,4.6,FALSE,24,Satisfied
+CUST06156,Male,40,Houston,Gold,543.79,18,3.9,FALSE,36,Neutral
+CUST06157,Male,41,Chicago,Silver,1434.18,14,4.1,FALSE,16,Unsatisfied
+CUST06158,Female,34,Chicago,Silver,501.11,19,4.4,FALSE,62,Satisfied
+CUST06159,Female,32,Miami,Bronze,1174.47,20,4.3,FALSE,48,Unsatisfied
+CUST06160,Female,29,New York,Gold,662.34,15,3,FALSE,24,Unsatisfied
+CUST06161,Male,28,New York,Gold,449.83,9,3.2,FALSE,39,Unsatisfied
+CUST06162,Female,36,Los Angeles,Silver,476.96,12,3.3,TRUE,31,Neutral
+CUST06163,Male,26,Los Angeles,Bronze,825.15,9,4.4,TRUE,10,Satisfied
+CUST06164,Female,31,Los Angeles,Gold,496.87,7,3.8,TRUE,17,Neutral
+CUST06165,Male,36,New York,Gold,1072.65,16,4,TRUE,35,Satisfied
+CUST06166,Female,26,Los Angeles,Bronze,1128.8,12,4.5,FALSE,53,Satisfied
+CUST06167,Female,32,Houston,Silver,825.09,11,3.6,TRUE,62,Unsatisfied
+CUST06168,Male,31,Los Angeles,Gold,1234.87,9,4.4,TRUE,30,Unsatisfied
+CUST06169,Male,39,Chicago,Gold,954.4,20,3.8,FALSE,52,Satisfied
+CUST06170,Male,27,Houston,Bronze,888.05,20,3.7,FALSE,42,Unsatisfied
+CUST06171,Female,29,Houston,Bronze,862.27,10,3.6,TRUE,17,Unsatisfied
+CUST06172,Male,36,Chicago,Gold,889.03,8,4.8,TRUE,41,Unsatisfied
+CUST06173,Female,40,New York,Gold,1484.48,18,4.5,TRUE,46,Neutral
+CUST06174,Male,43,Chicago,Bronze,1166.68,16,3,TRUE,42,Neutral
+CUST06175,Male,26,Los Angeles,Bronze,760.46,16,4.8,TRUE,43,Satisfied
+CUST06176,Female,28,Chicago,Gold,1224.87,19,4.5,FALSE,55,Unsatisfied
+CUST06177,Female,28,Houston,Bronze,777.17,20,3.3,TRUE,34,Unsatisfied
+CUST06178,Male,32,Miami,Gold,550.26,10,3.1,TRUE,15,Unsatisfied
+CUST06179,Female,26,Chicago,Bronze,938.12,10,3.6,TRUE,53,Neutral
+CUST06180,Male,36,New York,Gold,1243.91,9,4.2,FALSE,56,Satisfied
+CUST06181,Male,31,Los Angeles,Gold,829.74,12,4.2,TRUE,53,Unsatisfied
+CUST06182,Male,28,Houston,Bronze,1374.97,7,3.5,TRUE,35,Neutral
+CUST06183,Male,27,Houston,Silver,840.05,15,3.8,TRUE,20,Neutral
+CUST06184,Male,43,Los Angeles,Gold,798.88,17,3.4,TRUE,25,Unsatisfied
+CUST06185,Male,37,New York,Silver,1518.15,16,3.1,FALSE,29,Unsatisfied
+CUST06186,Male,35,Chicago,Silver,946.01,9,4,TRUE,51,Neutral
+CUST06187,Male,30,Los Angeles,Bronze,1304.03,9,3.7,TRUE,30,Neutral
+CUST06188,Male,34,Los Angeles,Gold,1303.77,18,4,TRUE,34,Satisfied
+CUST06189,Male,27,Miami,Silver,1438.42,9,4.8,TRUE,47,Neutral
+CUST06190,Male,27,New York,Gold,504.97,13,3.3,FALSE,21,Neutral
+CUST06191,Female,31,Houston,Gold,711.66,14,3,FALSE,50,Satisfied
+CUST06192,Female,35,Houston,Silver,1262.46,8,3.1,TRUE,50,Neutral
+CUST06193,Male,43,Chicago,Silver,1034.89,7,3.9,FALSE,53,Neutral
+CUST06194,Male,37,Chicago,Gold,1031.58,11,4.3,FALSE,31,Satisfied
+CUST06195,Male,29,Los Angeles,Silver,595.18,14,4.1,TRUE,59,Satisfied
+CUST06196,Male,42,San Francisco,Silver,722.68,20,3.9,TRUE,38,Unsatisfied
+CUST06197,Female,40,Miami,Gold,989.12,9,3.7,TRUE,63,Neutral
+CUST06198,Female,31,Miami,Silver,718.28,12,3.6,TRUE,25,Unsatisfied
+CUST06199,Female,41,Miami,Silver,644.07,9,3.7,TRUE,35,Satisfied
+CUST06200,Male,42,Houston,Gold,508.15,21,4.2,TRUE,28,Neutral
+CUST06201,Female,28,Los Angeles,Silver,583.55,12,3.3,FALSE,15,Satisfied
+CUST06202,Female,35,New York,Bronze,1263.71,18,4.5,FALSE,63,Neutral
+CUST06203,Female,30,New York,Gold,1208.14,10,4.1,TRUE,12,Unsatisfied
+CUST06204,Female,39,Miami,Bronze,461.64,20,3.5,FALSE,57,Neutral
+CUST06205,Female,38,Houston,Gold,636.3,17,4,FALSE,39,Satisfied
+CUST06206,Male,31,San Francisco,Bronze,1032.51,21,4.8,FALSE,38,Neutral
+CUST06207,Female,37,Houston,Bronze,768.69,13,3,TRUE,39,Unsatisfied
+CUST06208,Female,33,San Francisco,Silver,1324.03,17,3.4,FALSE,12,Unsatisfied
+CUST06209,Female,30,Chicago,Gold,1281.59,16,3.9,FALSE,26,Unsatisfied
+CUST06210,Male,40,San Francisco,Gold,1399.83,7,4.2,FALSE,28,Satisfied
+CUST06211,Female,41,Miami,Silver,1035.26,7,3.4,TRUE,48,Neutral
+CUST06212,Female,26,Chicago,Silver,801.36,21,4.8,FALSE,48,Neutral
+CUST06213,Male,41,Miami,Bronze,1083.11,11,4.2,FALSE,61,Satisfied
+CUST06214,Male,30,Houston,Gold,509.68,15,4.7,TRUE,56,Unsatisfied
+CUST06215,Female,28,Houston,Silver,421.43,11,3.6,TRUE,55,Satisfied
+CUST06216,Female,40,New York,Silver,429.76,10,4.6,TRUE,58,Neutral
+CUST06217,Female,38,Miami,Bronze,862.89,14,3.7,TRUE,31,Neutral
+CUST06218,Male,41,Chicago,Bronze,663.81,19,3.5,FALSE,59,Neutral
+CUST06219,Male,36,Miami,Silver,585.33,11,4.7,FALSE,46,Neutral
+CUST06220,Female,27,Los Angeles,Bronze,1093.38,7,3.2,FALSE,17,Neutral
+CUST06221,Female,31,Houston,Gold,1514.66,13,4.8,FALSE,24,Unsatisfied
+CUST06222,Female,31,Chicago,Bronze,607.98,17,3.9,FALSE,29,Satisfied
+CUST06223,Female,39,San Francisco,Gold,1016.95,21,4.9,TRUE,17,Unsatisfied
+CUST06224,Female,36,New York,Silver,543.61,10,4,TRUE,60,Neutral
+CUST06225,Female,33,San Francisco,Silver,1447.15,16,4.4,FALSE,33,Unsatisfied
+CUST06226,Female,33,Miami,Bronze,734.44,11,3,FALSE,57,Satisfied
+CUST06227,Female,26,San Francisco,Silver,1385.14,19,3.9,TRUE,44,Neutral
+CUST06228,Male,32,Chicago,Bronze,724.82,12,4.4,FALSE,55,Unsatisfied
+CUST06229,Female,31,Los Angeles,Bronze,1304.95,19,4.5,FALSE,51,Satisfied
+CUST06230,Female,33,San Francisco,Bronze,643.07,13,3.3,FALSE,22,Unsatisfied
+CUST06231,Male,33,Miami,Bronze,735.59,17,3.8,FALSE,25,Unsatisfied
+CUST06232,Male,39,San Francisco,Gold,624.31,8,3.8,FALSE,36,Satisfied
+CUST06233,Male,43,San Francisco,Gold,703.94,21,3.2,FALSE,53,Neutral
+CUST06234,Female,41,Chicago,Silver,1336.92,20,3.8,FALSE,49,Unsatisfied
+CUST06235,Female,34,Miami,Bronze,1119.68,21,4.5,TRUE,56,Neutral
+CUST06236,Female,40,Miami,Silver,861.04,7,3.6,TRUE,16,Satisfied
+CUST06237,Male,35,Los Angeles,Bronze,1488.51,18,3.8,FALSE,22,Neutral
+CUST06238,Female,41,Chicago,Silver,926.47,9,4.8,TRUE,23,Unsatisfied
+CUST06239,Female,29,Houston,Gold,1486.55,16,3.1,TRUE,47,Unsatisfied
+CUST06240,Female,38,Chicago,Silver,628.87,18,4.1,FALSE,33,Satisfied
+CUST06241,Female,30,New York,Bronze,1414.32,7,4.4,TRUE,19,Unsatisfied
+CUST06242,Male,32,Los Angeles,Bronze,426.13,10,4.4,TRUE,37,Unsatisfied
+CUST06243,Female,34,Los Angeles,Silver,1015.7,12,4.4,FALSE,11,Satisfied
+CUST06244,Female,33,Miami,Silver,880.09,11,4.4,TRUE,47,Neutral
+CUST06245,Female,41,Miami,Bronze,993.28,19,3.1,FALSE,30,Neutral
+CUST06246,Female,31,Los Angeles,Silver,1024.74,17,4,TRUE,45,Neutral
+CUST06247,Male,41,Chicago,Gold,842.35,10,4.5,TRUE,49,Neutral
+CUST06248,Female,31,New York,Bronze,1518.1,13,3.2,FALSE,28,Unsatisfied
+CUST06249,Male,39,Miami,Bronze,1494.04,19,3,FALSE,27,Neutral
+CUST06250,Female,26,New York,Gold,1477.66,17,4.5,FALSE,21,Satisfied
+CUST06251,Female,34,Los Angeles,Silver,1496.9,17,4.4,FALSE,35,Satisfied
+CUST06252,Male,38,Chicago,Gold,1290.49,12,3.8,FALSE,27,Neutral
+CUST06253,Male,42,New York,Bronze,1507.44,9,4.8,TRUE,24,Unsatisfied
+CUST06254,Female,36,Houston,Gold,1400.7,15,4.5,TRUE,10,Satisfied
+CUST06255,Male,33,San Francisco,Silver,872.19,21,4.8,FALSE,9,Satisfied
+CUST06256,Female,30,Los Angeles,Silver,1281.35,11,4.8,FALSE,11,Unsatisfied
+CUST06257,Female,35,Chicago,Bronze,1422.56,19,3.9,FALSE,32,Satisfied
+CUST06258,Male,32,Los Angeles,Bronze,1201.29,16,4.4,TRUE,52,Neutral
+CUST06259,Female,35,Los Angeles,Gold,879.79,7,4.3,TRUE,46,Neutral
+CUST06260,Female,29,New York,Silver,483.78,19,4.5,FALSE,10,Neutral
+CUST06261,Male,34,New York,Gold,1309,12,4.5,TRUE,24,Unsatisfied
+CUST06262,Male,39,San Francisco,Bronze,1467.68,11,3.3,TRUE,37,Satisfied
+CUST06263,Female,27,Miami,Gold,812.88,16,3.4,TRUE,45,Satisfied
+CUST06264,Female,34,San Francisco,Silver,579.31,14,3.5,FALSE,52,Unsatisfied
+CUST06265,Female,26,Houston,Bronze,772.99,10,4.6,FALSE,12,Neutral
+CUST06266,Male,35,Chicago,Gold,1057.1,18,4.5,FALSE,22,Neutral
+CUST06267,Female,35,Chicago,Gold,762.37,7,3.9,FALSE,25,Unsatisfied
+CUST06268,Female,28,Los Angeles,Silver,1088.16,17,4.1,TRUE,52,Satisfied
+CUST06269,Male,31,New York,Silver,1483.33,8,4.6,TRUE,53,Neutral
+CUST06270,Female,31,Los Angeles,Gold,1154.85,14,3.6,FALSE,25,Neutral
+CUST06271,Male,27,Miami,Silver,813.1,16,3.1,TRUE,28,Satisfied
+CUST06272,Male,43,Los Angeles,Bronze,1448.83,14,3.9,FALSE,55,Neutral
+CUST06273,Female,27,Houston,Gold,1038.26,19,4.7,FALSE,37,Satisfied
+CUST06274,Male,37,Chicago,Gold,553.2,20,4.5,FALSE,49,Satisfied
+CUST06275,Female,30,Houston,Bronze,964.32,11,3.7,TRUE,34,Neutral
+CUST06276,Female,32,Chicago,Silver,1135.88,12,3.1,FALSE,50,Neutral
+CUST06277,Male,41,Houston,Bronze,1340.68,8,4.2,TRUE,46,Satisfied
+CUST06278,Male,26,San Francisco,Bronze,1449.63,17,4.6,TRUE,25,Unsatisfied
+CUST06279,Male,26,Houston,Gold,762.91,18,4.3,FALSE,20,Unsatisfied
+CUST06280,Female,42,Los Angeles,Bronze,583.31,15,3.8,TRUE,36,Neutral
+CUST06281,Female,26,New York,Silver,492.7,21,3.2,FALSE,17,Satisfied
+CUST06282,Male,38,Miami,Gold,1229.86,12,4.7,FALSE,40,Satisfied
+CUST06283,Female,34,Miami,Silver,1292.87,18,3.5,FALSE,42,Satisfied
+CUST06284,Male,40,Houston,Bronze,864.92,15,3.4,TRUE,24,Unsatisfied
+CUST06285,Female,28,New York,Bronze,850,17,4.6,FALSE,56,Neutral
+CUST06286,Female,39,Miami,Silver,1469.34,16,4.9,FALSE,62,Neutral
+CUST06287,Female,36,Houston,Gold,1427.67,9,4.3,TRUE,39,Unsatisfied
+CUST06288,Female,37,Houston,Bronze,669.56,12,4.2,TRUE,63,Satisfied
+CUST06289,Male,38,New York,Bronze,1276.95,16,3.6,TRUE,35,Unsatisfied
+CUST06290,Female,38,New York,Bronze,1101.56,11,3,TRUE,37,Unsatisfied
+CUST06291,Male,26,San Francisco,Gold,581.88,15,3.4,TRUE,9,Neutral
+CUST06292,Female,35,Houston,Gold,806.57,19,4.1,FALSE,35,Unsatisfied
+CUST06293,Female,28,Los Angeles,Bronze,607.67,16,3.3,FALSE,61,Satisfied
+CUST06294,Male,29,Chicago,Gold,738.22,21,4.7,TRUE,40,Unsatisfied
+CUST06295,Female,41,Chicago,Silver,1093.35,7,3.4,TRUE,19,Satisfied
+CUST06296,Male,33,Houston,Bronze,827.08,15,4,TRUE,61,Unsatisfied
+CUST06297,Female,41,Los Angeles,Silver,847.93,11,4,TRUE,43,Satisfied
+CUST06298,Female,42,Miami,Gold,1009.43,7,4.1,TRUE,10,Neutral
+CUST06299,Female,40,New York,Gold,507.56,16,3.6,TRUE,54,Neutral
+CUST06300,Male,41,Chicago,Silver,1230.35,14,4.7,TRUE,9,Unsatisfied
+CUST06301,Female,40,San Francisco,Gold,856.42,13,3.8,FALSE,14,Neutral
+CUST06302,Male,27,Miami,Bronze,943.7,20,4.3,TRUE,15,Unsatisfied
+CUST06303,Female,36,San Francisco,Silver,1491.59,12,4.2,TRUE,10,Satisfied
+CUST06304,Male,26,Chicago,Silver,792.81,8,3.2,FALSE,10,Satisfied
+CUST06305,Male,40,Los Angeles,Bronze,1129.87,11,4.2,TRUE,55,Neutral
+CUST06306,Male,29,Los Angeles,Gold,846.21,9,4,TRUE,61,Unsatisfied
+CUST06307,Male,36,San Francisco,Silver,1402.83,8,4.7,FALSE,13,Satisfied
+CUST06308,Female,30,Houston,Silver,1350.11,20,4.7,FALSE,21,Unsatisfied
+CUST06309,Male,28,Miami,Bronze,678.83,16,3.3,TRUE,27,Neutral
+CUST06310,Male,38,Chicago,Gold,1178.15,7,3.2,TRUE,27,Unsatisfied
+CUST06311,Female,35,New York,Silver,483.1,15,3.6,FALSE,55,Neutral
+CUST06312,Male,36,Los Angeles,Gold,1479.26,8,4.9,FALSE,9,Unsatisfied
+CUST06313,Female,43,San Francisco,Silver,797.93,19,3,FALSE,43,Neutral
+CUST06314,Female,27,Chicago,Gold,1333.56,17,4.3,TRUE,26,Unsatisfied
+CUST06315,Female,32,Miami,Silver,764.04,7,4.2,TRUE,57,Unsatisfied
+CUST06316,Female,34,Houston,Gold,1112.73,20,4.2,FALSE,40,Unsatisfied
+CUST06317,Male,35,New York,Gold,1501.9,13,3.4,FALSE,40,Neutral
+CUST06318,Female,43,New York,Silver,1383.38,15,3.4,FALSE,61,Unsatisfied
+CUST06319,Male,32,Houston,Gold,588.69,12,3.8,TRUE,16,Neutral
+CUST06320,Female,32,Los Angeles,Gold,1018.13,14,3.2,FALSE,19,Satisfied
+CUST06321,Male,28,New York,Bronze,797.43,21,3.1,TRUE,28,Unsatisfied
+CUST06322,Female,37,Chicago,Bronze,892.61,17,3.2,TRUE,16,Unsatisfied
+CUST06323,Male,32,Los Angeles,Bronze,782.62,13,4.1,FALSE,36,Neutral
+CUST06324,Female,42,Los Angeles,Bronze,783.48,15,3.8,TRUE,29,Unsatisfied
+CUST06325,Male,26,Los Angeles,Gold,1012.65,13,3.6,TRUE,46,Unsatisfied
+CUST06326,Male,30,Houston,Silver,623.75,19,3.6,TRUE,46,Satisfied
+CUST06327,Male,41,Chicago,Silver,1006.93,12,3.4,FALSE,14,Unsatisfied
+CUST06328,Female,40,San Francisco,Bronze,720.26,7,3.8,FALSE,10,Unsatisfied
+CUST06329,Male,27,New York,Silver,731.37,15,3.4,FALSE,18,Satisfied
+CUST06330,Male,34,New York,Silver,1230.29,16,4.3,TRUE,50,Neutral
+CUST06331,Male,32,San Francisco,Gold,443.63,11,3.2,TRUE,17,Satisfied
+CUST06332,Female,29,Los Angeles,Gold,833.38,19,4.8,FALSE,63,Satisfied
+CUST06333,Female,43,Miami,Silver,862.88,8,3.2,FALSE,11,Unsatisfied
+CUST06334,Male,29,Chicago,Gold,948.93,21,4.8,TRUE,10,Unsatisfied
+CUST06335,Male,38,Los Angeles,Bronze,1152.93,20,4.6,TRUE,44,Neutral
+CUST06336,Male,26,Los Angeles,Bronze,820.89,18,4.3,TRUE,16,Neutral
+CUST06337,Male,28,Los Angeles,Silver,647.23,17,4.7,FALSE,17,Neutral
+CUST06338,Male,41,New York,Silver,1392.39,14,3.3,FALSE,34,Satisfied
+CUST06339,Female,29,Houston,Bronze,1499.07,19,3.3,FALSE,42,Satisfied
+CUST06340,Female,41,Houston,Silver,433,10,3.5,TRUE,56,Satisfied
+CUST06341,Female,26,Houston,Silver,1017,20,3.5,FALSE,38,Neutral
+CUST06342,Female,30,New York,Gold,789.85,9,3.6,TRUE,46,Neutral
+CUST06343,Female,36,Houston,Gold,718.06,19,4.1,FALSE,16,Unsatisfied
+CUST06344,Female,38,Miami,Bronze,783.2,7,3.1,TRUE,11,Satisfied
+CUST06345,Male,30,Chicago,Bronze,1119.51,11,3.7,TRUE,19,Unsatisfied
+CUST06346,Female,29,Los Angeles,Bronze,622.36,9,3.5,TRUE,33,Neutral
+CUST06347,Male,29,Houston,Bronze,1423.44,21,4.2,TRUE,60,Unsatisfied
+CUST06348,Female,29,New York,Bronze,927.86,10,4.9,TRUE,13,Satisfied
+CUST06349,Male,29,San Francisco,Gold,771.96,21,4,FALSE,20,Neutral
+CUST06350,Male,43,New York,Silver,1260,15,3.8,FALSE,63,Satisfied
+CUST06351,Male,43,Los Angeles,Bronze,428.93,17,3.7,FALSE,38,Neutral
+CUST06352,Male,41,Los Angeles,Bronze,889.85,20,4.5,FALSE,35,Satisfied
+CUST06353,Female,34,New York,Gold,804.94,13,3.1,FALSE,51,Unsatisfied
+CUST06354,Female,43,San Francisco,Gold,785.98,17,4.8,TRUE,13,Neutral
+CUST06355,Male,27,San Francisco,Gold,784.71,11,3.8,FALSE,28,Satisfied
+CUST06356,Male,29,Los Angeles,Gold,445.49,14,3.6,FALSE,60,Neutral
+CUST06357,Male,37,New York,Silver,579.54,12,4.9,TRUE,29,Neutral
+CUST06358,Male,32,Chicago,Silver,568.19,16,4.8,FALSE,11,Satisfied
+CUST06359,Female,40,Chicago,Gold,1507.47,8,4.2,FALSE,49,Unsatisfied
+CUST06360,Female,32,Los Angeles,Gold,435.39,13,3,TRUE,58,Neutral
+CUST06361,Male,42,San Francisco,Bronze,596.13,7,4.4,TRUE,52,Satisfied
+CUST06362,Male,41,Chicago,Silver,1491.45,9,3.6,TRUE,63,Neutral
+CUST06363,Male,34,New York,Bronze,1107.73,18,3.7,FALSE,12,Unsatisfied
+CUST06364,Male,39,Miami,Gold,910.73,7,3.3,FALSE,32,Unsatisfied
+CUST06365,Male,42,Miami,Bronze,498.17,20,4,TRUE,15,Satisfied
+CUST06366,Male,30,San Francisco,Gold,1153.66,21,4.4,FALSE,32,Unsatisfied
+CUST06367,Female,27,Houston,Silver,563.66,7,3.5,FALSE,60,Neutral
+CUST06368,Male,41,Miami,Bronze,1155.35,21,4.8,FALSE,19,Unsatisfied
+CUST06369,Male,39,New York,Bronze,1497,11,3.4,TRUE,10,Unsatisfied
+CUST06370,Male,39,Houston,Bronze,1000.92,12,3.1,FALSE,63,Unsatisfied
+CUST06371,Male,26,Los Angeles,Silver,648.28,18,4.2,TRUE,52,Neutral
+CUST06372,Male,28,Los Angeles,Silver,1104.43,9,4.6,FALSE,49,Unsatisfied
+CUST06373,Male,32,New York,Bronze,979.79,20,4.8,FALSE,14,Neutral
+CUST06374,Male,40,Los Angeles,Bronze,1002.21,9,4.5,TRUE,15,Satisfied
+CUST06375,Female,27,New York,Bronze,941.16,9,3.4,TRUE,46,Neutral
+CUST06376,Male,34,New York,Gold,1158.18,7,4.9,TRUE,26,Neutral
+CUST06377,Female,30,Miami,Gold,1045.26,11,4.7,TRUE,53,Satisfied
+CUST06378,Male,43,Houston,Gold,1505.67,7,3.3,FALSE,17,Unsatisfied
+CUST06379,Female,41,Miami,Silver,1326.93,16,4.1,FALSE,61,Unsatisfied
+CUST06380,Female,29,San Francisco,Bronze,704.43,16,4.1,FALSE,36,Satisfied
+CUST06381,Female,37,Miami,Gold,1215.88,9,3.8,FALSE,27,Unsatisfied
+CUST06382,Female,32,Los Angeles,Bronze,648.52,19,4.9,TRUE,12,Unsatisfied
+CUST06383,Male,39,Houston,Silver,1278.66,12,3.1,TRUE,12,Satisfied
+CUST06384,Female,37,Miami,Gold,574.49,17,4.2,FALSE,21,Unsatisfied
+CUST06385,Male,28,New York,Bronze,936.11,12,3.4,FALSE,36,Satisfied
+CUST06386,Male,30,Miami,Silver,1287.82,9,4,TRUE,19,Unsatisfied
+CUST06387,Male,42,Los Angeles,Silver,721.53,15,4.5,FALSE,61,Unsatisfied
+CUST06388,Male,35,San Francisco,Gold,1339.42,14,3.5,FALSE,10,Unsatisfied
+CUST06389,Female,35,Houston,Silver,1125.36,17,3.7,TRUE,14,Unsatisfied
+CUST06390,Male,36,Chicago,Silver,851.77,9,4.8,TRUE,20,Satisfied
+CUST06391,Female,42,Houston,Gold,880.5,11,4.4,TRUE,63,Neutral
+CUST06392,Female,30,New York,Bronze,1438,11,4.1,TRUE,48,Neutral
+CUST06393,Male,38,Los Angeles,Silver,652.4,21,3.4,FALSE,45,Satisfied
+CUST06394,Male,35,Los Angeles,Bronze,1179.95,20,3.8,FALSE,32,Satisfied
+CUST06395,Female,34,Chicago,Bronze,1195.4,11,4.5,FALSE,60,Unsatisfied
+CUST06396,Female,42,San Francisco,Bronze,1434.07,9,4.6,FALSE,63,Unsatisfied
+CUST06397,Female,26,New York,Gold,1201.91,11,3.5,FALSE,17,Neutral
+CUST06398,Male,29,San Francisco,Silver,1059.15,11,4.3,FALSE,34,Neutral
+CUST06399,Female,29,Chicago,Gold,1411.97,10,3.2,TRUE,12,Satisfied
+CUST06400,Male,43,New York,Bronze,1330.56,10,3,TRUE,49,Satisfied
+CUST06401,Female,34,Miami,Silver,1205.92,8,4,FALSE,52,Unsatisfied
+CUST06402,Female,43,San Francisco,Bronze,446.94,15,3.4,TRUE,12,Unsatisfied
+CUST06403,Male,39,Miami,Bronze,825.15,21,3.1,TRUE,57,Unsatisfied
+CUST06404,Female,40,New York,Gold,1111.76,13,4.4,TRUE,60,Neutral
+CUST06405,Male,31,Chicago,Gold,990.13,7,3.9,TRUE,42,Neutral
+CUST06406,Female,35,Miami,Silver,765.02,11,4.5,TRUE,30,Satisfied
+CUST06407,Male,40,Miami,Silver,571.01,8,4.3,TRUE,21,Neutral
+CUST06408,Male,29,Los Angeles,Bronze,1024.24,16,4.4,TRUE,23,Unsatisfied
+CUST06409,Male,43,New York,Bronze,727.97,12,3.6,TRUE,48,Satisfied
+CUST06410,Female,43,Houston,Bronze,669.27,13,3.5,TRUE,46,Neutral
+CUST06411,Male,42,Chicago,Gold,853.36,18,4.1,TRUE,49,Unsatisfied
+CUST06412,Male,37,Los Angeles,Silver,1282.15,8,3.4,TRUE,62,Satisfied
+CUST06413,Female,32,San Francisco,Gold,951.98,17,4.5,TRUE,51,Neutral
+CUST06414,Male,41,Chicago,Gold,650.95,12,4,FALSE,63,Satisfied
+CUST06415,Male,36,Los Angeles,Bronze,540.48,21,3.4,FALSE,52,Satisfied
+CUST06416,Female,39,San Francisco,Bronze,964.33,19,4.2,FALSE,61,Neutral
+CUST06417,Female,28,Chicago,Bronze,1291.99,9,4.8,TRUE,10,Unsatisfied
+CUST06418,Male,43,Los Angeles,Gold,1134.97,15,3.2,TRUE,10,Neutral
+CUST06419,Female,35,Chicago,Bronze,668.32,21,3.2,FALSE,51,Unsatisfied
+CUST06420,Female,31,Miami,Gold,895.24,10,4.6,FALSE,16,Satisfied
+CUST06421,Male,38,Los Angeles,Gold,1359.51,9,3.2,FALSE,46,Unsatisfied
+CUST06422,Female,35,Miami,Gold,607.87,19,3.1,FALSE,26,Unsatisfied
+CUST06423,Female,43,Los Angeles,Silver,1001.04,17,3.7,TRUE,62,Satisfied
+CUST06424,Male,41,Miami,Gold,805.97,9,3.9,FALSE,37,Neutral
+CUST06425,Female,31,New York,Bronze,548.55,8,4.1,TRUE,19,Satisfied
+CUST06426,Male,38,Miami,Bronze,466.16,18,4,FALSE,14,Unsatisfied
+CUST06427,Male,29,New York,Silver,1027.43,15,4.7,TRUE,17,Neutral
+CUST06428,Female,39,Houston,Bronze,433.82,14,4.5,FALSE,30,Neutral
+CUST06429,Male,26,Chicago,Bronze,525.55,11,4.9,TRUE,54,Satisfied
+CUST06430,Female,30,San Francisco,Bronze,796.35,20,3.9,FALSE,59,Satisfied
+CUST06431,Male,33,San Francisco,Silver,459.08,20,3.2,FALSE,33,Unsatisfied
+CUST06432,Male,37,San Francisco,Gold,855.01,19,4.8,FALSE,39,Neutral
+CUST06433,Female,27,New York,Silver,555.41,15,3,FALSE,29,Neutral
+CUST06434,Female,37,San Francisco,Silver,798.91,19,4.5,FALSE,46,Satisfied
+CUST06435,Male,30,San Francisco,Bronze,1288.43,8,3.1,FALSE,60,Satisfied
+CUST06436,Male,30,Miami,Bronze,1105.63,12,4.4,FALSE,27,Unsatisfied
+CUST06437,Male,38,Houston,Silver,904.88,13,4.8,TRUE,18,Unsatisfied
+CUST06438,Female,34,San Francisco,Gold,512.67,12,3.7,FALSE,54,Neutral
+CUST06439,Female,35,New York,Silver,1097.62,21,3.5,FALSE,45,Satisfied
+CUST06440,Female,26,Miami,Gold,592.4,9,3.4,TRUE,20,Unsatisfied
+CUST06441,Male,28,New York,Bronze,495.76,16,3.9,TRUE,27,Neutral
+CUST06442,Female,43,Los Angeles,Silver,1147.37,20,3.3,TRUE,10,Unsatisfied
+CUST06443,Female,37,San Francisco,Gold,1422.55,16,4.3,TRUE,23,Neutral
+CUST06444,Female,28,New York,Silver,921.74,16,3.7,FALSE,46,Unsatisfied
+CUST06445,Male,34,New York,Silver,456.28,15,3.6,FALSE,16,Satisfied
+CUST06446,Female,27,Miami,Bronze,1387.31,20,3.9,TRUE,54,Neutral
+CUST06447,Male,28,Los Angeles,Gold,485.09,21,4,TRUE,43,Satisfied
+CUST06448,Female,39,Los Angeles,Gold,1373.13,18,3.3,FALSE,46,Satisfied
+CUST06449,Female,29,San Francisco,Gold,845.45,14,4.3,FALSE,51,Neutral
+CUST06450,Female,38,Houston,Gold,816.13,21,4.7,FALSE,38,Unsatisfied
+CUST06451,Female,32,Chicago,Gold,1012.93,14,3.5,TRUE,17,Unsatisfied
+CUST06452,Male,37,Chicago,Bronze,1472.49,14,3.3,TRUE,38,Neutral
+CUST06453,Male,28,Miami,Silver,1407.77,15,4.4,TRUE,57,Neutral
+CUST06454,Male,34,San Francisco,Bronze,932.54,7,3.3,FALSE,27,Satisfied
+CUST06455,Female,27,Miami,Silver,1182.68,14,3.1,TRUE,37,Neutral
+CUST06456,Male,34,Houston,Gold,1054.67,8,4.2,TRUE,10,Neutral
+CUST06457,Male,37,San Francisco,Bronze,1180.06,10,3.5,FALSE,36,Neutral
+CUST06458,Male,37,Los Angeles,Silver,1330.77,7,3.3,TRUE,16,Satisfied
+CUST06459,Male,40,Chicago,Silver,449.06,18,4.9,FALSE,33,Satisfied
+CUST06460,Female,27,New York,Silver,772.17,12,3.6,FALSE,18,Satisfied
+CUST06461,Female,43,Chicago,Gold,1474.98,16,4.7,FALSE,30,Satisfied
+CUST06462,Male,38,San Francisco,Bronze,1463.9,7,3.3,TRUE,43,Neutral
+CUST06463,Male,39,Houston,Silver,423.25,18,4.6,FALSE,50,Satisfied
+CUST06464,Female,30,Chicago,Gold,634.26,11,4,FALSE,32,Neutral
+CUST06465,Male,35,New York,Bronze,1513.19,21,3.1,FALSE,34,Satisfied
+CUST06466,Male,37,Los Angeles,Silver,957.49,15,4.4,FALSE,39,Neutral
+CUST06467,Male,35,Los Angeles,Gold,1046.28,7,4.7,FALSE,31,Unsatisfied
+CUST06468,Female,36,San Francisco,Silver,595.41,15,3.3,TRUE,10,Satisfied
+CUST06469,Female,27,Chicago,Gold,1402.89,10,4.4,TRUE,47,Neutral
+CUST06470,Female,30,San Francisco,Bronze,667.34,9,3.8,TRUE,41,Neutral
+CUST06471,Male,32,Chicago,Silver,621.18,14,4.4,FALSE,32,Satisfied
+CUST06472,Male,31,Miami,Gold,663.86,12,4.4,FALSE,20,Satisfied
+CUST06473,Male,28,San Francisco,Gold,1430.94,13,3.1,TRUE,45,Neutral
+CUST06474,Male,38,Chicago,Gold,1190.47,15,3.3,FALSE,17,Unsatisfied
+CUST06475,Female,28,Miami,Bronze,1263.4,11,3.9,TRUE,52,Satisfied
+CUST06476,Female,31,San Francisco,Gold,829.05,19,4.8,FALSE,51,Unsatisfied
+CUST06477,Female,36,Los Angeles,Silver,1419.35,8,3.6,FALSE,52,Neutral
+CUST06478,Female,42,Houston,Bronze,1286.49,9,4.2,TRUE,11,Neutral
+CUST06479,Female,35,Miami,Silver,1243.44,9,3,TRUE,52,Unsatisfied
+CUST06480,Male,37,San Francisco,Gold,1487.86,10,4.4,TRUE,31,Satisfied
+CUST06481,Female,42,New York,Gold,817.02,16,4.1,FALSE,32,Neutral
+CUST06482,Male,29,Houston,Silver,1088.55,13,4.4,FALSE,41,Satisfied
+CUST06483,Male,27,Los Angeles,Silver,1420.19,18,4.7,FALSE,38,Satisfied
+CUST06484,Male,36,Houston,Bronze,1288.13,16,3.3,FALSE,46,Unsatisfied
+CUST06485,Female,32,Houston,Gold,1035.76,12,3.5,TRUE,51,Neutral
+CUST06486,Female,27,Miami,Bronze,495.34,9,4.9,FALSE,10,Satisfied
+CUST06487,Female,43,Chicago,Gold,1134.87,21,3.3,FALSE,48,Satisfied
+CUST06488,Female,29,New York,Silver,994.91,20,4.4,TRUE,30,Satisfied
+CUST06489,Male,33,Chicago,Bronze,615.11,13,4.4,TRUE,19,Neutral
+CUST06490,Female,39,Houston,Gold,1389.48,10,4.3,TRUE,20,Unsatisfied
+CUST06491,Male,37,New York,Silver,791.57,16,3.4,FALSE,27,Unsatisfied
+CUST06492,Male,43,San Francisco,Bronze,840.63,17,3.4,FALSE,28,Neutral
+CUST06493,Male,36,San Francisco,Bronze,1156.7,17,4.3,FALSE,63,Unsatisfied
+CUST06494,Female,33,Chicago,Bronze,953.02,14,3.4,TRUE,17,Unsatisfied
+CUST06495,Male,27,Houston,Silver,509.84,21,4.3,TRUE,51,Unsatisfied
+CUST06496,Female,40,Chicago,Bronze,840.59,13,3.9,FALSE,26,Unsatisfied
+CUST06497,Female,34,Chicago,Gold,515.59,13,3.7,FALSE,49,Unsatisfied
+CUST06498,Male,33,Miami,Silver,622.4,15,3.6,FALSE,55,Satisfied
+CUST06499,Male,30,Houston,Bronze,418.76,14,4.8,FALSE,62,Neutral
+CUST06500,Female,36,Los Angeles,Silver,611.93,18,4,FALSE,26,Satisfied
+CUST06501,Female,40,Chicago,Gold,777.37,7,4.1,TRUE,48,Satisfied
+CUST06502,Male,33,San Francisco,Bronze,1007.85,13,4.8,FALSE,44,Neutral
+CUST06503,Female,33,Houston,Silver,1430.55,21,4.2,TRUE,35,Satisfied
+CUST06504,Female,43,Houston,Silver,1010.18,9,4.8,FALSE,21,Unsatisfied
+CUST06505,Female,35,Houston,Gold,1193.53,18,3.2,FALSE,55,Satisfied
+CUST06506,Female,32,San Francisco,Gold,807.57,10,4.6,TRUE,16,Neutral
+CUST06507,Male,34,Chicago,Silver,1244.58,12,3.6,FALSE,56,Satisfied
+CUST06508,Female,26,Houston,Bronze,1099.09,11,4.5,FALSE,51,Unsatisfied
+CUST06509,Male,30,Houston,Bronze,920.85,14,4.6,TRUE,31,Neutral
+CUST06510,Female,26,Chicago,Silver,625.75,8,3.5,FALSE,63,Satisfied
+CUST06511,Female,40,San Francisco,Gold,747.52,11,3.8,TRUE,21,Unsatisfied
+CUST06512,Female,41,Miami,Bronze,1099.62,11,4.4,TRUE,15,Neutral
+CUST06513,Female,32,Houston,Bronze,883.42,21,3.2,FALSE,58,Neutral
+CUST06514,Female,37,New York,Gold,1397.4,9,4.4,FALSE,48,Unsatisfied
+CUST06515,Male,33,San Francisco,Gold,671.31,20,3.2,TRUE,10,Neutral
+CUST06516,Female,30,New York,Gold,491.86,16,4.7,TRUE,11,Neutral
+CUST06517,Female,35,Chicago,Silver,1064.56,21,3.5,FALSE,50,Satisfied
+CUST06518,Female,30,Los Angeles,Silver,1393.7,21,4.1,TRUE,47,Unsatisfied
+CUST06519,Male,42,Chicago,Silver,815.41,19,3.2,TRUE,31,Satisfied
+CUST06520,Female,30,Chicago,Gold,1129.31,11,3.5,TRUE,15,Satisfied
+CUST06521,Male,40,Chicago,Silver,667.51,10,3.8,TRUE,12,Satisfied
+CUST06522,Female,38,Houston,Gold,1030.31,17,3.9,FALSE,61,Unsatisfied
+CUST06523,Male,26,San Francisco,Silver,1283.59,11,3,FALSE,63,Neutral
+CUST06524,Male,36,San Francisco,Silver,1372.6,16,4.7,FALSE,16,Unsatisfied
+CUST06525,Male,26,Los Angeles,Bronze,527.41,15,3,TRUE,40,Neutral
+CUST06526,Male,36,New York,Gold,806.13,13,4.5,FALSE,27,Unsatisfied
+CUST06527,Female,43,New York,Bronze,1120.36,7,3.9,TRUE,62,Neutral
+CUST06528,Male,43,New York,Gold,449.32,9,4,TRUE,20,Satisfied
+CUST06529,Female,41,Chicago,Silver,1176.9,15,3.4,FALSE,18,Satisfied
+CUST06530,Male,38,Los Angeles,Silver,996.55,10,4.2,TRUE,22,Neutral
+CUST06531,Male,32,Chicago,Silver,730.91,10,4,TRUE,35,Satisfied
+CUST06532,Male,26,Los Angeles,Gold,1314.5,16,3.3,FALSE,52,Unsatisfied
+CUST06533,Male,41,Miami,Gold,732.55,12,3.5,FALSE,29,Unsatisfied
+CUST06534,Male,26,San Francisco,Silver,1510.58,9,3.1,TRUE,28,Unsatisfied
+CUST06535,Female,42,Houston,Bronze,1316.4,9,3.1,FALSE,12,Neutral
+CUST06536,Male,31,Houston,Silver,1196.16,21,3,FALSE,27,Neutral
+CUST06537,Female,27,Houston,Silver,478.85,15,3.4,TRUE,37,Unsatisfied
+CUST06538,Male,42,Chicago,Silver,1413.95,19,4.3,FALSE,15,Neutral
+CUST06539,Male,31,Miami,Silver,1287.21,11,3.6,TRUE,61,Unsatisfied
+CUST06540,Male,39,New York,Bronze,664.86,20,3.7,TRUE,41,Satisfied
+CUST06541,Male,43,Houston,Bronze,845.92,13,3.3,FALSE,16,Satisfied
+CUST06542,Female,31,Miami,Bronze,708.79,11,4.1,TRUE,19,Satisfied
+CUST06543,Male,35,Houston,Gold,1502.81,12,3.7,TRUE,41,Unsatisfied
+CUST06544,Female,43,San Francisco,Silver,1358.36,14,4.3,FALSE,33,Neutral
+CUST06545,Female,34,Houston,Gold,1442.7,21,4.4,TRUE,41,Unsatisfied
+CUST06546,Female,33,San Francisco,Silver,1285.79,14,4.1,TRUE,44,Unsatisfied
+CUST06547,Female,35,Houston,Bronze,917.03,8,3.5,FALSE,34,Unsatisfied
+CUST06548,Female,42,Houston,Silver,638.69,17,4,FALSE,44,Satisfied
+CUST06549,Female,31,San Francisco,Bronze,641.62,15,3.5,FALSE,19,Satisfied
+CUST06550,Male,39,Houston,Silver,579.06,16,4.7,FALSE,38,Satisfied
+CUST06551,Female,31,Miami,Silver,1017.2,18,4.5,TRUE,41,Unsatisfied
+CUST06552,Female,32,New York,Bronze,1431.32,18,3.9,TRUE,18,Neutral
+CUST06553,Female,37,Chicago,Silver,1511,18,4.8,TRUE,37,Neutral
+CUST06554,Female,28,Houston,Bronze,729.5,20,4,TRUE,33,Neutral
+CUST06555,Female,39,New York,Bronze,1184.33,12,3.6,FALSE,40,Neutral
+CUST06556,Female,41,Los Angeles,Silver,1073.16,13,3.2,TRUE,12,Neutral
+CUST06557,Male,32,Los Angeles,Bronze,953.18,9,4,TRUE,63,Neutral
+CUST06558,Male,33,Chicago,Gold,1149.34,10,4.6,FALSE,47,Unsatisfied
+CUST06559,Female,43,Houston,Gold,822.75,12,4.6,TRUE,42,Satisfied
+CUST06560,Female,38,Houston,Silver,1458.52,13,4.1,TRUE,30,Neutral
+CUST06561,Male,34,San Francisco,Bronze,1193.35,12,3.7,TRUE,21,Satisfied
+CUST06562,Female,35,Chicago,Gold,1247.44,11,4.2,TRUE,62,Unsatisfied
+CUST06563,Male,34,Miami,Gold,679.72,20,4.4,FALSE,59,Neutral
+CUST06564,Male,40,Houston,Bronze,597.81,18,3.8,TRUE,44,Satisfied
+CUST06565,Male,27,San Francisco,Gold,848.24,8,3.9,TRUE,14,Unsatisfied
+CUST06566,Female,38,Chicago,Gold,1261.27,18,4.3,FALSE,62,Unsatisfied
+CUST06567,Male,27,Chicago,Silver,1452.21,21,4.7,TRUE,25,Neutral
+CUST06568,Male,27,Miami,Silver,884.84,21,4.5,FALSE,34,Satisfied
+CUST06569,Female,28,Miami,Bronze,1269.57,13,3,FALSE,32,Neutral
+CUST06570,Female,31,New York,Bronze,932.62,11,3.2,TRUE,17,Neutral
+CUST06571,Male,28,Los Angeles,Gold,738.3,18,4.6,FALSE,10,Neutral
+CUST06572,Female,35,Chicago,Silver,1230.87,15,4.6,TRUE,28,Neutral
+CUST06573,Female,31,New York,Bronze,1296.25,19,3.7,TRUE,35,Unsatisfied
+CUST06574,Male,41,San Francisco,Gold,635.81,17,4.1,TRUE,14,Unsatisfied
+CUST06575,Female,42,San Francisco,Silver,749.32,10,4.7,FALSE,58,Unsatisfied
+CUST06576,Male,28,Los Angeles,Bronze,959.66,20,4.7,TRUE,35,Satisfied
+CUST06577,Female,43,San Francisco,Silver,617.71,16,4.5,FALSE,63,Neutral
+CUST06578,Male,32,Los Angeles,Gold,1441.16,18,3.4,TRUE,62,Unsatisfied
+CUST06579,Female,34,San Francisco,Gold,1066.77,8,4.4,FALSE,32,Unsatisfied
+CUST06580,Male,37,San Francisco,Gold,545.25,13,3.2,TRUE,23,Unsatisfied
+CUST06581,Female,30,Chicago,Silver,614.94,13,4.7,FALSE,63,Unsatisfied
+CUST06582,Male,28,Miami,Bronze,1469.47,7,3.3,FALSE,56,Unsatisfied
+CUST06583,Female,36,Chicago,Bronze,1229.65,17,4.3,TRUE,41,Satisfied
+CUST06584,Female,29,New York,Gold,1225.48,20,4.2,FALSE,50,Satisfied
+CUST06585,Male,30,Miami,Gold,491.22,19,4.5,FALSE,18,Satisfied
+CUST06586,Female,26,Chicago,Gold,1403.96,11,4,FALSE,29,Neutral
+CUST06587,Male,43,Miami,Gold,903.04,9,3.1,FALSE,14,Satisfied
+CUST06588,Female,37,Miami,Silver,1142.62,15,4.3,TRUE,38,Satisfied
+CUST06589,Female,38,Miami,Gold,1475.38,15,3.7,FALSE,31,Neutral
+CUST06590,Male,34,San Francisco,Gold,521.74,13,3.6,FALSE,44,Satisfied
+CUST06591,Female,27,Miami,Bronze,945.79,18,4.9,FALSE,54,Satisfied
+CUST06592,Male,30,San Francisco,Silver,465.84,15,4.1,FALSE,57,Satisfied
+CUST06593,Female,38,Houston,Gold,964.95,18,4.4,TRUE,11,Unsatisfied
+CUST06594,Male,41,Miami,Silver,690.63,8,4,TRUE,34,Unsatisfied
+CUST06595,Female,41,San Francisco,Gold,1421.44,17,4.5,FALSE,42,Neutral
+CUST06596,Female,28,Miami,Silver,852.85,16,4.4,FALSE,38,Neutral
+CUST06597,Male,29,New York,Gold,1113.95,14,4.2,FALSE,26,Neutral
+CUST06598,Female,36,Chicago,Gold,1365.12,16,4.9,TRUE,25,Neutral
+CUST06599,Female,39,Houston,Silver,1502.01,16,3.9,FALSE,53,Neutral
+CUST06600,Male,28,Miami,Gold,969.69,16,4.3,TRUE,59,Unsatisfied
+CUST06601,Female,41,New York,Gold,916.37,19,4.5,FALSE,50,Unsatisfied
+CUST06602,Male,40,Chicago,Silver,494.82,7,3.7,FALSE,29,Satisfied
+CUST06603,Female,35,Los Angeles,Bronze,424.93,9,3.9,FALSE,62,Satisfied
+CUST06604,Female,34,Houston,Bronze,1086.14,14,4.8,FALSE,32,Unsatisfied
+CUST06605,Male,36,Houston,Gold,483.42,17,3.1,TRUE,12,Unsatisfied
+CUST06606,Male,41,Miami,Silver,832.75,14,3.6,TRUE,57,Satisfied
+CUST06607,Female,35,Los Angeles,Bronze,414.8,20,3.9,FALSE,56,Satisfied
+CUST06608,Male,42,Chicago,Silver,1093.27,16,3,FALSE,33,Neutral
+CUST06609,Female,27,Chicago,Bronze,882.71,14,4.7,TRUE,59,Satisfied
+CUST06610,Female,27,Miami,Gold,551.7,17,3.5,TRUE,32,Unsatisfied
+CUST06611,Male,31,New York,Silver,739.56,21,3.5,FALSE,54,Neutral
+CUST06612,Male,33,Miami,Gold,1042.72,18,4.6,FALSE,60,Neutral
+CUST06613,Male,28,New York,Gold,1139.29,17,3.5,FALSE,35,Neutral
+CUST06614,Male,39,Miami,Gold,923.67,13,4.2,FALSE,39,Neutral
+CUST06615,Female,41,New York,Silver,1302.63,8,4.6,TRUE,55,Unsatisfied
+CUST06616,Female,26,San Francisco,Bronze,535.53,9,4.5,TRUE,59,Unsatisfied
+CUST06617,Male,28,New York,Gold,504.59,15,4.5,TRUE,43,Satisfied
+CUST06618,Female,43,New York,Silver,459.88,8,3.2,TRUE,60,Satisfied
+CUST06619,Male,34,Chicago,Bronze,1005.19,19,3.2,TRUE,28,Unsatisfied
+CUST06620,Female,31,Los Angeles,Gold,1194.22,13,3.6,TRUE,24,Unsatisfied
+CUST06621,Male,26,Miami,Bronze,555.59,7,3.1,FALSE,39,Satisfied
+CUST06622,Female,35,Chicago,Bronze,1119.58,9,4,FALSE,15,Unsatisfied
+CUST06623,Female,31,Los Angeles,Silver,939.88,19,3.8,FALSE,26,Unsatisfied
+CUST06624,Male,37,Chicago,Silver,1506.06,20,4.1,FALSE,16,Neutral
+CUST06625,Female,29,Houston,Silver,1206.69,7,3.6,TRUE,35,Unsatisfied
+CUST06626,Male,38,Chicago,Bronze,1140.14,12,3.9,FALSE,22,Neutral
+CUST06627,Male,42,Miami,Bronze,1043.6,10,3.6,FALSE,26,Unsatisfied
+CUST06628,Female,33,Houston,Silver,1517.18,7,3.4,TRUE,9,Satisfied
+CUST06629,Female,28,San Francisco,Bronze,1498.42,11,4.2,TRUE,39,Unsatisfied
+CUST06630,Female,37,Chicago,Bronze,1007.73,20,4.3,TRUE,28,Unsatisfied
+CUST06631,Male,32,Miami,Bronze,915.73,10,4.6,TRUE,14,Satisfied
+CUST06632,Female,37,New York,Silver,923.42,20,4.7,TRUE,53,Satisfied
+CUST06633,Female,27,Los Angeles,Gold,885.96,17,4.3,TRUE,9,Satisfied
+CUST06634,Male,39,Miami,Gold,1000.28,16,4.3,TRUE,27,Unsatisfied
+CUST06635,Female,30,San Francisco,Silver,714.29,20,3.1,TRUE,47,Satisfied
+CUST06636,Female,34,Miami,Bronze,1438.89,17,3.2,FALSE,63,Unsatisfied
+CUST06637,Female,36,Miami,Silver,954.61,16,4.5,FALSE,35,Satisfied
+CUST06638,Female,30,New York,Gold,1344.84,8,3.4,FALSE,24,Unsatisfied
+CUST06639,Female,28,Los Angeles,Silver,938.05,19,3.7,FALSE,22,Satisfied
+CUST06640,Female,42,Houston,Gold,1207.6,13,3.3,FALSE,42,Satisfied
+CUST06641,Male,27,Los Angeles,Gold,784.5,18,3.4,FALSE,15,Neutral
+CUST06642,Female,26,San Francisco,Silver,1103.9,21,4.5,TRUE,28,Unsatisfied
+CUST06643,Female,32,Houston,Silver,963.64,14,3.5,TRUE,39,Satisfied
+CUST06644,Female,39,Houston,Gold,818.04,10,3.9,FALSE,30,Unsatisfied
+CUST06645,Male,30,Los Angeles,Bronze,1388.71,15,3.3,FALSE,28,Satisfied
+CUST06646,Male,36,New York,Bronze,535.83,9,4.3,FALSE,23,Unsatisfied
+CUST06647,Female,27,San Francisco,Gold,950.94,19,4.4,FALSE,33,Unsatisfied
+CUST06648,Male,33,New York,Bronze,626.41,12,3.7,TRUE,54,Unsatisfied
+CUST06649,Male,34,New York,Gold,1365.97,17,4.5,TRUE,9,Neutral
+CUST06650,Male,28,Houston,Gold,691.97,20,3.5,FALSE,25,Unsatisfied
+CUST06651,Female,27,Miami,Gold,1113.46,21,4.3,FALSE,24,Satisfied
+CUST06652,Male,32,Miami,Silver,594.46,20,4.4,FALSE,45,Neutral
+CUST06653,Female,30,Miami,Silver,859.97,13,4.8,FALSE,29,Unsatisfied
+CUST06654,Male,30,Houston,Silver,1408.46,13,3.4,FALSE,35,Satisfied
+CUST06655,Male,38,Chicago,Gold,595.02,12,3.2,FALSE,63,Unsatisfied
+CUST06656,Male,31,New York,Silver,1146.48,15,3.5,TRUE,43,Neutral
+CUST06657,Female,43,Los Angeles,Bronze,637.66,21,3.2,FALSE,32,Satisfied
+CUST06658,Female,27,San Francisco,Bronze,871.99,7,3.3,FALSE,60,Satisfied
+CUST06659,Male,31,Chicago,Silver,1010.51,19,3.6,TRUE,59,Satisfied
+CUST06660,Male,34,Miami,Silver,1051.21,15,3.8,TRUE,10,Neutral
+CUST06661,Female,28,Houston,Gold,1079.17,19,4.7,TRUE,54,Satisfied
+CUST06662,Male,26,Chicago,Silver,1120.9,15,3.4,TRUE,63,Unsatisfied
+CUST06663,Female,26,Houston,Silver,712.27,10,4.8,TRUE,61,Unsatisfied
+CUST06664,Female,30,Chicago,Silver,856.04,19,4.5,TRUE,33,Satisfied
+CUST06665,Male,38,New York,Gold,452.2,18,4.7,FALSE,27,Neutral
+CUST06666,Male,37,New York,Bronze,1263.58,21,4.8,FALSE,53,Satisfied
+CUST06667,Female,41,Houston,Gold,1339.39,18,4.4,TRUE,21,Satisfied
+CUST06668,Male,28,Los Angeles,Silver,631.81,11,4.5,FALSE,37,Satisfied
+CUST06669,Male,37,San Francisco,Silver,634.26,9,3.8,FALSE,40,Unsatisfied
+CUST06670,Male,30,San Francisco,Bronze,457.43,13,4,TRUE,14,Unsatisfied
+CUST06671,Female,27,Miami,Silver,1487.25,21,4.8,TRUE,17,Neutral
+CUST06672,Female,32,Los Angeles,Gold,1306.21,8,3.7,FALSE,60,Neutral
+CUST06673,Female,38,San Francisco,Gold,810.93,14,3.1,FALSE,9,Neutral
+CUST06674,Female,40,Chicago,Gold,945.38,15,4.4,TRUE,32,Unsatisfied
+CUST06675,Female,28,Chicago,Gold,734.68,12,4.1,TRUE,18,Unsatisfied
+CUST06676,Female,30,San Francisco,Silver,1073.32,15,4.5,FALSE,43,Unsatisfied
+CUST06677,Female,33,Chicago,Gold,1206.51,12,3.1,FALSE,14,Unsatisfied
+CUST06678,Female,26,Houston,Silver,907.07,9,4.2,FALSE,56,Neutral
+CUST06679,Female,33,Chicago,Gold,1379.88,16,3.5,TRUE,28,Unsatisfied
+CUST06680,Female,43,Houston,Bronze,984.34,9,4.7,FALSE,46,Neutral
+CUST06681,Male,41,Miami,Bronze,570.82,8,3.2,TRUE,20,Unsatisfied
+CUST06682,Female,43,Chicago,Gold,1101.11,11,4.6,FALSE,11,Satisfied
+CUST06683,Female,37,Houston,Bronze,923.55,19,3.2,FALSE,63,Neutral
+CUST06684,Male,38,San Francisco,Bronze,1448.74,20,3,FALSE,26,Neutral
+CUST06685,Female,38,New York,Bronze,845.53,10,3.4,FALSE,29,Unsatisfied
+CUST06686,Female,35,Chicago,Bronze,857.7,18,3.6,FALSE,43,Neutral
+CUST06687,Male,32,San Francisco,Silver,1132.7,12,4.2,FALSE,45,Satisfied
+CUST06688,Female,39,Chicago,Gold,995.39,11,3.3,TRUE,27,Neutral
+CUST06689,Male,41,Los Angeles,Bronze,826.18,12,3.8,FALSE,33,Neutral
+CUST06690,Female,40,Houston,Silver,1508.76,10,3.4,FALSE,26,Satisfied
+CUST06691,Female,37,Miami,Bronze,746.01,20,4.6,TRUE,48,Unsatisfied
+CUST06692,Male,34,New York,Silver,718.66,19,3.1,TRUE,38,Unsatisfied
+CUST06693,Female,33,Houston,Gold,1369.71,9,3.7,TRUE,50,Satisfied
+CUST06694,Male,43,Chicago,Silver,414.54,7,4.2,FALSE,59,Neutral
+CUST06695,Female,43,San Francisco,Gold,634.05,11,4.7,FALSE,50,Unsatisfied
+CUST06696,Male,38,New York,Silver,1065.78,12,4.6,FALSE,61,Unsatisfied
+CUST06697,Male,43,Chicago,Silver,591.01,11,4.7,FALSE,42,Unsatisfied
+CUST06698,Female,40,Los Angeles,Bronze,1504.35,11,3.1,FALSE,18,Satisfied
+CUST06699,Female,29,San Francisco,Bronze,925.73,18,4.6,TRUE,30,Satisfied
+CUST06700,Female,42,Miami,Silver,1073.46,12,4.5,FALSE,58,Neutral
+CUST06701,Male,30,Chicago,Silver,588.7,10,4.7,TRUE,12,Satisfied
+CUST06702,Male,41,San Francisco,Silver,731.81,20,3.6,FALSE,11,Satisfied
+CUST06703,Female,34,Chicago,Gold,1092.6,18,4.7,FALSE,57,Satisfied
+CUST06704,Male,35,Miami,Silver,1020.42,10,3.8,TRUE,57,Unsatisfied
+CUST06705,Male,43,Los Angeles,Gold,1280.89,17,4.2,FALSE,36,Satisfied
+CUST06706,Male,42,Houston,Gold,709.46,19,3.8,TRUE,30,Satisfied
+CUST06707,Male,43,Miami,Gold,1135.77,14,3.8,FALSE,20,Unsatisfied
+CUST06708,Male,32,Miami,Gold,733.58,17,4,TRUE,57,Satisfied
+CUST06709,Female,29,Miami,Gold,1061.68,14,3.7,FALSE,21,Satisfied
+CUST06710,Female,30,Houston,Gold,1081.96,18,4.5,TRUE,49,Unsatisfied
+CUST06711,Male,41,New York,Gold,545.96,9,4.2,TRUE,41,Neutral
+CUST06712,Female,28,San Francisco,Silver,1019.4,13,4.3,FALSE,55,Satisfied
+CUST06713,Male,43,Chicago,Gold,424.04,21,3.4,FALSE,27,Neutral
+CUST06714,Male,39,Houston,Silver,966.79,11,4.8,FALSE,49,Neutral
+CUST06715,Female,40,Los Angeles,Silver,1184.56,11,4.3,FALSE,25,Neutral
+CUST06716,Male,42,Chicago,Gold,491.59,18,3.4,FALSE,55,Unsatisfied
+CUST06717,Female,26,New York,Silver,1452.11,19,4.4,FALSE,42,Neutral
+CUST06718,Female,42,Los Angeles,Silver,919.7,9,3.3,TRUE,12,Unsatisfied
+CUST06719,Female,36,New York,Gold,1451.79,8,3.1,TRUE,47,Satisfied
+CUST06720,Female,42,Chicago,Silver,529.94,19,4,FALSE,16,Neutral
+CUST06721,Male,39,Los Angeles,Silver,1464.53,9,4.1,TRUE,41,Neutral
+CUST06722,Male,32,Houston,Bronze,531.93,21,3.4,TRUE,9,Neutral
+CUST06723,Male,38,Chicago,Bronze,922.74,13,3.7,TRUE,13,Satisfied
+CUST06724,Male,43,San Francisco,Gold,1451.31,9,4.8,FALSE,40,Satisfied
+CUST06725,Male,39,New York,Gold,668.94,21,3.5,TRUE,48,Unsatisfied
+CUST06726,Female,26,San Francisco,Gold,449.39,17,3.3,TRUE,9,Unsatisfied
+CUST06727,Male,32,San Francisco,Gold,1290.6,19,4.9,FALSE,43,Unsatisfied
+CUST06728,Female,33,Chicago,Gold,1071.81,8,3.6,FALSE,30,Unsatisfied
+CUST06729,Male,43,Chicago,Bronze,980.89,10,4.3,FALSE,37,Unsatisfied
+CUST06730,Male,34,Miami,Bronze,448.9,18,3.4,TRUE,25,Unsatisfied
+CUST06731,Female,26,Miami,Silver,1135.43,11,4,FALSE,38,Satisfied
+CUST06732,Male,42,Los Angeles,Bronze,601.18,19,3.7,FALSE,43,Neutral
+CUST06733,Male,31,Chicago,Gold,1443.78,13,4.8,FALSE,9,Neutral
+CUST06734,Female,28,New York,Bronze,1171.48,7,3.8,FALSE,12,Neutral
+CUST06735,Female,30,Chicago,Silver,1195.11,20,4.1,TRUE,17,Satisfied
+CUST06736,Male,27,Chicago,Gold,668.8,14,4.8,TRUE,53,Satisfied
+CUST06737,Male,29,Houston,Gold,1387.82,16,4.9,FALSE,40,Unsatisfied
+CUST06738,Female,35,San Francisco,Silver,1007.31,9,3.2,TRUE,13,Unsatisfied
+CUST06739,Male,35,San Francisco,Bronze,1361.56,20,4.6,TRUE,22,Neutral
+CUST06740,Female,36,Miami,Silver,711.36,17,3.7,FALSE,59,Neutral
+CUST06741,Female,41,Houston,Gold,1248.83,12,4.1,FALSE,34,Satisfied
+CUST06742,Male,42,Los Angeles,Gold,1048.17,10,3.7,FALSE,31,Satisfied
+CUST06743,Female,41,Los Angeles,Bronze,464.51,20,3.8,TRUE,54,Neutral
+CUST06744,Male,32,Chicago,Silver,860.45,11,3.3,TRUE,30,Satisfied
+CUST06745,Male,41,Houston,Bronze,614.81,16,4.1,TRUE,35,Neutral
+CUST06746,Female,28,New York,Gold,809.23,18,4,FALSE,33,Neutral
+CUST06747,Male,41,San Francisco,Silver,836.05,21,3.4,TRUE,44,Neutral
+CUST06748,Male,33,New York,Silver,937.64,12,4,TRUE,12,Neutral
+CUST06749,Male,37,Houston,Bronze,1076.7,8,4.8,TRUE,40,Neutral
+CUST06750,Female,28,San Francisco,Gold,1044.19,19,4.4,FALSE,17,Neutral
+CUST06751,Female,42,Houston,Silver,454.05,21,3.9,FALSE,10,Neutral
+CUST06752,Male,43,Houston,Bronze,1243.54,9,4.7,TRUE,50,Unsatisfied
+CUST06753,Male,36,Chicago,Gold,1463.73,21,4.1,TRUE,58,Satisfied
+CUST06754,Female,29,Los Angeles,Gold,797.59,14,3.3,FALSE,47,Satisfied
+CUST06755,Female,41,Houston,Gold,610.19,14,4,TRUE,61,Neutral
+CUST06756,Male,42,Chicago,Bronze,1009.82,7,3.3,FALSE,54,Satisfied
+CUST06757,Male,34,San Francisco,Gold,1192.76,16,4.5,TRUE,61,Unsatisfied
+CUST06758,Male,31,Houston,Bronze,1163.91,14,4.8,TRUE,33,Satisfied
+CUST06759,Female,27,Los Angeles,Gold,1089.81,17,3.7,TRUE,55,Unsatisfied
+CUST06760,Female,34,New York,Bronze,573.02,8,3.8,TRUE,18,Unsatisfied
+CUST06761,Female,31,New York,Bronze,1339.09,16,3.8,TRUE,45,Neutral
+CUST06762,Male,28,Miami,Silver,882.94,16,3.5,FALSE,33,Satisfied
+CUST06763,Female,31,New York,Bronze,656.48,19,4.5,TRUE,48,Satisfied
+CUST06764,Male,32,Miami,Silver,506.5,14,4.2,FALSE,62,Unsatisfied
+CUST06765,Female,26,Los Angeles,Gold,873.07,18,3.1,FALSE,61,Neutral
+CUST06766,Female,26,Chicago,Gold,1096.32,16,4.6,FALSE,37,Neutral
+CUST06767,Male,30,Houston,Bronze,1148.9,11,3.4,TRUE,45,Unsatisfied
+CUST06768,Female,31,Houston,Gold,1478.76,7,4.9,TRUE,13,Satisfied
+CUST06769,Male,38,Chicago,Gold,580.69,14,3.7,FALSE,22,Neutral
+CUST06770,Female,27,Houston,Bronze,1504.32,18,4.2,FALSE,41,Unsatisfied
+CUST06771,Female,40,Los Angeles,Gold,1137.03,11,3.1,FALSE,35,Neutral
+CUST06772,Female,40,Houston,Gold,914.68,21,3.7,FALSE,13,Unsatisfied
+CUST06773,Male,38,Houston,Gold,1396.07,7,4.5,FALSE,59,Neutral
+CUST06774,Female,39,Los Angeles,Silver,1181.19,21,3.9,FALSE,62,Neutral
+CUST06775,Female,32,San Francisco,Gold,797.63,10,4.7,FALSE,52,Neutral
+CUST06776,Male,39,New York,Bronze,1391.52,19,4.1,FALSE,23,Neutral
+CUST06777,Female,35,New York,Bronze,1150.28,7,4.8,FALSE,11,Unsatisfied
+CUST06778,Female,42,New York,Gold,1186.02,19,4.9,FALSE,9,Neutral
+CUST06779,Male,39,Miami,Bronze,1405.17,15,3.9,TRUE,32,Satisfied
+CUST06780,Female,33,New York,Bronze,908.23,16,4.1,FALSE,20,Satisfied
+CUST06781,Female,29,Houston,Bronze,1139.5,8,4.6,TRUE,53,Satisfied
+CUST06782,Male,41,Houston,Bronze,1236.88,14,3.4,FALSE,22,Neutral
+CUST06783,Female,38,San Francisco,Gold,914.36,10,4.6,FALSE,50,Satisfied
+CUST06784,Female,43,Chicago,Bronze,503.37,15,4.1,TRUE,28,Neutral
+CUST06785,Male,39,Chicago,Silver,1266.56,8,4.4,TRUE,22,Neutral
+CUST06786,Female,43,Houston,Silver,463.84,18,3.2,FALSE,22,Unsatisfied
+CUST06787,Female,30,Miami,Silver,1207.18,9,4.5,FALSE,53,Satisfied
+CUST06788,Female,34,San Francisco,Gold,1421.23,8,3.6,FALSE,61,Unsatisfied
+CUST06789,Male,28,Los Angeles,Bronze,795.69,16,4.5,FALSE,43,Neutral
+CUST06790,Male,33,Houston,Gold,524.02,20,4,TRUE,27,Neutral
+CUST06791,Male,35,Chicago,Bronze,669.12,11,3.5,TRUE,28,Unsatisfied
+CUST06792,Male,28,San Francisco,Bronze,1034.54,17,4.8,FALSE,50,Neutral
+CUST06793,Female,36,Los Angeles,Bronze,1456.49,7,4.5,FALSE,52,Unsatisfied
+CUST06794,Female,36,Miami,Bronze,979.08,18,4.9,FALSE,31,Satisfied
+CUST06795,Male,42,Houston,Bronze,535.86,9,3.7,FALSE,42,Neutral
+CUST06796,Male,41,New York,Gold,1107.2,7,4.2,TRUE,9,Neutral
+CUST06797,Male,32,Houston,Gold,1223.74,16,4.2,FALSE,12,Unsatisfied
+CUST06798,Female,29,San Francisco,Silver,847.07,21,4.3,FALSE,48,Neutral
+CUST06799,Female,37,Houston,Gold,1211.18,20,3.1,TRUE,25,Satisfied
+CUST06800,Female,40,Chicago,Silver,771.13,14,3.6,FALSE,34,Satisfied
+CUST06801,Female,36,Miami,Silver,1286.14,21,4.7,FALSE,22,Satisfied
+CUST06802,Male,30,Houston,Bronze,789.15,18,3.8,FALSE,54,Neutral
+CUST06803,Female,30,San Francisco,Gold,694.9,10,4.8,TRUE,59,Unsatisfied
+CUST06804,Female,40,Miami,Gold,1386.08,9,3.4,TRUE,40,Satisfied
+CUST06805,Male,43,Los Angeles,Bronze,1019.22,14,4.9,FALSE,44,Satisfied
+CUST06806,Male,36,San Francisco,Bronze,727.12,19,4.3,TRUE,28,Neutral
+CUST06807,Female,37,Houston,Silver,1448.09,15,4.5,FALSE,24,Unsatisfied
+CUST06808,Female,27,Houston,Gold,1177.16,14,3.8,TRUE,59,Unsatisfied
+CUST06809,Female,40,New York,Gold,655.62,12,4.7,FALSE,27,Satisfied
+CUST06810,Male,29,Los Angeles,Silver,1092.62,20,4,FALSE,53,Unsatisfied
+CUST06811,Male,43,New York,Silver,1376.29,21,4.3,FALSE,47,Satisfied
+CUST06812,Male,31,Miami,Silver,1183.04,9,3.2,FALSE,32,Neutral
+CUST06813,Male,36,New York,Bronze,682.31,14,4.2,FALSE,22,Satisfied
+CUST06814,Male,27,Los Angeles,Silver,1130.57,19,4.7,FALSE,37,Neutral
+CUST06815,Female,33,Los Angeles,Silver,1097.63,11,3.3,TRUE,50,Satisfied
+CUST06816,Female,36,Los Angeles,Bronze,1321.36,11,4.4,TRUE,22,Neutral
+CUST06817,Female,30,Houston,Silver,608.4,18,3,FALSE,60,Neutral
+CUST06818,Female,43,Miami,Silver,1186.9,15,4.8,TRUE,19,Unsatisfied
+CUST06819,Female,43,Chicago,Gold,441.16,7,4.9,TRUE,19,Satisfied
+CUST06820,Female,39,Miami,Silver,1183.07,13,3.7,FALSE,55,Neutral
+CUST06821,Female,35,Los Angeles,Silver,1476.21,14,3.2,TRUE,48,Satisfied
+CUST06822,Male,28,Miami,Bronze,604.25,17,4.3,TRUE,32,Neutral
+CUST06823,Female,34,San Francisco,Silver,756.12,16,3.1,FALSE,30,Satisfied
+CUST06824,Male,28,San Francisco,Gold,1057.38,9,3.9,TRUE,57,Unsatisfied
+CUST06825,Female,36,Chicago,Gold,1223.25,14,3.5,TRUE,63,Satisfied
+CUST06826,Female,37,Miami,Bronze,792.81,7,3.9,TRUE,63,Satisfied
+CUST06827,Male,37,Houston,Gold,1147.66,14,3,TRUE,29,Satisfied
+CUST06828,Male,28,Miami,Bronze,1408.37,13,3.1,TRUE,14,Satisfied
+CUST06829,Female,32,San Francisco,Gold,1216.77,10,3,FALSE,22,Neutral
+CUST06830,Female,39,Los Angeles,Gold,1199.54,17,4.2,TRUE,17,Unsatisfied
+CUST06831,Female,36,New York,Silver,834.52,13,4.1,FALSE,43,Neutral
+CUST06832,Female,32,Los Angeles,Bronze,1421.85,16,3.4,FALSE,52,Satisfied
+CUST06833,Female,35,Chicago,Silver,718.43,20,4.2,FALSE,44,Satisfied
+CUST06834,Male,36,New York,Bronze,638.52,17,4.7,TRUE,33,Neutral
+CUST06835,Male,40,Los Angeles,Silver,814.83,13,3.5,FALSE,23,Satisfied
+CUST06836,Male,41,Miami,Gold,1132.02,19,4.6,TRUE,53,Unsatisfied
+CUST06837,Female,37,Houston,Silver,1366.66,16,4.3,FALSE,36,Satisfied
+CUST06838,Female,43,Miami,Gold,557.31,19,3.1,TRUE,58,Unsatisfied
+CUST06839,Male,38,San Francisco,Bronze,1313.55,18,3.7,TRUE,22,Satisfied
+CUST06840,Male,30,Miami,Bronze,1312.46,7,4,FALSE,21,Unsatisfied
+CUST06841,Female,29,Miami,Gold,1061.87,9,4.4,TRUE,49,Neutral
+CUST06842,Female,39,Chicago,Silver,1254.59,13,3.5,FALSE,39,Neutral
+CUST06843,Female,33,Houston,Gold,612.56,17,4.9,FALSE,13,Satisfied
+CUST06844,Female,34,New York,Silver,598.92,19,4.3,FALSE,27,Satisfied
+CUST06845,Female,28,Los Angeles,Gold,1367.9,11,3.7,FALSE,16,Neutral
+CUST06846,Male,30,Los Angeles,Gold,963.4,15,3.2,FALSE,21,Unsatisfied
+CUST06847,Male,43,Chicago,Bronze,683.62,13,3.3,FALSE,49,Neutral
+CUST06848,Female,26,New York,Silver,1174.81,9,3.9,FALSE,25,Satisfied
+CUST06849,Female,33,Miami,Silver,1400.16,21,3.9,TRUE,40,Neutral
+CUST06850,Female,42,Houston,Gold,1112.24,7,4.5,FALSE,13,Neutral
+CUST06851,Female,42,Chicago,Silver,796.11,11,4.4,FALSE,17,Satisfied
+CUST06852,Female,36,Miami,Gold,946.86,20,3.4,FALSE,51,Satisfied
+CUST06853,Female,27,Los Angeles,Gold,1245.29,21,4.1,FALSE,42,Satisfied
+CUST06854,Female,31,Chicago,Silver,485.68,19,3,FALSE,53,Neutral
+CUST06855,Female,39,Houston,Silver,651.7,16,3.8,TRUE,9,Unsatisfied
+CUST06856,Male,28,Chicago,Gold,923.94,19,4.5,FALSE,48,Neutral
+CUST06857,Female,37,Chicago,Silver,1081.08,11,3.8,TRUE,23,Unsatisfied
+CUST06858,Male,29,Los Angeles,Silver,787.04,13,4.6,FALSE,62,Unsatisfied
+CUST06859,Male,37,Houston,Silver,741.81,20,4.9,FALSE,40,Unsatisfied
+CUST06860,Female,38,Los Angeles,Silver,456.71,7,4.2,TRUE,42,Satisfied
+CUST06861,Female,27,San Francisco,Bronze,446.97,16,3.3,TRUE,43,Satisfied
+CUST06862,Male,27,Houston,Bronze,719.96,8,3.7,FALSE,61,Satisfied
+CUST06863,Female,40,Los Angeles,Gold,999.29,17,3,FALSE,57,Unsatisfied
+CUST06864,Female,42,Houston,Gold,1027.98,12,4.1,TRUE,58,Unsatisfied
+CUST06865,Female,32,Los Angeles,Bronze,958.82,14,4.6,FALSE,36,Unsatisfied
+CUST06866,Male,39,Miami,Gold,865.48,10,4.2,TRUE,25,Neutral
+CUST06867,Female,37,Los Angeles,Bronze,690.67,9,4.5,FALSE,54,Unsatisfied
+CUST06868,Male,42,Houston,Gold,855.29,9,4.5,TRUE,19,Satisfied
+CUST06869,Female,39,New York,Silver,564.73,9,4.6,FALSE,31,Neutral
+CUST06870,Female,31,Miami,Silver,538.66,8,3.5,FALSE,63,Unsatisfied
+CUST06871,Male,31,Houston,Bronze,743.53,7,4.7,TRUE,34,Satisfied
+CUST06872,Male,43,Houston,Bronze,1514.94,21,4.2,TRUE,54,Unsatisfied
+CUST06873,Male,30,Houston,Bronze,772.98,11,3.6,FALSE,13,Satisfied
+CUST06874,Female,31,San Francisco,Bronze,1449.61,16,4.9,TRUE,34,Satisfied
+CUST06875,Female,27,New York,Silver,845.94,11,4.8,FALSE,14,Satisfied
+CUST06876,Male,33,San Francisco,Silver,897.79,11,4.1,TRUE,59,Unsatisfied
+CUST06877,Male,40,Chicago,Bronze,1294.98,10,4.6,TRUE,51,Satisfied
+CUST06878,Female,40,Chicago,Bronze,514.67,21,3.5,FALSE,42,Unsatisfied
+CUST06879,Female,36,Chicago,Gold,613.04,9,3.8,TRUE,50,Satisfied
+CUST06880,Female,26,Los Angeles,Silver,1491.08,18,3.3,FALSE,21,Unsatisfied
+CUST06881,Female,43,Los Angeles,Silver,972.01,9,4,FALSE,33,Neutral
+CUST06882,Female,37,Miami,Bronze,459.95,8,3.9,TRUE,10,Satisfied
+CUST06883,Male,37,New York,Gold,463.36,11,3.4,FALSE,22,Unsatisfied
+CUST06884,Female,36,New York,Silver,1417.2,10,4.3,TRUE,25,Unsatisfied
+CUST06885,Female,33,Houston,Gold,1379.62,12,3.2,FALSE,49,Unsatisfied
+CUST06886,Female,32,Chicago,Gold,919.3,8,3.1,TRUE,48,Satisfied
+CUST06887,Male,27,Chicago,Silver,591.86,8,3.7,TRUE,48,Neutral
+CUST06888,Male,36,Houston,Silver,1331.83,14,3.8,TRUE,47,Satisfied
+CUST06889,Female,35,Los Angeles,Gold,770.88,12,3.6,FALSE,33,Satisfied
+CUST06890,Female,28,San Francisco,Gold,875.66,9,3.5,TRUE,35,Neutral
+CUST06891,Male,35,Houston,Silver,1167.87,11,3.6,TRUE,56,Neutral
+CUST06892,Female,43,New York,Bronze,802.82,9,3.3,FALSE,59,Neutral
+CUST06893,Male,39,New York,Gold,1108.18,17,3.8,TRUE,32,Satisfied
+CUST06894,Male,43,San Francisco,Silver,1392.84,8,4.7,FALSE,57,Neutral
+CUST06895,Male,33,New York,Gold,1295.33,9,3.4,TRUE,41,Neutral
+CUST06896,Female,35,New York,Silver,834.12,7,4.3,FALSE,35,Neutral
+CUST06897,Male,38,Los Angeles,Gold,730.21,20,3.3,TRUE,53,Satisfied
+CUST06898,Female,33,New York,Gold,727.52,13,3.7,FALSE,39,Neutral
+CUST06899,Male,29,Chicago,Bronze,797.49,12,3.6,TRUE,56,Satisfied
+CUST06900,Male,29,Chicago,Gold,958.26,11,4.8,TRUE,46,Neutral
+CUST06901,Male,30,Miami,Gold,872.93,12,3.8,TRUE,23,Neutral
+CUST06902,Male,26,Los Angeles,Gold,558.34,14,4.3,TRUE,52,Unsatisfied
+CUST06903,Male,42,Los Angeles,Silver,592.12,9,4.1,TRUE,48,Unsatisfied
+CUST06904,Female,27,Chicago,Silver,791.21,9,3.3,FALSE,9,Satisfied
+CUST06905,Male,33,Los Angeles,Silver,1034.3,18,4.8,FALSE,19,Unsatisfied
+CUST06906,Male,32,Los Angeles,Silver,1068.24,11,3.7,FALSE,23,Unsatisfied
+CUST06907,Female,40,Miami,Gold,950.15,11,3.1,TRUE,41,Unsatisfied
+CUST06908,Female,30,San Francisco,Bronze,1230.32,20,3.6,FALSE,56,Satisfied
+CUST06909,Male,27,Houston,Gold,1228.63,17,3.6,FALSE,40,Neutral
+CUST06910,Female,32,New York,Gold,885.17,7,3.2,FALSE,33,Satisfied
+CUST06911,Male,33,Miami,Bronze,548.84,10,4.2,TRUE,47,Unsatisfied
+CUST06912,Male,32,San Francisco,Bronze,998.92,15,3.7,FALSE,41,Satisfied
+CUST06913,Male,32,New York,Bronze,833.96,14,4.2,FALSE,37,Satisfied
+CUST06914,Female,39,Chicago,Bronze,563.8,9,3,FALSE,42,Satisfied
+CUST06915,Male,43,San Francisco,Bronze,1499.93,11,4.9,TRUE,16,Neutral
+CUST06916,Female,31,New York,Bronze,820.97,11,3.3,TRUE,19,Neutral
+CUST06917,Male,29,Miami,Silver,1105,13,4.3,FALSE,21,Unsatisfied
+CUST06918,Male,35,New York,Bronze,954.5,14,4.4,FALSE,13,Neutral
+CUST06919,Female,43,Los Angeles,Bronze,569.24,15,3.3,FALSE,58,Unsatisfied
+CUST06920,Male,37,Houston,Bronze,472.41,13,3.2,TRUE,27,Neutral
+CUST06921,Male,41,New York,Bronze,1104.97,21,3.3,TRUE,29,Unsatisfied
+CUST06922,Female,32,Chicago,Bronze,684.82,8,3.5,TRUE,11,Satisfied
+CUST06923,Female,31,Miami,Silver,681.09,14,3.3,FALSE,34,Unsatisfied
+CUST06924,Male,30,San Francisco,Silver,1472.37,14,4.3,TRUE,41,Neutral
+CUST06925,Male,28,New York,Silver,923.05,17,3.8,TRUE,38,Unsatisfied
+CUST06926,Female,37,Miami,Gold,443.44,19,4,TRUE,30,Neutral
+CUST06927,Male,40,Chicago,Bronze,787.79,20,3.1,FALSE,13,Satisfied
+CUST06928,Male,35,Houston,Silver,1059.18,8,4.6,TRUE,27,Satisfied
+CUST06929,Female,41,San Francisco,Bronze,775.28,19,3.3,FALSE,17,Neutral
+CUST06930,Female,36,New York,Bronze,440.59,12,3.7,FALSE,32,Unsatisfied
+CUST06931,Male,33,Chicago,Silver,903.67,19,3.1,TRUE,47,Satisfied
+CUST06932,Female,28,Los Angeles,Silver,528.28,16,3.3,TRUE,20,Unsatisfied
+CUST06933,Female,32,Miami,Bronze,1097.63,7,4.3,FALSE,54,Satisfied
+CUST06934,Female,32,Miami,Bronze,1098.11,17,4.3,FALSE,56,Satisfied
+CUST06935,Male,39,New York,Gold,452.69,13,4.3,TRUE,53,Unsatisfied
+CUST06936,Male,27,Chicago,Silver,733.24,16,4,TRUE,35,Neutral
+CUST06937,Female,35,San Francisco,Bronze,869.7,8,4.8,FALSE,58,Neutral
+CUST06938,Female,34,San Francisco,Gold,1021.21,21,4,TRUE,50,Neutral
+CUST06939,Male,41,San Francisco,Bronze,739.22,11,3.9,FALSE,61,Neutral
+CUST06940,Male,43,San Francisco,Silver,730,20,3.5,FALSE,29,Unsatisfied
+CUST06941,Male,34,New York,Bronze,1501.26,13,3.2,FALSE,46,Unsatisfied
+CUST06942,Male,41,New York,Silver,457.24,16,4,TRUE,62,Satisfied
+CUST06943,Female,38,Miami,Gold,1507.95,17,3.6,TRUE,43,Satisfied
+CUST06944,Female,35,Chicago,Bronze,463.77,21,4,FALSE,40,Satisfied
+CUST06945,Male,39,Los Angeles,Silver,730.66,21,3.4,FALSE,44,Unsatisfied
+CUST06946,Male,37,New York,Gold,958.45,15,4.6,TRUE,41,Satisfied
+CUST06947,Female,32,San Francisco,Gold,569.76,20,4.9,FALSE,51,Unsatisfied
+CUST06948,Male,40,Los Angeles,Silver,560.39,7,3.6,FALSE,25,Unsatisfied
+CUST06949,Male,41,Miami,Bronze,695.13,15,4.6,FALSE,13,Unsatisfied
+CUST06950,Female,33,San Francisco,Silver,1490.71,17,4.7,FALSE,52,Satisfied
+CUST06951,Female,35,Houston,Gold,832.46,11,4.9,TRUE,28,Neutral
+CUST06952,Male,29,Chicago,Silver,1038.66,12,3.7,FALSE,31,Unsatisfied
+CUST06953,Male,40,Los Angeles,Gold,1192.07,20,4.4,TRUE,47,Satisfied
+CUST06954,Male,39,Miami,Gold,1234.15,14,3.4,TRUE,12,Satisfied
+CUST06955,Female,26,New York,Gold,1174.04,21,4.2,FALSE,34,Neutral
+CUST06956,Male,41,Chicago,Gold,784.55,17,4.3,FALSE,38,Unsatisfied
+CUST06957,Female,35,San Francisco,Bronze,534.74,20,4.4,TRUE,56,Unsatisfied
+CUST06958,Male,28,Los Angeles,Gold,723.31,8,3.4,TRUE,55,Satisfied
+CUST06959,Male,30,Miami,Gold,644.08,18,4.6,FALSE,54,Unsatisfied
+CUST06960,Female,34,Los Angeles,Gold,561.97,13,3.8,FALSE,37,Neutral
+CUST06961,Female,43,Chicago,Silver,437.97,18,3.4,FALSE,42,Unsatisfied
+CUST06962,Male,36,New York,Bronze,1448.8,10,4,FALSE,18,Satisfied
+CUST06963,Female,41,New York,Gold,1432.5,15,4.6,TRUE,28,Unsatisfied
+CUST06964,Male,27,Houston,Silver,466.73,12,4.8,TRUE,32,Unsatisfied
+CUST06965,Female,37,Chicago,Gold,602.8,13,4.4,TRUE,42,Unsatisfied
+CUST06966,Female,31,San Francisco,Bronze,565.55,17,3,FALSE,45,Unsatisfied
+CUST06967,Male,36,Los Angeles,Bronze,722.76,12,3.3,TRUE,21,Satisfied
+CUST06968,Female,33,San Francisco,Bronze,637.17,17,3.1,TRUE,31,Satisfied
+CUST06969,Male,37,Miami,Bronze,1460.04,14,3.2,FALSE,18,Unsatisfied
+CUST06970,Female,27,San Francisco,Silver,504.17,12,3.7,TRUE,30,Satisfied
+CUST06971,Female,34,Houston,Bronze,645.61,13,3.6,TRUE,53,Satisfied
+CUST06972,Male,40,Chicago,Silver,500.35,14,3.2,FALSE,22,Satisfied
+CUST06973,Male,27,Houston,Silver,1498.34,21,4.7,TRUE,33,Unsatisfied
+CUST06974,Female,26,New York,Bronze,1429.6,7,4.2,TRUE,26,Unsatisfied
+CUST06975,Male,35,Houston,Silver,1205.76,21,4.5,FALSE,28,Unsatisfied
+CUST06976,Male,27,Chicago,Silver,883.33,16,3.7,FALSE,63,Unsatisfied
+CUST06977,Male,37,Chicago,Bronze,621.76,18,3.8,TRUE,36,Neutral
+CUST06978,Male,33,Los Angeles,Gold,656.5,10,3.6,FALSE,16,Unsatisfied
+CUST06979,Female,30,Chicago,Gold,902.26,12,3.8,FALSE,13,Unsatisfied
+CUST06980,Male,26,Miami,Silver,1262.99,7,4.2,TRUE,29,Unsatisfied
+CUST06981,Female,40,Los Angeles,Bronze,704.46,10,3.9,TRUE,28,Neutral
+CUST06982,Male,31,Los Angeles,Bronze,755.56,12,4.6,TRUE,52,Unsatisfied
+CUST06983,Male,37,San Francisco,Bronze,1076.32,13,4.7,FALSE,24,Neutral
+CUST06984,Male,33,Houston,Gold,674.51,19,3.9,TRUE,28,Neutral
+CUST06985,Male,38,Chicago,Silver,1058.87,12,3.5,FALSE,59,Unsatisfied
+CUST06986,Female,26,San Francisco,Bronze,840.24,17,4.8,FALSE,33,Unsatisfied
+CUST06987,Male,36,San Francisco,Silver,448.92,10,4.4,FALSE,15,Neutral
+CUST06988,Male,26,Houston,Bronze,857.52,18,4.2,FALSE,33,Satisfied
+CUST06989,Female,33,Los Angeles,Bronze,1430.83,19,4.4,TRUE,44,Neutral
+CUST06990,Male,30,San Francisco,Bronze,735.95,13,3.1,TRUE,59,Neutral
+CUST06991,Male,42,San Francisco,Silver,768.92,16,3.1,FALSE,18,Unsatisfied
+CUST06992,Male,33,Los Angeles,Gold,483.95,20,3.3,FALSE,48,Unsatisfied
+CUST06993,Male,35,Los Angeles,Gold,1093.07,8,3.3,FALSE,24,Satisfied
+CUST06994,Female,27,New York,Silver,1352.86,12,3.8,FALSE,12,Neutral
+CUST06995,Female,34,Chicago,Bronze,802.3,11,3.3,FALSE,18,Neutral
+CUST06996,Female,28,New York,Gold,677.3,8,4.6,TRUE,59,Satisfied
+CUST06997,Female,43,Houston,Gold,1471.97,15,4.1,TRUE,56,Satisfied
+CUST06998,Male,32,Los Angeles,Silver,1237.31,19,3.7,FALSE,39,Neutral
+CUST06999,Male,40,Miami,Silver,1039.95,13,3.1,TRUE,20,Neutral
+CUST07000,Female,43,San Francisco,Silver,749.73,20,4.1,FALSE,28,Satisfied
+CUST07001,Male,28,San Francisco,Bronze,655.73,9,3.2,TRUE,40,Unsatisfied
+CUST07002,Male,39,Los Angeles,Bronze,1204.77,21,4.4,TRUE,10,Neutral
+CUST07003,Female,27,San Francisco,Silver,989.62,13,4.5,FALSE,19,Neutral
+CUST07004,Female,39,New York,Silver,988.3,17,4,TRUE,28,Neutral
+CUST07005,Female,36,San Francisco,Gold,492.57,17,3.3,TRUE,31,Neutral
+CUST07006,Male,41,Miami,Gold,978.98,12,4.5,FALSE,21,Satisfied
+CUST07007,Male,33,Chicago,Silver,1323.47,13,3.6,TRUE,43,Satisfied
+CUST07008,Male,32,Houston,Silver,1461.08,10,3.4,FALSE,25,Satisfied
+CUST07009,Male,36,Houston,Silver,529.14,19,3.9,FALSE,18,Satisfied
+CUST07010,Male,28,Houston,Gold,1110.95,19,4.8,FALSE,48,Satisfied
+CUST07011,Male,42,New York,Gold,1041.27,16,3.6,TRUE,46,Unsatisfied
+CUST07012,Female,39,Chicago,Bronze,1398.42,19,4.7,FALSE,22,Unsatisfied
+CUST07013,Female,31,Chicago,Gold,1244.16,14,3.1,FALSE,27,Unsatisfied
+CUST07014,Female,33,Miami,Gold,1481.56,14,3.2,FALSE,40,Unsatisfied
+CUST07015,Female,30,Houston,Silver,1475.76,13,4.3,FALSE,62,Satisfied
+CUST07016,Male,33,Miami,Silver,661.15,19,3.4,FALSE,41,Satisfied
+CUST07017,Female,27,Miami,Bronze,1215.43,13,3.6,TRUE,51,Unsatisfied
+CUST07018,Female,40,Miami,Silver,999.31,16,3.3,FALSE,33,Satisfied
+CUST07019,Female,37,Houston,Silver,648.86,19,3.6,FALSE,33,Satisfied
+CUST07020,Female,42,New York,Gold,626.97,19,3.5,TRUE,22,Neutral
+CUST07021,Male,26,Miami,Silver,500.75,14,4.4,TRUE,53,Neutral
+CUST07022,Female,40,New York,Gold,1293.3,7,4.3,FALSE,52,Unsatisfied
+CUST07023,Male,39,San Francisco,Gold,770.77,12,4.8,FALSE,62,Satisfied
+CUST07024,Female,41,Chicago,Silver,1361.44,8,4.4,TRUE,46,Neutral
+CUST07025,Male,34,Houston,Silver,1085.6,7,4.3,FALSE,44,Satisfied
+CUST07026,Female,26,San Francisco,Gold,1158.06,18,4.3,TRUE,32,Neutral
+CUST07027,Male,42,San Francisco,Bronze,734.35,16,4.7,TRUE,49,Unsatisfied
+CUST07028,Male,38,Los Angeles,Silver,918.08,13,3.6,FALSE,47,Satisfied
+CUST07029,Male,30,Houston,Gold,868.18,12,3.6,TRUE,47,Satisfied
+CUST07030,Female,35,San Francisco,Gold,672.25,11,4.4,FALSE,21,Neutral
+CUST07031,Female,31,San Francisco,Silver,1334.31,21,3.4,TRUE,10,Unsatisfied
+CUST07032,Female,38,Los Angeles,Gold,1100.88,11,4.7,FALSE,42,Neutral
+CUST07033,Male,26,Houston,Silver,452.32,15,4,TRUE,23,Unsatisfied
+CUST07034,Male,40,San Francisco,Bronze,1320.33,15,3.6,TRUE,56,Unsatisfied
+CUST07035,Male,39,Los Angeles,Bronze,528.43,18,4.5,TRUE,10,Unsatisfied
+CUST07036,Female,33,New York,Gold,858.62,18,3.6,TRUE,60,Satisfied
+CUST07037,Female,35,Chicago,Silver,1044.5,12,4.8,TRUE,33,Neutral
+CUST07038,Male,34,Miami,Silver,419.29,19,4.9,TRUE,13,Satisfied
+CUST07039,Female,42,San Francisco,Bronze,1135.07,21,4.3,TRUE,42,Satisfied
+CUST07040,Male,34,New York,Bronze,1142.61,9,3.2,TRUE,60,Satisfied
+CUST07041,Female,28,Chicago,Silver,1134.65,13,3.5,TRUE,47,Unsatisfied
+CUST07042,Male,36,New York,Gold,592.13,10,4,TRUE,13,Unsatisfied
+CUST07043,Male,37,Los Angeles,Silver,694.48,11,4.6,TRUE,51,Unsatisfied
+CUST07044,Male,35,New York,Gold,685.21,13,3.4,TRUE,16,Unsatisfied
+CUST07045,Female,42,San Francisco,Gold,1475.8,21,3.2,FALSE,57,Unsatisfied
+CUST07046,Female,42,San Francisco,Silver,485.71,18,3.1,FALSE,22,Unsatisfied
+CUST07047,Male,36,Houston,Silver,886.43,13,4,TRUE,37,Satisfied
+CUST07048,Female,29,Miami,Bronze,1377.28,21,4.7,TRUE,38,Unsatisfied
+CUST07049,Female,32,Miami,Bronze,1264.37,16,3.1,FALSE,45,Neutral
+CUST07050,Male,39,San Francisco,Bronze,1323.14,14,3.4,TRUE,12,Unsatisfied
+CUST07051,Female,32,New York,Gold,1489.37,7,4.3,TRUE,43,Satisfied
+CUST07052,Female,33,Houston,Bronze,840.39,11,4.6,TRUE,15,Neutral
+CUST07053,Female,26,Houston,Silver,754.3,21,4.5,FALSE,34,Satisfied
+CUST07054,Female,29,San Francisco,Gold,444.81,18,4.5,TRUE,40,Satisfied
+CUST07055,Male,37,New York,Bronze,577.22,15,3.2,FALSE,51,Neutral
+CUST07056,Female,28,San Francisco,Silver,1034.24,21,3.8,TRUE,41,Unsatisfied
+CUST07057,Female,38,Chicago,Silver,585.69,13,4.9,FALSE,62,Satisfied
+CUST07058,Female,31,New York,Bronze,1227.58,17,4.9,FALSE,32,Satisfied
+CUST07059,Male,36,Los Angeles,Silver,452.1,18,4.1,TRUE,58,Neutral
+CUST07060,Male,29,Los Angeles,Silver,698.65,19,4.3,FALSE,62,Unsatisfied
+CUST07061,Male,41,Miami,Silver,1182.27,8,4.8,FALSE,9,Neutral
+CUST07062,Female,32,Chicago,Bronze,694.23,7,3.9,TRUE,37,Neutral
+CUST07063,Male,36,Los Angeles,Silver,1219.21,14,3.3,FALSE,56,Satisfied
+CUST07064,Female,26,San Francisco,Gold,1515.51,15,4.3,TRUE,53,Unsatisfied
+CUST07065,Male,32,Los Angeles,Silver,1295.01,16,4.8,TRUE,46,Satisfied
+CUST07066,Male,37,San Francisco,Silver,790,11,4.3,FALSE,46,Unsatisfied
+CUST07067,Female,32,Chicago,Bronze,1409.83,20,4.5,FALSE,29,Neutral
+CUST07068,Male,32,Houston,Silver,467.57,17,3.8,FALSE,31,Unsatisfied
+CUST07069,Male,35,Houston,Bronze,1215.05,12,3.2,FALSE,54,Satisfied
+CUST07070,Male,41,Houston,Bronze,436.67,21,3.3,TRUE,13,Unsatisfied
+CUST07071,Male,33,Miami,Bronze,604.43,8,4.9,TRUE,38,Unsatisfied
+CUST07072,Male,34,Houston,Bronze,1506.33,17,3.9,TRUE,48,Satisfied
+CUST07073,Female,34,Los Angeles,Silver,811.13,11,3,FALSE,26,Satisfied
+CUST07074,Female,27,Miami,Silver,1320.98,18,4.8,FALSE,14,Satisfied
+CUST07075,Male,38,Houston,Bronze,827.99,10,3.9,FALSE,13,Neutral
+CUST07076,Female,38,Houston,Bronze,1342.64,14,4.6,FALSE,50,Satisfied
+CUST07077,Female,29,Chicago,Bronze,1481.76,14,4,TRUE,26,Neutral
+CUST07078,Male,37,New York,Bronze,893.94,20,3.2,FALSE,21,Unsatisfied
+CUST07079,Male,42,Houston,Silver,1031.29,11,4.2,TRUE,63,Unsatisfied
+CUST07080,Female,27,Chicago,Gold,1108.15,17,4.9,TRUE,28,Satisfied
+CUST07081,Male,38,Chicago,Silver,1447.81,14,3.1,FALSE,46,Neutral
+CUST07082,Female,43,Chicago,Bronze,695.61,12,4.6,FALSE,29,Neutral
+CUST07083,Female,40,New York,Bronze,1088.86,16,3.4,TRUE,12,Neutral
+CUST07084,Male,33,New York,Bronze,771.01,12,3.7,FALSE,21,Satisfied
+CUST07085,Male,40,Chicago,Bronze,651.44,19,3.7,FALSE,26,Satisfied
+CUST07086,Female,26,New York,Gold,505,21,4.7,FALSE,21,Neutral
+CUST07087,Female,35,San Francisco,Bronze,1099.35,19,4,FALSE,21,Unsatisfied
+CUST07088,Male,37,Chicago,Gold,1389.3,10,3.8,TRUE,47,Unsatisfied
+CUST07089,Male,30,Houston,Silver,800.6,16,4.6,FALSE,45,Satisfied
+CUST07090,Male,34,Los Angeles,Gold,1023.88,18,3.1,TRUE,43,Satisfied
+CUST07091,Male,33,San Francisco,Silver,1123.12,17,3.2,TRUE,46,Neutral
+CUST07092,Male,41,Chicago,Gold,870.77,9,3,FALSE,48,Neutral
+CUST07093,Male,39,Los Angeles,Bronze,1412.88,15,4.3,FALSE,35,Neutral
+CUST07094,Female,38,Houston,Gold,813.2,11,4,FALSE,34,Unsatisfied
+CUST07095,Female,38,Los Angeles,Bronze,549.47,16,4.7,FALSE,20,Neutral
+CUST07096,Male,30,Miami,Gold,570.56,16,3.9,FALSE,10,Neutral
+CUST07097,Female,41,Miami,Silver,1399.03,10,3.4,TRUE,51,Satisfied
+CUST07098,Female,36,Los Angeles,Gold,1506.8,12,4.5,FALSE,28,Satisfied
+CUST07099,Female,30,Chicago,Gold,731.32,20,3.6,TRUE,43,Neutral
+CUST07100,Female,38,Chicago,Silver,570.1,10,4.8,FALSE,63,Satisfied
+CUST07101,Female,36,Chicago,Gold,945.72,21,3.5,TRUE,18,Neutral
+CUST07102,Female,28,Chicago,Silver,1197.88,12,3.3,TRUE,16,Neutral
+CUST07103,Female,40,Los Angeles,Gold,1090.14,16,3.9,TRUE,48,Neutral
+CUST07104,Female,32,Houston,Silver,1465.86,14,3.1,TRUE,54,Satisfied
+CUST07105,Male,32,New York,Silver,1317.96,14,3.1,TRUE,44,Neutral
+CUST07106,Male,31,New York,Bronze,1374.75,18,3.9,FALSE,39,Satisfied
+CUST07107,Male,28,Houston,Silver,1011.67,12,3.4,FALSE,23,Unsatisfied
+CUST07108,Male,38,Houston,Silver,773.85,7,3,FALSE,50,Unsatisfied
+CUST07109,Female,32,Chicago,Bronze,1189.24,19,3.6,FALSE,26,Satisfied
+CUST07110,Male,30,Miami,Bronze,897.84,7,3.9,TRUE,62,Unsatisfied
+CUST07111,Male,43,Los Angeles,Silver,730.01,20,3.7,TRUE,23,Unsatisfied
+CUST07112,Female,33,New York,Bronze,579.71,9,3.3,FALSE,27,Unsatisfied
+CUST07113,Male,42,Houston,Silver,996.37,8,4.1,FALSE,32,Neutral
+CUST07114,Male,26,Los Angeles,Silver,1070.01,7,4.3,FALSE,43,Unsatisfied
+CUST07115,Female,39,Miami,Gold,1041.75,7,4.3,FALSE,10,Neutral
+CUST07116,Male,42,Houston,Silver,540.09,18,3.7,TRUE,21,Satisfied
+CUST07117,Male,35,Los Angeles,Bronze,1043.09,18,3.3,FALSE,53,Satisfied
+CUST07118,Female,37,Miami,Gold,597.62,18,3.9,TRUE,17,Unsatisfied
+CUST07119,Female,41,Houston,Gold,1147.06,12,4.7,FALSE,43,Neutral
+CUST07120,Male,39,Miami,Bronze,887.12,13,3.9,FALSE,10,Satisfied
+CUST07121,Male,41,San Francisco,Bronze,1352.36,21,3.4,TRUE,54,Satisfied
+CUST07122,Male,33,Houston,Gold,1274.13,14,3.2,TRUE,24,Neutral
+CUST07123,Female,35,Miami,Bronze,1214.36,9,4.8,FALSE,54,Unsatisfied
+CUST07124,Male,42,San Francisco,Bronze,1188.13,7,4.4,TRUE,44,Satisfied
+CUST07125,Male,43,Houston,Silver,1032.55,11,3.6,FALSE,10,Unsatisfied
+CUST07126,Male,41,Houston,Bronze,478.59,14,3.6,TRUE,24,Unsatisfied
+CUST07127,Male,42,Miami,Silver,1137.93,18,4.7,TRUE,16,Neutral
+CUST07128,Female,41,Miami,Bronze,928.76,17,3.3,TRUE,9,Unsatisfied
+CUST07129,Female,33,Los Angeles,Bronze,931.68,20,4,TRUE,26,Satisfied
+CUST07130,Male,31,San Francisco,Bronze,831.25,17,4.4,TRUE,62,Neutral
+CUST07131,Male,31,Houston,Bronze,1441.42,10,3.8,TRUE,49,Unsatisfied
+CUST07132,Female,34,New York,Gold,687.52,8,3.1,TRUE,34,Neutral
+CUST07133,Female,29,New York,Gold,762,15,3.4,TRUE,52,Neutral
+CUST07134,Female,37,Los Angeles,Bronze,1479.1,18,4.7,FALSE,13,Neutral
+CUST07135,Female,37,New York,Gold,1309.5,19,4,FALSE,29,Unsatisfied
+CUST07136,Male,42,New York,Bronze,426.43,15,4.5,FALSE,43,Neutral
+CUST07137,Female,40,Miami,Bronze,1415.95,9,4.1,FALSE,48,Unsatisfied
+CUST07138,Female,34,Chicago,Silver,662.22,13,4.8,TRUE,36,Neutral
+CUST07139,Male,32,Chicago,Silver,1193.89,19,4.7,TRUE,62,Unsatisfied
+CUST07140,Male,35,New York,Bronze,1024.32,7,3.9,FALSE,34,Neutral
+CUST07141,Male,41,Los Angeles,Gold,1006.29,14,3.6,TRUE,40,Unsatisfied
+CUST07142,Male,37,Los Angeles,Gold,1207.19,14,4.1,FALSE,56,Satisfied
+CUST07143,Male,32,San Francisco,Bronze,640.63,19,4.3,FALSE,58,Satisfied
+CUST07144,Male,43,Los Angeles,Gold,587.21,9,3.9,FALSE,52,Neutral
+CUST07145,Male,40,Los Angeles,Bronze,1133.97,18,4.6,FALSE,52,Satisfied
+CUST07146,Female,31,Miami,Silver,733.14,21,3.3,TRUE,29,Unsatisfied
+CUST07147,Female,37,Miami,Gold,1491.2,11,3.6,TRUE,12,Satisfied
+CUST07148,Male,36,Houston,Gold,911.66,10,4.3,FALSE,50,Unsatisfied
+CUST07149,Female,28,New York,Silver,534.59,13,3.5,TRUE,49,Unsatisfied
+CUST07150,Female,27,Houston,Bronze,1171.57,17,3.8,TRUE,44,Satisfied
+CUST07151,Male,31,Los Angeles,Gold,750.42,13,4.8,TRUE,32,Satisfied
+CUST07152,Female,30,Chicago,Silver,575.63,17,4.2,FALSE,41,Unsatisfied
+CUST07153,Female,43,Los Angeles,Gold,879.84,14,4.8,FALSE,13,Satisfied
+CUST07154,Female,41,Los Angeles,Silver,1480.41,11,4.4,TRUE,11,Satisfied
+CUST07155,Female,33,New York,Gold,867.2,19,4.4,TRUE,19,Neutral
+CUST07156,Male,36,Chicago,Bronze,796.1,17,4.1,TRUE,53,Unsatisfied
+CUST07157,Female,35,New York,Gold,903.89,11,3.3,FALSE,40,Neutral
+CUST07158,Female,37,Los Angeles,Silver,424.24,14,4,FALSE,30,Unsatisfied
+CUST07159,Male,31,Chicago,Bronze,558.45,11,3.5,FALSE,19,Satisfied
+CUST07160,Female,30,Los Angeles,Gold,1353.34,19,4.9,TRUE,46,Unsatisfied
+CUST07161,Male,34,Houston,Silver,1495.73,20,3.5,TRUE,30,Satisfied
+CUST07162,Female,41,New York,Silver,586,19,3.4,FALSE,12,Neutral
+CUST07163,Female,39,New York,Bronze,1004.85,7,4.2,FALSE,47,Unsatisfied
+CUST07164,Male,33,Miami,Gold,1482.75,17,4,FALSE,11,Neutral
+CUST07165,Male,39,Chicago,Bronze,584.5,9,3,FALSE,62,Unsatisfied
+CUST07166,Male,32,Miami,Silver,617.47,8,3.2,FALSE,18,Neutral
+CUST07167,Female,30,Houston,Silver,1438.92,18,4.5,TRUE,45,Satisfied
+CUST07168,Male,43,Chicago,Gold,1193.62,16,3.9,FALSE,27,Unsatisfied
+CUST07169,Male,27,San Francisco,Silver,579.38,11,3.3,TRUE,26,Neutral
+CUST07170,Female,36,Chicago,Bronze,847.3,19,3.9,FALSE,36,Satisfied
+CUST07171,Male,33,Los Angeles,Silver,473.22,14,3.5,TRUE,39,Satisfied
+CUST07172,Female,26,Chicago,Gold,890.76,21,3.4,FALSE,25,Unsatisfied
+CUST07173,Female,37,Miami,Gold,1273.73,15,4.8,FALSE,32,Unsatisfied
+CUST07174,Male,27,New York,Silver,1025.32,15,3.7,TRUE,9,Unsatisfied
+CUST07175,Male,43,New York,Bronze,1129.01,7,3.1,FALSE,13,Neutral
+CUST07176,Female,32,Chicago,Gold,773.34,7,4.8,FALSE,40,Satisfied
+CUST07177,Male,42,San Francisco,Silver,589.84,7,4.5,FALSE,61,Satisfied
+CUST07178,Female,39,New York,Silver,425.35,7,3.5,FALSE,25,Unsatisfied
+CUST07179,Male,32,Houston,Silver,1321.88,15,3.8,FALSE,29,Satisfied
+CUST07180,Male,28,New York,Bronze,1117.04,7,4.6,FALSE,49,Satisfied
+CUST07181,Female,31,Houston,Bronze,665.19,13,3.7,TRUE,51,Unsatisfied
+CUST07182,Female,27,Houston,Bronze,874.97,12,4.1,FALSE,30,Satisfied
+CUST07183,Male,42,Houston,Gold,1299.84,15,4,FALSE,47,Satisfied
+CUST07184,Female,37,New York,Silver,1008.38,17,3.8,TRUE,47,Unsatisfied
+CUST07185,Male,37,San Francisco,Bronze,743.77,15,4.2,TRUE,42,Neutral
+CUST07186,Male,42,Miami,Gold,707.19,10,3.9,TRUE,22,Unsatisfied
+CUST07187,Female,35,Chicago,Gold,652.2,15,3,TRUE,24,Satisfied
+CUST07188,Female,28,Houston,Gold,1324.56,20,4.5,FALSE,13,Unsatisfied
+CUST07189,Female,43,San Francisco,Gold,1056.26,21,3.2,TRUE,26,Unsatisfied
+CUST07190,Male,38,Chicago,Bronze,1197.47,19,3.9,TRUE,12,Satisfied
+CUST07191,Male,37,Los Angeles,Gold,1364.93,20,4.1,FALSE,52,Satisfied
+CUST07192,Female,42,Houston,Bronze,1505.53,12,4.3,TRUE,59,Neutral
+CUST07193,Female,29,Chicago,Bronze,687.55,11,3.8,FALSE,36,Neutral
+CUST07194,Male,35,Houston,Bronze,611.48,15,4.4,FALSE,53,Satisfied
+CUST07195,Male,36,New York,Silver,923.29,21,3.2,FALSE,35,Neutral
+CUST07196,Female,31,San Francisco,Bronze,449.7,13,4.2,TRUE,14,Neutral
+CUST07197,Female,31,Houston,Gold,1289.05,15,4.6,FALSE,19,Unsatisfied
+CUST07198,Male,34,San Francisco,Silver,1391.15,11,4.7,TRUE,55,Unsatisfied
+CUST07199,Male,40,Miami,Silver,1171.82,10,4.1,TRUE,29,Neutral
+CUST07200,Female,27,Los Angeles,Silver,708.09,16,3.6,TRUE,25,Unsatisfied
+CUST07201,Male,29,Miami,Bronze,547.42,9,3.3,FALSE,39,Unsatisfied
+CUST07202,Male,30,Miami,Bronze,834.71,11,3.7,TRUE,42,Satisfied
+CUST07203,Male,42,Los Angeles,Silver,1335.22,15,4,TRUE,21,Neutral
+CUST07204,Female,33,New York,Gold,796.65,9,3.4,TRUE,31,Neutral
+CUST07205,Male,33,San Francisco,Silver,448.8,7,4.8,TRUE,9,Satisfied
+CUST07206,Female,37,Chicago,Bronze,715.06,8,4.7,FALSE,12,Satisfied
+CUST07207,Male,33,Los Angeles,Bronze,1508.95,16,3.1,TRUE,38,Satisfied
+CUST07208,Male,28,Miami,Gold,1161.43,11,4.1,FALSE,39,Unsatisfied
+CUST07209,Female,43,Chicago,Gold,1410.12,9,4.5,TRUE,55,Satisfied
+CUST07210,Female,40,Houston,Silver,1270.36,12,3.5,FALSE,24,Satisfied
+CUST07211,Male,31,Los Angeles,Bronze,1009.5,21,4,FALSE,51,Satisfied
+CUST07212,Female,41,Houston,Silver,575.74,21,3.8,FALSE,11,Satisfied
+CUST07213,Female,33,Los Angeles,Gold,797.55,17,3.4,TRUE,20,Unsatisfied
+CUST07214,Female,41,New York,Silver,1058.34,14,4.2,FALSE,20,Neutral
+CUST07215,Male,43,Houston,Silver,1376.59,12,4.9,TRUE,19,Satisfied
+CUST07216,Female,41,New York,Bronze,708.84,16,3.7,FALSE,24,Satisfied
+CUST07217,Male,36,San Francisco,Bronze,545.28,15,4,FALSE,37,Neutral
+CUST07218,Female,32,San Francisco,Bronze,1030.71,21,3.6,TRUE,61,Neutral
+CUST07219,Female,42,Chicago,Silver,606.59,12,4.7,FALSE,29,Satisfied
+CUST07220,Male,42,San Francisco,Bronze,1087.87,20,4.6,FALSE,53,Satisfied
+CUST07221,Male,37,Houston,Bronze,703.12,11,3.3,TRUE,52,Neutral
+CUST07222,Female,38,Houston,Gold,667.01,10,4.7,FALSE,50,Satisfied
+CUST07223,Male,35,Los Angeles,Bronze,853.61,8,3.3,FALSE,51,Unsatisfied
+CUST07224,Male,32,Los Angeles,Gold,1068.83,12,3.2,TRUE,58,Satisfied
+CUST07225,Female,39,Los Angeles,Silver,1015.72,8,4.2,TRUE,13,Satisfied
+CUST07226,Female,26,Houston,Silver,682.28,11,3.7,FALSE,60,Unsatisfied
+CUST07227,Male,42,Los Angeles,Bronze,1399.32,7,4,TRUE,21,Neutral
+CUST07228,Female,29,New York,Gold,532.69,9,4.2,TRUE,25,Neutral
+CUST07229,Male,30,Los Angeles,Bronze,454.58,16,3.1,TRUE,20,Neutral
+CUST07230,Male,32,Los Angeles,Gold,1079.38,11,3.6,FALSE,25,Satisfied
+CUST07231,Male,35,Los Angeles,Bronze,547.7,19,3.9,TRUE,9,Neutral
+CUST07232,Female,42,Miami,Gold,970.88,19,3.5,TRUE,16,Unsatisfied
+CUST07233,Male,32,Houston,Gold,1466.6,13,3.1,TRUE,24,Unsatisfied
+CUST07234,Female,26,Houston,Silver,1185.74,14,3.2,TRUE,23,Satisfied
+CUST07235,Male,32,Chicago,Gold,1095.74,13,4.5,FALSE,27,Neutral
+CUST07236,Male,36,Houston,Silver,1048.43,13,4.7,FALSE,33,Neutral
+CUST07237,Male,34,Chicago,Bronze,609.96,17,3.3,TRUE,39,Unsatisfied
+CUST07238,Female,37,Los Angeles,Bronze,890.74,21,3.5,FALSE,50,Neutral
+CUST07239,Female,28,Houston,Gold,790.76,8,4.2,TRUE,10,Unsatisfied
+CUST07240,Male,29,Los Angeles,Silver,1468.05,12,4.8,FALSE,33,Satisfied
+CUST07241,Male,29,Chicago,Silver,679.61,11,3.6,FALSE,39,Unsatisfied
+CUST07242,Female,38,San Francisco,Bronze,933.85,17,4.6,TRUE,12,Neutral
+CUST07243,Male,35,Miami,Silver,1451.41,21,4,TRUE,12,Unsatisfied
+CUST07244,Female,30,Miami,Silver,1286.24,15,4.8,TRUE,60,Neutral
+CUST07245,Male,32,Houston,Bronze,1480.74,18,3.3,TRUE,20,Satisfied
+CUST07246,Male,41,San Francisco,Silver,1085.62,16,4.8,TRUE,25,Unsatisfied
+CUST07247,Female,26,Los Angeles,Bronze,781.07,17,3.8,FALSE,29,Satisfied
+CUST07248,Female,37,Chicago,Silver,1327.8,10,4.8,TRUE,37,Satisfied
+CUST07249,Female,27,Miami,Gold,734.11,18,3.9,TRUE,30,Unsatisfied
+CUST07250,Male,32,San Francisco,Bronze,593.58,13,4,FALSE,44,Unsatisfied
+CUST07251,Male,36,San Francisco,Bronze,1194.29,17,4.5,TRUE,48,Unsatisfied
+CUST07252,Female,38,New York,Bronze,1119.59,14,4.4,FALSE,24,Satisfied
+CUST07253,Male,27,Houston,Gold,1385.82,20,4.2,FALSE,23,Unsatisfied
+CUST07254,Male,32,San Francisco,Bronze,1477.86,12,3.8,TRUE,38,Neutral
+CUST07255,Male,40,New York,Gold,1361.69,9,4.5,TRUE,54,Neutral
+CUST07256,Female,36,New York,Silver,477.38,17,4.8,TRUE,59,Neutral
+CUST07257,Female,27,Houston,Gold,1147.94,11,3,FALSE,19,Neutral
+CUST07258,Male,32,Miami,Bronze,1281.3,7,4.1,TRUE,21,Satisfied
+CUST07259,Male,29,Los Angeles,Gold,1500.05,20,4.6,FALSE,31,Satisfied
+CUST07260,Male,36,Los Angeles,Gold,826.41,19,4.2,TRUE,48,Satisfied
+CUST07261,Female,27,San Francisco,Gold,599.25,14,4.5,TRUE,63,Neutral
+CUST07262,Female,41,Chicago,Gold,1356.96,18,4.7,FALSE,49,Satisfied
+CUST07263,Female,32,Chicago,Silver,762.97,18,4.4,FALSE,42,Satisfied
+CUST07264,Female,38,New York,Silver,1074.39,18,4.4,FALSE,28,Neutral
+CUST07265,Female,30,Houston,Silver,843.31,17,4.8,TRUE,10,Unsatisfied
+CUST07266,Male,42,San Francisco,Bronze,857.1,8,4.6,FALSE,16,Satisfied
+CUST07267,Male,37,San Francisco,Gold,1223.32,19,4.5,TRUE,26,Satisfied
+CUST07268,Female,32,Los Angeles,Silver,811.78,16,3.2,TRUE,62,Unsatisfied
+CUST07269,Female,31,Chicago,Bronze,1179.63,13,3.5,FALSE,15,Satisfied
+CUST07270,Female,33,Miami,Bronze,426.69,15,4.1,TRUE,51,Neutral
+CUST07271,Female,38,Houston,Gold,770.93,7,4.3,TRUE,39,Unsatisfied
+CUST07272,Male,30,San Francisco,Gold,764.72,19,3.6,TRUE,30,Satisfied
+CUST07273,Male,27,San Francisco,Gold,1241.48,10,3.2,FALSE,36,Satisfied
+CUST07274,Male,34,Los Angeles,Gold,759.74,13,3.6,TRUE,33,Satisfied
+CUST07275,Male,36,Miami,Gold,1113.35,20,4.5,FALSE,60,Satisfied
+CUST07276,Female,31,Miami,Gold,1174.58,15,4.7,FALSE,9,Neutral
+CUST07277,Female,32,Miami,Silver,1141.19,8,4.7,TRUE,40,Unsatisfied
+CUST07278,Female,32,Houston,Silver,1080.03,8,3.7,TRUE,33,Neutral
+CUST07279,Male,31,Miami,Gold,869.63,12,3.7,TRUE,56,Neutral
+CUST07280,Male,36,Chicago,Bronze,824.91,9,3.8,TRUE,24,Satisfied
+CUST07281,Male,36,Houston,Silver,1037.09,10,3.7,FALSE,37,Satisfied
+CUST07282,Male,32,New York,Gold,481.47,9,4.3,FALSE,50,Satisfied
+CUST07283,Male,27,Miami,Silver,1382.35,19,3.7,FALSE,32,Unsatisfied
+CUST07284,Female,29,New York,Bronze,1326.32,7,3,FALSE,25,Neutral
+CUST07285,Male,31,New York,Bronze,795.04,20,3.8,FALSE,50,Neutral
+CUST07286,Male,42,Los Angeles,Silver,1039.57,20,3.4,FALSE,14,Neutral
+CUST07287,Male,30,Miami,Gold,1444.92,12,3.1,TRUE,22,Unsatisfied
+CUST07288,Female,32,Chicago,Gold,712.13,17,3.9,FALSE,34,Satisfied
+CUST07289,Male,34,Los Angeles,Gold,1234.41,17,3.4,TRUE,36,Satisfied
+CUST07290,Male,26,Los Angeles,Bronze,502.57,19,3.9,FALSE,55,Unsatisfied
+CUST07291,Female,26,New York,Bronze,991.38,8,3.5,FALSE,44,Unsatisfied
+CUST07292,Female,31,San Francisco,Bronze,1391.39,8,4.1,TRUE,39,Satisfied
+CUST07293,Female,43,Chicago,Bronze,1022.81,13,4.9,FALSE,35,Neutral
+CUST07294,Male,35,Houston,Silver,1094.41,11,4,FALSE,10,Satisfied
+CUST07295,Male,36,Miami,Gold,1417.64,14,4.2,TRUE,27,Unsatisfied
+CUST07296,Male,26,Miami,Gold,1204.35,20,4.7,TRUE,36,Unsatisfied
+CUST07297,Male,26,Chicago,Silver,1182.73,8,3.7,FALSE,53,Satisfied
+CUST07298,Female,38,Miami,Silver,1061.28,19,3.3,FALSE,52,Neutral
+CUST07299,Female,30,San Francisco,Gold,1112.97,16,3.5,TRUE,29,Unsatisfied
+CUST07300,Female,26,Houston,Gold,1302.35,14,3.8,FALSE,63,Unsatisfied
+CUST07301,Female,28,San Francisco,Silver,1497.06,13,4.2,FALSE,53,Unsatisfied
+CUST07302,Male,43,Miami,Silver,1293.05,19,3,TRUE,23,Satisfied
+CUST07303,Female,34,Los Angeles,Bronze,1195.67,16,4.6,FALSE,42,Satisfied
+CUST07304,Male,39,Houston,Silver,561.16,20,3.1,FALSE,48,Unsatisfied
+CUST07305,Male,42,Houston,Silver,1317.19,14,4.7,TRUE,11,Satisfied
+CUST07306,Female,39,Miami,Bronze,1227.24,17,4.8,TRUE,9,Neutral
+CUST07307,Male,29,Miami,Gold,1265.44,9,4.9,FALSE,32,Satisfied
+CUST07308,Male,30,Chicago,Bronze,667.16,14,4.5,TRUE,51,Unsatisfied
+CUST07309,Male,42,San Francisco,Silver,1412.99,21,3.3,FALSE,35,Neutral
+CUST07310,Female,27,Houston,Silver,518.71,12,4.3,FALSE,17,Satisfied
+CUST07311,Male,30,Los Angeles,Gold,692.13,8,3.4,TRUE,32,Unsatisfied
+CUST07312,Male,29,Chicago,Gold,1146.29,12,4.7,FALSE,25,Unsatisfied
+CUST07313,Male,29,Chicago,Bronze,1158.15,11,3.6,FALSE,36,Neutral
+CUST07314,Female,31,Los Angeles,Gold,758.37,9,3.6,FALSE,47,Satisfied
+CUST07315,Male,38,Los Angeles,Silver,1189,7,4.7,TRUE,63,Satisfied
+CUST07316,Male,30,Chicago,Gold,841.13,13,3,FALSE,12,Satisfied
+CUST07317,Male,32,Miami,Silver,410.99,8,3.4,FALSE,37,Satisfied
+CUST07318,Female,26,Los Angeles,Gold,591.18,7,3.8,FALSE,53,Neutral
+CUST07319,Female,39,Houston,Bronze,1389.89,7,4.3,FALSE,36,Unsatisfied
+CUST07320,Female,29,New York,Gold,657.83,13,4.2,TRUE,45,Unsatisfied
+CUST07321,Male,42,Los Angeles,Silver,536.05,18,4.3,FALSE,37,Unsatisfied
+CUST07322,Male,39,Houston,Bronze,1167.57,7,4.7,TRUE,52,Satisfied
+CUST07323,Male,41,Chicago,Bronze,899.68,15,3.2,FALSE,60,Satisfied
+CUST07324,Male,39,New York,Gold,1294.46,12,4,TRUE,37,Satisfied
+CUST07325,Male,41,Chicago,Gold,1366.4,10,4.4,TRUE,13,Satisfied
+CUST07326,Female,33,San Francisco,Bronze,1349.26,18,4.2,FALSE,19,Unsatisfied
+CUST07327,Female,28,San Francisco,Bronze,758.02,10,3.9,FALSE,10,Unsatisfied
+CUST07328,Male,26,Miami,Silver,971.6,21,3,FALSE,12,Neutral
+CUST07329,Female,27,Los Angeles,Bronze,1132,19,3.1,TRUE,18,Neutral
+CUST07330,Female,40,Chicago,Bronze,767.98,18,3.2,FALSE,47,Satisfied
+CUST07331,Male,35,New York,Bronze,456.39,20,3.7,TRUE,52,Neutral
+CUST07332,Male,43,Houston,Bronze,960.64,11,3.2,FALSE,16,Unsatisfied
+CUST07333,Female,39,Los Angeles,Silver,425.02,8,3.8,TRUE,63,Unsatisfied
+CUST07334,Female,42,Miami,Bronze,1465.35,11,3.3,FALSE,31,Unsatisfied
+CUST07335,Male,38,Chicago,Silver,1294.56,8,4.5,FALSE,35,Unsatisfied
+CUST07336,Male,26,Houston,Bronze,623.8,18,4.7,FALSE,31,Satisfied
+CUST07337,Male,30,Houston,Silver,729.8,10,3.7,TRUE,56,Satisfied
+CUST07338,Female,38,Chicago,Silver,1501.06,16,4,FALSE,42,Neutral
+CUST07339,Female,39,San Francisco,Gold,825.18,17,4.8,TRUE,43,Satisfied
+CUST07340,Male,28,Miami,Silver,1280.18,20,4,FALSE,25,Neutral
+CUST07341,Male,40,Houston,Silver,906.45,11,4.9,TRUE,55,Unsatisfied
+CUST07342,Male,42,Chicago,Silver,1369.34,12,3.3,TRUE,58,Neutral
+CUST07343,Male,28,San Francisco,Gold,1191.47,12,4.6,FALSE,18,Satisfied
+CUST07344,Male,41,San Francisco,Silver,436.21,15,3.9,TRUE,62,Satisfied
+CUST07345,Female,39,New York,Gold,737.37,10,3,TRUE,10,Unsatisfied
+CUST07346,Female,37,Houston,Silver,1029.78,19,4.8,FALSE,25,Satisfied
+CUST07347,Male,37,Miami,Silver,1438.2,20,4.8,TRUE,39,Unsatisfied
+CUST07348,Male,36,Miami,Silver,523.98,11,3.7,FALSE,24,Satisfied
+CUST07349,Male,42,Chicago,Silver,1077.67,12,4.8,FALSE,32,Unsatisfied
+CUST07350,Female,33,New York,Bronze,746,10,3.3,FALSE,15,Neutral
+CUST07351,Male,42,Los Angeles,Bronze,1397.33,12,4.3,TRUE,27,Neutral
+CUST07352,Female,36,Chicago,Bronze,1259.6,8,3.4,TRUE,24,Unsatisfied
+CUST07353,Female,27,San Francisco,Silver,820.91,18,3.5,TRUE,41,Neutral
+CUST07354,Male,35,Los Angeles,Bronze,596.17,19,4.5,FALSE,44,Satisfied
+CUST07355,Male,35,Los Angeles,Gold,423.55,13,3.7,TRUE,53,Unsatisfied
+CUST07356,Male,36,Houston,Silver,1099.82,9,3,FALSE,18,Neutral
+CUST07357,Male,31,Chicago,Bronze,861.31,20,3.8,TRUE,51,Neutral
+CUST07358,Male,29,Houston,Gold,759.96,16,3.4,FALSE,59,Satisfied
+CUST07359,Female,37,New York,Gold,1504.02,10,4.3,TRUE,23,Neutral
+CUST07360,Female,36,Miami,Silver,927.89,15,3.4,TRUE,51,Neutral
+CUST07361,Male,38,New York,Silver,1242.6,21,4.6,FALSE,11,Unsatisfied
+CUST07362,Male,30,Chicago,Gold,607.6,21,3.5,TRUE,10,Satisfied
+CUST07363,Male,31,Miami,Gold,425.73,18,3.7,TRUE,51,Neutral
+CUST07364,Male,26,Los Angeles,Silver,874,21,3.6,FALSE,50,Unsatisfied
+CUST07365,Male,31,San Francisco,Gold,1149.22,19,4.2,FALSE,43,Neutral
+CUST07366,Female,43,Houston,Bronze,972.77,11,3.2,TRUE,35,Unsatisfied
+CUST07367,Female,34,New York,Bronze,1398.59,15,3.9,TRUE,13,Satisfied
+CUST07368,Female,40,Houston,Gold,892.21,16,3.6,FALSE,23,Satisfied
+CUST07369,Female,33,Houston,Gold,755.8,19,4.7,TRUE,44,Satisfied
+CUST07370,Male,41,Miami,Silver,1426.97,16,3.1,TRUE,57,Neutral
+CUST07371,Male,31,New York,Bronze,862.07,16,4.6,TRUE,41,Neutral
+CUST07372,Male,31,Miami,Bronze,709.92,18,3.3,FALSE,9,Unsatisfied
+CUST07373,Female,28,San Francisco,Bronze,519.14,16,3.2,TRUE,20,Satisfied
+CUST07374,Female,35,Houston,Bronze,1290.82,12,3.4,TRUE,50,Satisfied
+CUST07375,Male,26,Chicago,Bronze,1326.07,14,3.2,FALSE,49,Unsatisfied
+CUST07376,Female,39,Chicago,Bronze,447.74,11,4,FALSE,17,Unsatisfied
+CUST07377,Male,29,Miami,Silver,808.65,11,4.9,FALSE,60,Neutral
+CUST07378,Male,37,Miami,Gold,1242.64,9,3.1,TRUE,28,Satisfied
+CUST07379,Male,31,Chicago,Bronze,1460.62,13,3.9,TRUE,38,Neutral
+CUST07380,Male,36,Los Angeles,Silver,829.91,8,3.7,FALSE,22,Unsatisfied
+CUST07381,Female,37,Los Angeles,Silver,1378.17,17,3.6,FALSE,31,Satisfied
+CUST07382,Male,35,Los Angeles,Gold,847.55,18,3.6,FALSE,37,Unsatisfied
+CUST07383,Male,43,San Francisco,Gold,609.91,9,4.7,TRUE,59,Unsatisfied
+CUST07384,Male,32,Miami,Gold,414.62,21,3,FALSE,50,Satisfied
+CUST07385,Male,32,New York,Gold,777.07,8,4.5,FALSE,43,Neutral
+CUST07386,Male,36,New York,Gold,830.64,21,3.5,TRUE,60,Unsatisfied
+CUST07387,Female,29,Miami,Silver,1459.22,19,3.7,TRUE,35,Unsatisfied
+CUST07388,Male,26,Chicago,Gold,639.39,14,3.8,FALSE,62,Unsatisfied
+CUST07389,Male,38,Miami,Silver,834.81,10,3.6,FALSE,57,Neutral
+CUST07390,Female,43,Los Angeles,Bronze,438.7,16,3.2,FALSE,35,Neutral
+CUST07391,Male,34,Los Angeles,Bronze,1257.79,14,3.2,FALSE,38,Neutral
+CUST07392,Male,34,New York,Gold,1425.97,14,3.6,FALSE,11,Satisfied
+CUST07393,Male,34,Miami,Bronze,674.61,14,4.6,FALSE,20,Neutral
+CUST07394,Male,35,New York,Silver,886.68,14,3.3,FALSE,55,Unsatisfied
+CUST07395,Male,27,Chicago,Bronze,546.26,14,4.4,TRUE,39,Unsatisfied
+CUST07396,Male,31,Houston,Bronze,917.57,18,3.5,TRUE,45,Satisfied
+CUST07397,Male,40,Houston,Bronze,558.72,15,4.7,FALSE,35,Neutral
+CUST07398,Female,28,Houston,Bronze,991.35,8,3.8,FALSE,55,Satisfied
+CUST07399,Male,36,San Francisco,Silver,1225.72,15,3.3,TRUE,60,Unsatisfied
+CUST07400,Male,31,San Francisco,Bronze,1024.62,14,4.9,FALSE,32,Neutral
+CUST07401,Male,28,Chicago,Gold,682.82,17,3.3,TRUE,56,Satisfied
+CUST07402,Female,36,Los Angeles,Silver,803.27,16,4.1,TRUE,49,Neutral
+CUST07403,Male,40,Los Angeles,Gold,1119.17,7,4.1,FALSE,48,Neutral
+CUST07404,Male,38,Los Angeles,Silver,1065.02,20,3.7,FALSE,19,Unsatisfied
+CUST07405,Male,35,New York,Bronze,562.52,11,4.8,FALSE,35,Unsatisfied
+CUST07406,Female,31,Houston,Silver,1348.1,17,4.6,TRUE,17,Unsatisfied
+CUST07407,Male,40,New York,Gold,937.93,8,4.6,FALSE,24,Satisfied
+CUST07408,Female,43,San Francisco,Gold,590.92,16,4.9,FALSE,22,Satisfied
+CUST07409,Female,43,Los Angeles,Silver,547.05,11,3.9,FALSE,55,Satisfied
+CUST07410,Male,32,Los Angeles,Gold,1481.89,19,3.2,TRUE,38,Neutral
+CUST07411,Male,40,Houston,Gold,723.11,21,4.5,TRUE,54,Neutral
+CUST07412,Female,43,Chicago,Silver,1418.7,14,3.7,TRUE,32,Unsatisfied
+CUST07413,Male,43,San Francisco,Bronze,866.26,15,3.4,TRUE,50,Neutral
+CUST07414,Female,34,Houston,Bronze,838.9,15,3.9,FALSE,21,Neutral
+CUST07415,Male,27,New York,Bronze,1188.34,7,4.8,FALSE,41,Unsatisfied
+CUST07416,Female,33,San Francisco,Gold,421.76,13,3.3,TRUE,63,Satisfied
+CUST07417,Female,27,Houston,Gold,785.84,18,4.6,FALSE,17,Unsatisfied
+CUST07418,Male,36,Los Angeles,Bronze,746.52,17,3.8,FALSE,57,Neutral
+CUST07419,Female,32,Los Angeles,Silver,1373.78,14,3.3,TRUE,34,Unsatisfied
+CUST07420,Male,31,New York,Bronze,997.76,16,4.6,TRUE,57,Neutral
+CUST07421,Female,35,New York,Silver,815.22,9,4.8,TRUE,50,Unsatisfied
+CUST07422,Female,30,San Francisco,Gold,705.96,19,3.6,TRUE,53,Neutral
+CUST07423,Male,36,Miami,Gold,1065.85,12,3.6,TRUE,58,Neutral
+CUST07424,Female,26,Los Angeles,Bronze,579.05,17,3.7,TRUE,21,Unsatisfied
+CUST07425,Female,27,Los Angeles,Silver,683.91,9,4.5,TRUE,29,Neutral
+CUST07426,Male,26,Miami,Silver,736.5,15,3,TRUE,37,Neutral
+CUST07427,Female,27,San Francisco,Bronze,1085.15,19,3.4,FALSE,36,Neutral
+CUST07428,Female,29,Chicago,Silver,824.85,9,4.3,TRUE,32,Unsatisfied
+CUST07429,Female,37,Chicago,Gold,971.87,8,3.8,FALSE,21,Satisfied
+CUST07430,Female,43,Los Angeles,Silver,1132.33,15,3.6,TRUE,50,Satisfied
+CUST07431,Female,26,Chicago,Gold,1471.59,21,4.7,TRUE,28,Unsatisfied
+CUST07432,Male,26,San Francisco,Bronze,1259.23,17,4.7,TRUE,47,Unsatisfied
+CUST07433,Male,39,Chicago,Silver,860.35,19,4.8,TRUE,15,Satisfied
+CUST07434,Male,29,New York,Bronze,1240.86,20,3.5,TRUE,49,Unsatisfied
+CUST07435,Female,30,San Francisco,Bronze,1464.3,14,4.7,TRUE,56,Neutral
+CUST07436,Male,36,Miami,Silver,964.76,14,4.4,FALSE,23,Unsatisfied
+CUST07437,Female,38,Los Angeles,Silver,866.16,8,3.3,TRUE,33,Satisfied
+CUST07438,Male,41,San Francisco,Silver,497.35,12,4.2,TRUE,43,Neutral
+CUST07439,Male,38,Chicago,Gold,1400.71,19,3.1,FALSE,21,Satisfied
+CUST07440,Female,27,San Francisco,Bronze,684.17,19,4.3,FALSE,51,Satisfied
+CUST07441,Male,41,Houston,Gold,481.75,11,4.4,TRUE,16,Neutral
+CUST07442,Female,31,Miami,Bronze,1006.72,20,4.5,FALSE,29,Satisfied
+CUST07443,Female,39,Houston,Bronze,1349.16,18,3.3,FALSE,61,Satisfied
+CUST07444,Female,26,San Francisco,Gold,861.88,8,4.2,TRUE,14,Satisfied
+CUST07445,Female,42,Miami,Bronze,1279.46,11,3.3,FALSE,18,Satisfied
+CUST07446,Male,36,Miami,Gold,1338.61,10,4.8,FALSE,57,Unsatisfied
+CUST07447,Female,28,San Francisco,Silver,914.87,15,4.3,TRUE,60,Satisfied
+CUST07448,Female,36,Los Angeles,Bronze,1066.35,18,3.2,TRUE,49,Unsatisfied
+CUST07449,Female,30,Los Angeles,Gold,1003.07,7,3.4,FALSE,29,Satisfied
+CUST07450,Female,42,Chicago,Silver,1452.65,12,4.3,FALSE,22,Satisfied
+CUST07451,Male,32,Houston,Bronze,1215.6,13,3.9,FALSE,60,Unsatisfied
+CUST07452,Female,35,San Francisco,Bronze,1437.28,21,4.4,FALSE,53,Neutral
+CUST07453,Male,36,Houston,Bronze,654.86,18,3.5,FALSE,41,Neutral
+CUST07454,Male,28,Houston,Bronze,754.95,12,4.3,TRUE,33,Neutral
+CUST07455,Female,35,San Francisco,Silver,489.46,11,3.3,FALSE,27,Satisfied
+CUST07456,Male,35,New York,Bronze,965.35,18,4,FALSE,17,Neutral
+CUST07457,Female,39,Los Angeles,Bronze,1380.24,10,4.8,FALSE,57,Satisfied
+CUST07458,Female,37,Miami,Silver,773.37,11,4.2,TRUE,55,Satisfied
+CUST07459,Female,40,New York,Silver,553.1,15,3.1,TRUE,60,Neutral
+CUST07460,Male,35,San Francisco,Bronze,486.73,11,4.9,FALSE,45,Unsatisfied
+CUST07461,Female,35,New York,Silver,907.21,16,3.3,TRUE,44,Unsatisfied
+CUST07462,Male,26,Los Angeles,Silver,592.75,21,4.4,TRUE,44,Unsatisfied
+CUST07463,Female,35,San Francisco,Gold,794.73,14,4,FALSE,23,Unsatisfied
+CUST07464,Female,27,Houston,Silver,1320.4,13,3.6,TRUE,13,Neutral
+CUST07465,Female,42,Houston,Gold,836.82,10,3.3,FALSE,25,Neutral
+CUST07466,Male,32,Los Angeles,Gold,1087.33,16,3.3,FALSE,38,Neutral
+CUST07467,Female,32,New York,Gold,967.85,11,4.6,FALSE,15,Neutral
+CUST07468,Male,34,Chicago,Gold,1207.87,13,4.7,TRUE,14,Unsatisfied
+CUST07469,Female,27,Miami,Gold,584.03,12,3.9,FALSE,23,Satisfied
+CUST07470,Male,39,Miami,Silver,1431.85,19,3.2,FALSE,60,Neutral
+CUST07471,Female,42,Chicago,Silver,1124.78,9,4.7,FALSE,54,Neutral
+CUST07472,Female,26,Chicago,Silver,711.37,16,3.9,TRUE,18,Unsatisfied
+CUST07473,Male,34,Chicago,Bronze,547.53,21,3.8,FALSE,14,Unsatisfied
+CUST07474,Female,29,Los Angeles,Silver,576.89,9,3.8,FALSE,50,Neutral
+CUST07475,Female,33,San Francisco,Gold,1279.01,8,3.7,TRUE,63,Satisfied
+CUST07476,Female,38,Chicago,Bronze,1063.19,20,4,FALSE,60,Neutral
+CUST07477,Male,29,Los Angeles,Bronze,833.18,9,4.1,TRUE,49,Unsatisfied
+CUST07478,Male,34,Houston,Silver,780.09,17,3.9,FALSE,21,Unsatisfied
+CUST07479,Male,34,New York,Bronze,1360.09,16,4.7,TRUE,22,Unsatisfied
+CUST07480,Male,43,New York,Silver,1381.17,19,3.6,TRUE,9,Unsatisfied
+CUST07481,Female,37,Chicago,Silver,1055.59,7,4.1,FALSE,41,Unsatisfied
+CUST07482,Female,35,New York,Gold,992.68,19,3.6,TRUE,27,Unsatisfied
+CUST07483,Male,36,Chicago,Bronze,1316.49,15,4.4,FALSE,17,Neutral
+CUST07484,Female,32,New York,Bronze,1242.04,8,3.2,FALSE,45,Satisfied
+CUST07485,Male,34,New York,Bronze,854.88,18,3.4,TRUE,57,Satisfied
+CUST07486,Female,31,San Francisco,Silver,502.58,19,4.5,FALSE,56,Unsatisfied
+CUST07487,Male,41,San Francisco,Bronze,1263.3,9,3.3,FALSE,20,Neutral
+CUST07488,Male,40,New York,Gold,597.94,11,4.2,FALSE,13,Neutral
+CUST07489,Male,32,San Francisco,Bronze,428.97,16,4.8,FALSE,14,Unsatisfied
+CUST07490,Female,41,Chicago,Bronze,1346.28,18,4,FALSE,60,Unsatisfied
+CUST07491,Male,30,Miami,Gold,1052.26,10,3.4,TRUE,63,Unsatisfied
+CUST07492,Male,41,Chicago,Silver,1399.93,19,3.6,FALSE,19,Neutral
+CUST07493,Female,26,San Francisco,Silver,948.35,11,4.6,TRUE,59,Neutral
+CUST07494,Female,30,Los Angeles,Bronze,1438.55,12,3.7,FALSE,61,Satisfied
+CUST07495,Female,32,New York,Gold,803.46,11,4.4,FALSE,46,Satisfied
+CUST07496,Male,30,San Francisco,Gold,1214.51,16,4.5,TRUE,63,Satisfied
+CUST07497,Female,42,Houston,Gold,744.68,7,4,FALSE,18,Satisfied
+CUST07498,Male,33,Houston,Silver,412.09,12,4.5,FALSE,23,Satisfied
+CUST07499,Female,26,San Francisco,Silver,832.05,15,3.6,TRUE,58,Unsatisfied

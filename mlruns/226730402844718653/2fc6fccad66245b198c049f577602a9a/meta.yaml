@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Chandana%20Talupur/IdeaProjects/DMML_Recomart/mlruns/226730402844718653/2fc6fccad66245b198c049f577602a9a/artifacts
+end_time: 1769440045000
+entry_point_name: ''
+experiment_id: '226730402844718653'
+lifecycle_stage: active
+run_id: 2fc6fccad66245b198c049f577602a9a
+run_name: Price_Regression_Model
+run_uuid: 2fc6fccad66245b198c049f577602a9a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1769440033996
+status: 3
+tags: []
+user_id: Chandana Talupur

@@ -28,7 +28,7 @@ def data_validation():
         check=True,
     )
 
-# 3. DATA PROCESSING
+#3. DATA PROCESSING
 @task
 def data_processed():
     subprocess.run(

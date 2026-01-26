@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Chandana%20Talupur/IdeaProjects/DMML_Recomart/mlruns/589364171933527467/47a38a615c504105bcdeda43066b79dd/artifacts
+end_time: 1769439954985
+entry_point_name: ''
+experiment_id: '589364171933527467'
+lifecycle_stage: active
+run_id: 47a38a615c504105bcdeda43066b79dd
+run_name: SVD_Collaborative_Filtering
+run_uuid: 47a38a615c504105bcdeda43066b79dd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1769439931570
+status: 3
+tags: []
+user_id: Chandana Talupur
