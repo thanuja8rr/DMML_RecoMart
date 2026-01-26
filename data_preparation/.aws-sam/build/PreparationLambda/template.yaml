@@ -1,0 +1,20 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Recomart data preparation Lambda
+
+Resources:
+  PreparationLambda:
+    Type: AWS::Serverless::Function
+    Properties:
+      Runtime: python3.10
+      Handler: src/lambda_handler.lambda_handler
+      CodeUri: .
+      MemorySize: 2048
+      Timeout: 300
+      Architectures:
+        - x86_64
+      Policies:
+        - S3ReadPolicy:
+            BucketName: recomart-data-lake
+        - S3WritePolicy:
+            BucketName: recomart-data-lake

@@ -1,0 +1,13 @@
+md5: e155d65ebd614a0348aad619614b9beb
+frozen: true
+deps:
+- etag: e3474dc90ee9b380878ea90809573c8d
+  size: 33210
+  hash: md5
+  path: 
+    s3://recomart-data-lake/raw/recomart_batch/customer_details/2026/01/11/customer_details_3_11-45-48.parquet
+outs:
+- md5: e3474dc90ee9b380878ea90809573c8d
+  size: 33210
+  hash: md5
+  path: 2026-01-11.parquet

@@ -2,16 +2,16 @@ import yaml
 import boto3
 from pathlib import Path
 
-from validation.s3_reader import (
+from .validation.s3_reader import (
     read_raw_partition,
     read_transformed_partition
 )
-from validation.pre_transform_validator import validate_pre_transform
-from validation.post_transform_validator import validate_post_transform
-from validation.profiler import profile_raw, profile_dataframe
-from validation.charts import null_chart
-from validation.quality_score import compute_quality_score
-from validation.html_report import generate_html_report
+from .validation.pre_transform_validator import validate_pre_transform
+from .validation.post_transform_validator import validate_post_transform
+from .validation.profiler import profile_raw, profile_dataframe
+from .validation.charts import null_chart
+from .validation.quality_score import compute_quality_score
+from .validation.html_report import generate_html_report
 
 
 def load_yaml(path):
@@ -38,7 +38,14 @@ def lambda_handler(event, context):
     output_prefix = event["output_prefix"].rstrip("/")
 
     # Load dataset contracts
-    datasets_cfg = load_yaml("config/datasets.yaml")["datasets"]
+    from pathlib import Path
+
+    BASE_DIR = Path(__file__).parent
+
+    datasets_cfg = load_yaml(
+        BASE_DIR / "config" / "datasets.yaml"
+    )["datasets"]
+
 
     reports = []
 

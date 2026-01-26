@@ -6,7 +6,6 @@ Resources:
   PreparationLambda:
     Type: AWS::Serverless::Function
     Properties:
-      FunctionName: recomart-preparation-lambda
       Runtime: python3.10
       Handler: src/lambda_handler.lambda_handler
       CodeUri: .

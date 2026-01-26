@@ -22,6 +22,17 @@ if _repo_root not in sys.path:
 
 from data_preparation.src.data_processed import get_dataset
 
+from pathlib import Path
+import mlflow
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+MLFLOW_DIR = PROJECT_ROOT / "mlruns"
+MLFLOW_DIR.mkdir(parents=True, exist_ok=True)
+
+mlflow.set_tracking_uri(MLFLOW_DIR.as_uri())
+mlflow.set_experiment("Product_Recommendation_SVD")
+
+
 
 # -----------------------------
 # Utility functions

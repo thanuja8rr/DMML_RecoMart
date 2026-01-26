@@ -1,0 +1,52 @@
+dataset: transactions
+
+source:
+  bucket: recomart-data-lake
+  prefix: raw/recomart_streaming/transactions/
+
+target:
+  bucket: recomart-data-lake
+  prefix: transformed/transactions/
+
+rename_columns:
+  "Customer ID": customer_id
+  "Customer Name": customer_name
+  "Purchase Date": purchase_date
+  "Product Category": product_category
+  "Product Price": product_price
+  "Quantity": quantity
+  "Total Purchase Amount": total_purchase_amount
+  "Payment Method": payment_method
+  "Age": age
+  "Gender": gender
+  "Churn": churn
+  "City": city
+  "Returns": returns
+
+drop_columns:
+  - "Customer Age"
+
+schema:
+  customer_id: string
+  customer_name: string
+  purchase_date: timestamp
+  product_category: string
+  product_price: float
+  quantity: int
+  total_purchase_amount: float
+  payment_method: string
+  age: int
+  gender: string
+  churn: int
+  city: string
+  returns: int
+
+null_handling:
+  drop_if_null:
+    - customer_id
+    - purchase_date
+    - product_category
+
+  fill_if_null:
+    quantity: 1
+    returns: 0

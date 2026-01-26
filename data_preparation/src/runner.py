@@ -1,5 +1,8 @@
 import yaml
 import os
+from datetime import datetime
+import pytz
+
 from data_preparation.src.reader import read_parquet_from_s3
 from data_preparation.src.transformer import (
     apply_renaming,
@@ -31,6 +34,17 @@ def build_target_prefix(dataset, year, month, day):
 def build_merged_target_prefix(dataset, year, month, day):
     return f"merged/{dataset}/{year}/{month}/{day}"
 
+def get_ist_date_from_system():
+    ist = pytz.timezone("Asia/Kolkata")
+    now_ist = datetime.now().astimezone(ist)
+
+    return (
+        now_ist.strftime("%Y"),
+        now_ist.strftime("%m"),
+        now_ist.strftime("%d"),
+    )
+
+
 
 def run_job(bucket, layer, dataset, year, month, day):
     """
@@ -50,8 +64,9 @@ def run_job(bucket, layer, dataset, year, month, day):
     df = apply_renaming(df, cfg.get("rename_columns", {}))
     df = drop_columns(df, cfg.get("drop_columns", []))
     df = trim_strings(df)
-    df = handle_nulls(df, cfg.get("null_handling", {}))
     df = cast_schema(df, cfg.get("schema", {}))
+    df = handle_nulls(df, cfg.get("null_handling", {}))
+
 
     # Write cleaned data back to S3
     write_parquet_to_s3(df, bucket, target_prefix)
@@ -63,13 +78,37 @@ def run_job(bucket, layer, dataset, year, month, day):
     }
 
 if __name__ == "__main__":
-    # Local test / debug only
-    result = run_job(
-        bucket="recomart-data-lake",
-        layer="recomart_batch",
-        dataset="customer_details",
-        year="2026",
-        month="01",
-        day="08"
-    )
-    print(result)
+    year, month, day = get_ist_date_from_system()
+
+    jobs = [
+        {
+            "layer": "recomart_batch",
+            "dataset": "customer_details",
+        },
+        {
+            "layer": "recomart_batch",
+            "dataset": "user_interactions",
+        },
+        {
+            "layer": "recomart_streaming",
+            "dataset": "transactions",
+        },
+    ]
+
+    results = []
+
+    for job in jobs:
+        result = run_job(
+            bucket="recomart-data-lake",
+            layer=job["layer"],
+            dataset=job["dataset"],
+            year=year,
+            month=month,
+            day=day,
+        )
+        results.append(result)
+
+    print("\n=== RUN SUMMARY ===")
+    for r in results:
+        print(r)
+

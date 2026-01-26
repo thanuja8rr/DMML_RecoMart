@@ -5,15 +5,15 @@ from sklearn.preprocessing import OneHotEncoder
 import yaml
 import os
 from datetime import datetime
-from data_processed import get_dataset
+from .data_processed import get_dataset
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
-from reader import read_parquet_from_s3
-from transformer import (
+from .reader import read_parquet_from_s3
+from .transformer import (
     write_parquet_to_s3)
-from runner import (
+from .runner import (
     load_yaml,
     build_source_prefix,
     build_target_prefix,
@@ -156,4 +156,3 @@ if __name__ == "__main__":
     #Feature Store publish
     feature_version = publish_user_features(df_merged)
     print(f"Features published to Feature Store version: {feature_version}")
-

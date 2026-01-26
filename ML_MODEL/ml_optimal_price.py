@@ -37,22 +37,47 @@ _repo_root = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 if _repo_root not in sys.path:
     sys.path.insert(0, _repo_root)
 
-from data_preparation.src.data_processed import get_dataset
+#from data_preparation.src.data_processed import get_dataset
+from feature_store.read_features import load_user_features
+
+from pathlib import Path
+import mlflow
+
+# -------------------------------
+# MLflow setup (Windows-safe)
+# -------------------------------
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+MLFLOW_DIR = PROJECT_ROOT / "mlruns"
+
+# Ensure mlruns exists
+MLFLOW_DIR.mkdir(parents=True, exist_ok=True)
+
+# Correct file URI for Windows
+mlflow.set_tracking_uri(MLFLOW_DIR.as_uri())
+
+# Set experiment ONCE
+mlflow.set_experiment("Optimal_Price_Prediction")
+
 
 if __name__ == "__main__":
     year = datetime.now().strftime("%Y")
     month = datetime.now().strftime("%m")
     day = datetime.now().strftime("%d")
     # Local test / debug only
-    data_customer_details = get_dataset(
-        bucket="recomart-data-lake",
-        layer="recomart_batch",
-        dataset="merged_customer_data",
-        year=year,
-        month=month,
-        day=day,
-        prefix="merged"
-    )
+    # data_customer_details = get_dataset(
+    #     bucket="recomart-data-lake",
+    #     layer="recomart_batch",
+    #     dataset="merged_customer_data",
+    #     year=year,
+    #     month=month,
+    #     day=day,
+    #     prefix="merged"
+    # )
+
+
+
+    #feature_version = os.environ.get("FEATURE_VERSION", "v20260124")
+    data_customer_details = load_user_features()
 
     PLOT_PATH = os.path.join(_repo_root, 'ML_MODEL', 'plots', f"{year}_{month}_{day}")
     os.makedirs(PLOT_PATH, exist_ok=True)
@@ -177,7 +202,6 @@ if __name__ == "__main__":
     print(f'Saved evaluation matrix to evaluation_matrix/optimal_price/{year}_{month}_{day}/model_evaluation.csv')
 
     #Log model metadata + evaluation to MLflow
-    mlflow.set_experiment("Optimal_Price_Prediction")
     if mlflow.active_run():
         mlflow.end_run()
     

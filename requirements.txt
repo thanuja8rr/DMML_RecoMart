@@ -1,0 +1,26 @@
+# Orchestration
+prefect
+
+# AWS
+boto3
+
+# Data processing
+pandas
+numpy
+pyarrow
+pyyaml
+
+# Visualization (Data Validation)
+matplotlib
+seaborn
+
+# ML
+scikit-learn
+mlflow
+
+# Timezone safety (Windows)
+tzdata
+pytz
+
+# Utilities
+python-dateutil

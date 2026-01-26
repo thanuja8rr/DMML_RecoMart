@@ -6,17 +6,17 @@ from sklearn.preprocessing import OneHotEncoder
 import yaml
 import os
 from datetime import datetime
-from data_processed import get_dataset
+from .data_processed import get_dataset
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
-from reader import read_parquet_from_s3
-from transformer import (
+from .reader import read_parquet_from_s3
+from .transformer import (
     write_parquet_to_s3
 )
 
-from runner import (
+from .runner import (
     load_yaml,
     build_merged_target_prefix
 )
