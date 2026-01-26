@@ -2,3 +2,5 @@ models/
 .idea/
 *.iml
 .aws-sam/
+venv/
+.venv/
