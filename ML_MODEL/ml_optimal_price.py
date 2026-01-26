@@ -22,22 +22,15 @@ import joblib
 import warnings
 from sklearn.exceptions import FitFailedWarning
 
-# Suppress noisy sklearn FitFailedWarning (we ensure param grid is compatible below),
-# and a couple of known matplotlib/seaborn layout warnings that are benign here.
 warnings.filterwarnings("ignore", category=FitFailedWarning)
 warnings.filterwarnings("ignore", message="Creating legend with loc=\"best\" can be slow with large amounts of data")
 warnings.filterwarnings("ignore", message="Tight layout not applied. The bottom and top margins cannot be made large enough to accommodate all Axes decorations")
 
-# import read_parquet_from_s3 function from data_preparation.src.reader
 
-# Ensure the repository root is on sys.path so `data_preparation` can be imported
-# when this script is run directly (e.g. `python ML_MODEL/ml_optimal_price.py`).
-# This avoids ModuleNotFoundError when the working directory is not the repo root.
 _repo_root = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 if _repo_root not in sys.path:
     sys.path.insert(0, _repo_root)
 
-#from data_preparation.src.data_processed import get_dataset
 from feature_store.read_features import load_user_features
 
 from pathlib import Path
@@ -63,20 +56,7 @@ if __name__ == "__main__":
     year = datetime.now().strftime("%Y")
     month = datetime.now().strftime("%m")
     day = datetime.now().strftime("%d")
-    # Local test / debug only
-    # data_customer_details = get_dataset(
-    #     bucket="recomart-data-lake",
-    #     layer="recomart_batch",
-    #     dataset="merged_customer_data",
-    #     year=year,
-    #     month=month,
-    #     day=day,
-    #     prefix="merged"
-    # )
 
-
-
-    #feature_version = os.environ.get("FEATURE_VERSION", "v20260124")
     data_customer_details = load_user_features()
 
     PLOT_PATH = os.path.join(_repo_root, 'ML_MODEL', 'plots', f"{year}_{month}_{day}")
