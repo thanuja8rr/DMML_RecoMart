@@ -1,4 +1,4 @@
-#!C:\Users\Chandana Talupur\IdeaProjects\DMML_Assignment\venv311\Scripts\python.exe
+#!C:\Users\Chandana Talupur\IdeaProjects\DMML_Recomart\venv311\Scripts\python.exe
 
 import sys
 import json

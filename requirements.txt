@@ -1,35 +1,35 @@
-# Orchestration
+# ---------------- Orchestration ----------------
 prefect>=2.14.0
 
-# AWS & S3
+# ---------------- AWS & S3 ----------------
 boto3==1.28.0
-botocore>=1.31.0
 s3fs==2024.12.0
 
-# Data Processing & ETL
+# ---------------- Data Processing & ETL ----------------
 pandas==2.1.4
-numpy>=1.24.0
+numpy==1.26.4
 pyarrow==14.0.2
 pyyaml==6.0.1
 dvc[s3]==3.66.1
 
-# Streaming
-kafka-python>=2.0.0
+# ---------------- Streaming ----------------
+kafka-python==2.0.2
 
-# Visualization (ML models)
-matplotlib>=3.7.0
-seaborn>=0.12.0
+# ---------------- Visualization ----------------
+matplotlib==3.8.4
+seaborn==0.13.2
+pillow==10.2.0
 
-# ML & Model Management
-scikit-learn>=1.3.0
-mlflow>=2.0.0
+# ---------------- ML & Model Management ----------------
+scikit-learn==1.4.2
+mlflow==2.10.2
 
-# Timezone safety (Windows)
-tzdata>=2023.3
-pytz>=2023.3
+# ---------------- Timezone safety (Windows) ----------------
+tzdata==2024.1
+pytz>=2020.1,<2024
 
-# Utilities & Date handling
-python-dateutil>=2.8.2
+# ---------------- Utilities ----------------
+python-dateutil==2.8.2
 
-# Data Validation
-pdfkit>=0.9.0
+# ---------------- Data Validation ----------------
+pdfkit==1.0.0

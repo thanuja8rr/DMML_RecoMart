@@ -1,0 +1,8 @@
+Model Performance Report
+            --------------------------
+            Model Type: RandomForestRegressor
+            Test RMSE: 77.5490
+            Test MAE:  61.6721
+            Test R^2:  0.9390
+            Baseline RMSE: 318.1748
+            

@@ -1,6 +1,7 @@
 import json
 import pandas as pd
 from kafka import KafkaProducer
+from pathlib import Path
 
 from streaming.config.settings import (
     KAFKA_BOOTSTRAP_SERVERS,
@@ -21,19 +22,21 @@ producer = KafkaProducer(
 
 def cleanup():
     logger.info("Shutting down Kafka producer")
-    producer.flush()
-    producer.close()
+    try:
+        producer.flush()
+    finally:
+        producer.close()
 
 register_shutdown(cleanup)
 
 CHUNK_SIZE = 5000
 
+def run_producer(csv_path: Path):
+    """
+    Reads CSV in chunks and publishes records to Kafka.
+    """
 
-def run_producer(csv_path):
-    """
-    Reads CSV in chunks and publishes records to Kafka
-    """
-    logger.info(f"Starting Kafka ingestion for {csv_path.name}")
+    logger.info(f"Starting Kafka ingestion for file: {csv_path.name}")
 
     total_sent = 0
 
@@ -43,11 +46,17 @@ def run_producer(csv_path):
         for record in records:
             record["source_file"] = csv_path.name
             producer.send(KAFKA_TOPIC, record)
-            total_sent += len(records)
 
+        # Correct counting (once per chunk)
+        batch_size = len(records)
+        total_sent += batch_size
+
+        # Flush per batch (safe & controlled)
         producer.flush()
-        logger.info(f"Sent batch of {len(records)} records")
 
-    print("TOTAL SENT:", total_sent)
+        logger.info(f"Sent batch of {batch_size} records")
 
-    logger.info(f"Kafka ingestion completed for {csv_path.name}")
+    logger.info(f"Kafka ingestion completed for file: {csv_path.name}")
+    logger.info(f"TOTAL SENT: {total_sent}")
+
+    return total_sent

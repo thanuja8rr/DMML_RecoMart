@@ -35,7 +35,7 @@ deactivate () {
 # unset irrelevant variables
 deactivate nondestructive
 
-VIRTUAL_ENV="C:\Users\Chandana Talupur\IdeaProjects\DMML_Assignment\venv311"
+VIRTUAL_ENV="C:\Users\Chandana Talupur\IdeaProjects\DMML_Recomart\venv311"
 export VIRTUAL_ENV
 
 _OLD_VIRTUAL_PATH="$PATH"

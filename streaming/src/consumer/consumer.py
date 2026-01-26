@@ -25,14 +25,14 @@ logger = get_logger("KafkaParquetConsumer")
 
 s3 = boto3.client("s3")
 
-CONSUMER_GROUP_ID = "recomart-consumer-full-replay-new-20260126-1"
+CONSUMER_GROUP_ID = "recomart-transactions-consumer-group-new-20260126-1"
 
 consumer = KafkaConsumer(
     KAFKA_TOPIC,
     bootstrap_servers=KAFKA_BOOTSTRAP_SERVERS,
     group_id=CONSUMER_GROUP_ID,
     enable_auto_commit=False,
-    auto_offset_reset="earliest",
+    auto_offset_reset="latest",
     max_poll_records=BATCH_SIZE,        # ✅ 5000 is fine
     value_deserializer=lambda m: json.loads(m.decode("utf-8"))
 )
@@ -83,7 +83,7 @@ def write_parquet_to_s3(records):
         s3.upload_file(tmp_path, S3_BUCKET, s3_key)
 
         logger.info(
-            f"Wrote {len(df)} records → s3://{S3_BUCKET}/{s3_key}"
+            f"Wrote {len(df)} records: s3://{S3_BUCKET}/{s3_key}"
         )
 
     finally:
@@ -91,7 +91,7 @@ def write_parquet_to_s3(records):
             os.remove(tmp_path)
 
 
-logger.info("Kafka → Parquet → S3 consumer started")
+logger.info("Kafka -> Parquet -> S3 consumer started")
 
 total_consumed = 0
 empty_polls = 0

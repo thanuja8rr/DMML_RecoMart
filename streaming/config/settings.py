@@ -1,7 +1,7 @@
 # Kafka
 KAFKA_BOOTSTRAP_SERVERS = ["localhost:9092"]
 KAFKA_TOPIC = "transactions"
-KAFKA_CONSUMER_GROUP = "recomart-transactions-consumer-group-new"
+KAFKA_CONSUMER_GROUP = "recomart-transactions-consumer-group-new-20260126-1"
 
 # Producer
 PRODUCER_SLEEP_SECONDS = 0.5
