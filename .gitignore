@@ -4,3 +4,5 @@ models/
 .aws-sam/
 venv/
 .venv/
+venv311/
+.venv311/

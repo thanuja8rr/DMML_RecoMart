@@ -11,7 +11,8 @@ from .validation.post_transform_validator import validate_post_transform
 from .validation.profiler import profile_raw, profile_dataframe
 from .validation.charts import null_chart
 from .validation.quality_score import compute_quality_score
-from .validation.html_report import generate_html_report
+from .validation.html_report import generate_html_report, generate_pdf_report
+
 
 
 def load_yaml(path):
@@ -104,7 +105,15 @@ def lambda_handler(event, context):
     # Generate HTML report
     # ---------------------------
     output_file = "/tmp/data_validation_report.html"
+    pdf_file = "/tmp/data_validation_report.pdf"
+
     generate_html_report(reports, output_file)
+    try:
+        generate_pdf_report(output_file, pdf_file)
+    except Exception as e:
+        print(f"PDF generation skipped: {e}")
+
+
 
     # Upload to S3
     s3 = boto3.client("s3")

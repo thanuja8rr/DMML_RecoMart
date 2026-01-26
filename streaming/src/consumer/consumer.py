@@ -25,8 +25,7 @@ logger = get_logger("KafkaParquetConsumer")
 
 s3 = boto3.client("s3")
 
-# 🔴 IMPORTANT: new group id for full replay
-CONSUMER_GROUP_ID = "recomart-consumer-full-replay-new"
+CONSUMER_GROUP_ID = "recomart-consumer-full-replay-new-20260126-1"
 
 consumer = KafkaConsumer(
     KAFKA_TOPIC,

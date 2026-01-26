@@ -1,5 +1,22 @@
 from datetime import datetime
 
+import pdfkit
+from pathlib import Path
+
+
+def generate_pdf_report(html_path: str, pdf_path: str):
+    """
+    Converts an existing HTML report to PDF.
+    Keeps HTML as source of truth.
+    """
+
+    html_path = Path(html_path)
+    pdf_path = Path(pdf_path)
+
+    pdf_path.parent.mkdir(parents=True, exist_ok=True)
+    pdfkit.from_file(str(html_path), str(pdf_path))
+
+
 
 def generate_html_report(reports, output_path):
     """
