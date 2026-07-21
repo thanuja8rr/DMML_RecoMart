@@ -1,0 +1,20 @@
+artifact_path: optimal_price_model
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.4.2
+mlflow_version: 2.10.2
+model_size_bytes: 178811
+model_uuid: 2c58e07cd5194289bbcc3f9f612a27b0
+run_id: e7290841e09d47b282afb2cb7c23364a
+utc_time_created: '2026-07-19 13:47:20.732625'

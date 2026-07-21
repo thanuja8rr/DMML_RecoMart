@@ -1,0 +1,6 @@
+Model Performance Report
+--------------------------
+Model Type: Matrix Factorization (SVD)
+Eval: leave-one-out
+Precision@3: 0.3128
+Recall@3: 0.9385

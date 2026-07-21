@@ -1,0 +1,12 @@
+artifact_path: svd_model
+flavors:
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.4.2
+mlflow_version: 2.10.2
+model_size_bytes: 963
+model_uuid: e2c7ff22b610416bb756554f95e4f296
+run_id: 6d5fa466d3f8415483d0966c7490709b
+utc_time_created: '2026-07-20 17:29:28.574163'

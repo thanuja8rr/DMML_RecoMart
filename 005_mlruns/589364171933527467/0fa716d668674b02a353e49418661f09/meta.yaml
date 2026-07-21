@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/hp/Downloads/DMML_Recomart/mlruns/589364171933527467/0fa716d668674b02a353e49418661f09/artifacts
+end_time: 1784436652397
+entry_point_name: ''
+experiment_id: '589364171933527467'
+lifecycle_stage: active
+run_id: 0fa716d668674b02a353e49418661f09
+run_name: SVD_Collaborative_Filtering
+run_uuid: 0fa716d668674b02a353e49418661f09
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784436638586
+status: 3
+tags: []
+user_id: hp

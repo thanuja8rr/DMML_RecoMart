@@ -1,0 +1,1 @@
+[{"run_id": "80265d41f7c44e1daa66b2ae634e7edd", "artifact_path": "svd_model", "utc_time_created": "2026-07-18 21:40:19.886274", "flavors": {"sklearn": {"pickled_model": "model.pkl", "sklearn_version": "1.4.2", "serialization_format": "cloudpickle", "code": null}}, "model_uuid": "5c97d014ae354c238a880dff7bdce974", "mlflow_version": "2.10.2", "model_size_bytes": 963}]

@@ -1,0 +1,7 @@
+Model Performance Report
+--------------------------
+Model Type: HistGradientBoostingRegressor
+Test RMSE: 114.3447
+Test MAE:  89.6278
+Test R^2:  0.8687
+Baseline RMSE: 316.7358

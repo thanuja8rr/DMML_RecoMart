@@ -1,0 +1,50 @@
+feature_store: recomart_feature_store
+source_dataset: merged_customer_data
+versioning: enabled
+
+entity:
+  name: customer_id
+  type: string
+
+feature_groups:
+
+  user_behavioral:
+    description: User activity and engagement features
+    features:
+      - clicks
+      - session_count
+      - avg_session_duration
+      - wishlist_adds
+      - cart_abandon_rate
+      - frequency
+      - recency
+      - days_since_last_purchase
+
+  user_transactional:
+    description: Purchase and spend aggregates
+    features:
+      - total_spend_x
+      - avg_order_value_x
+      - total_orders
+      - items_purchased
+      - total_quantity
+      - returns
+      - total_returns
+
+  user_profile:
+    description: User demographics and segments
+    features:
+      - age
+      - membership_type
+      - city
+      - average_rating
+      - discount_applied
+      - segment_label
+      - satisfaction_level
+      - churn_flag
+      - campaign_response
+      - monetary
+      - pages_viewed
+      - avg_product_price
+      - total_quantity
+      - total_returns

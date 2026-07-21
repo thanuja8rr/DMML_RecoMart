@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/hp/Downloads/DMML_Recomart/mlruns/226730402844718653/1eb8a6b6b02a4a5092df1d2179951ba2/artifacts
+end_time: 1784436685493
+entry_point_name: ''
+experiment_id: '226730402844718653'
+lifecycle_stage: active
+run_id: 1eb8a6b6b02a4a5092df1d2179951ba2
+run_name: Price_Regression_Model
+run_uuid: 1eb8a6b6b02a4a5092df1d2179951ba2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784436679716
+status: 3
+tags: []
+user_id: hp

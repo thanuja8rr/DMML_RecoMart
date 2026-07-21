@@ -1,0 +1,6 @@
+Model Performance Report
+            --------------------------
+            Model Type: Matrix Factorization (SVD)
+            Precision@5: nan
+            Recall@5: nan
+            
